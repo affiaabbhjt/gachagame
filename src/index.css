@@ -2,8 +2,8 @@
 
 @layer base {
   :root {
-    --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --font-display: 'Cinzel', 'Noto Sans SC', serif;
+    --font-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Cinzel', Georgia, 'Songti SC', 'Noto Serif SC', serif;
   }
 
   body {
