@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "hsr_himeko",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "姬子",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 智识",
+    "quote": "欢迎上车，开拓者，我是星穹列车的领航员，姬子。相信我们将会共度一段有趣的旅程。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1003.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1004",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "瓦尔特",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 虚无",
+    "quote": "这片银河容得下任何的可能性，而人的命运也不应当只有上天给予的那一条道路。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1004.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_kafka",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "卡芙卡",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 虚无",
+    "quote": "嗨，星际列车的小伙伴们……嗯，你们把我逮住了。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1005.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1006",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "银狼",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 虚无",
+    "quote": "这次能让我玩得开心点吗？",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1006.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1014",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "Saber",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 毁灭",
+    "quote": "你就是我的御主吗？我的剑将由你差遣。我会全力以赴，为你带来胜利。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1014.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1015",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "Archer",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 巡猎",
+    "quote": "初次见面，叫我Archer就好。幸好你我并不是需要相互厮杀的关系，那就尽可能友好相处吧。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1015.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_bronya",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "布洛妮娅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 同谐",
+    "quote": "我是贝洛伯格『大守护者』继承人，代行银鬃铁卫统领，布洛妮娅·兰德…方才只是例行的自我介绍，叫我布洛妮娅就好。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1101.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1102",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "希儿",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 巡猎",
+    "quote": "用自己的力量去创造公平——这难道不是理所当然的事情吗？",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1102.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1104",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "杰帕德",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 存护",
+    "quote": "忠诚并非天生的美德。被效忠之人也需拥有相应的资格。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1104.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1107",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "克拉拉",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 毁灭",
+    "quote": "史瓦罗先生他…他是克拉拉的家人。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1107.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1112",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "托帕&账账",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 巡猎",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1112.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1203",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "罗刹",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 丰饶",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1203.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1204",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "景元",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1204.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1205",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "刃",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1205.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1208",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "符玄",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 存护",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1208.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_yanqing",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "彦卿",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 巡猎",
+    "quote": "「罗浮」云骑军骁卫彦卿，前来报到！开拓者老师有空的话，就来同彦卿切磋一下吧？放心，我可不会因为对手是老师您就手下留情。",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1209.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1211",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "白露",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 丰饶",
+    "quote": "",
+    "isLimited": false,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1211.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1212",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "镜流",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1212.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1213",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "丹恒•饮月",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1213.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1217",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "藿藿",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 丰饶",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1217.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1218",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "椒丘",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1218.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1220",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "飞霄",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 巡猎",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1220.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1221",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "云璃",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1221.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1222",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "灵砂",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 丰饶",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1222.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1225",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "忘归人",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1225.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1302",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "银枝",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1302.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1303",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "阮•梅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 同谐",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1303.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1304",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "砂金",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 存护",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1304.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1305",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "真理医生",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 巡猎",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1305.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1306",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "花火",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 同谐",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1306.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1307",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "黑天鹅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1307.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_acheron",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "黄泉",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 虚无",
+    "quote": "独行银河的人，无非两种渴求：找到前人的行迹、寻得自己的道路。但在祂们的注视下……后者大多止于前者。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1308.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_robin",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "知更鸟",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 同谐",
+    "quote": "晚上好，我是来自家族的歌者知更鸟。不必拘谨，这只是一次舞台下的私人问候，能为我抽些时间吗？",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1309.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_firefly",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "流萤",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 毁灭",
+    "quote": "火萤这种生物很神奇吧？它们或许会扑向火烛，或许会突然老化。但在那之前的每一个夜晚，它们的光芒会比星星更耀眼。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1310.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1313",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "星期日",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 同谐",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1313.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1314",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "翡翠",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1314.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1315",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "波提欧",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 巡猎",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1315.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1317",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "乱破",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1317.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1321",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "大丽花",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1321.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1401",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "大黑塔",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1401.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1402",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "阿格莱雅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1402.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1403",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "缇宝",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 同谐",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1403.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1404",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "万敌",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1404.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1405",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "那刻夏",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1405.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1406",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "赛飞儿",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1406.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1407",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "遐蝶",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1407.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1408",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "白厄",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1408.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1409",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "风堇",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1409.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1410",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "海瑟音",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1410.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1412",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "刻律德菈",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 同谐",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1412.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1413",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "长夜月",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1413.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1414",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "丹恒•腾荒",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 存护",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1414.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1415",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "昔涟",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1415.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_sparkle_huohua",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "火花",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 欢愉",
+    "quote": "欢迎『银河球棒侠』加入直播间！我是你的好朋友『火花』，准备好开启多巴胺满满的一天了吗？花花世界迷人眼，今天也要像火花一样耀眼哦~",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1501.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_yaoguang",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "爻光",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 欢愉",
+    "quote": "我是爻光，仙舟『玉阙』的戎韬将军，你就同他人一样，叫我『爻老板』吧。此次会面，诸般细节本可用卜算预见，但本座还是更想亲身经历一番——果然，有许多意外之喜。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1502.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1503",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "真珠",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 欢愉",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1503.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1504",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "不死途",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 巡猎",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1504.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1505",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "绯英",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "物理 · 欢愉",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1505.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_silverwolf_999",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "银狼LV.999",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "虚数 · 欢愉",
+    "quote": "LV.999的形态，完全的我，第一次见吧？高难副本走起，我带你，一键通关。",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1506.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1507",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "千冶•刃",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 虚无",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1507.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1508",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "远坂凛",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1508.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1509",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "吉尔伽美什",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 毁灭",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1509.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1510",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "姬子•启行",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 智识",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1510.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_aha",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "星神★阿哈",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 欢愉",
+    "quote": "再度启程的阿基维利，你猜，我现在是谁？漫画家，悲悼伶人，无名客，大乐透女神…在银河的剧目里，阿哈曾拥有无数假面，但从始至终，我才是舞台之上一切戏剧性的主人——群星已然为我们欢唱，准备好共赴狂欢的巡礼了吗？",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1511.png",
+    "artScale": 1.15,
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1512",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "知更鸟•晴歌",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 记忆",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1512.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1513",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "砂金•戏浪",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "量子 · 欢愉",
+    "quote": "",
+    "isLimited": true,
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1513.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1001",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "三月七",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 存护",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1001.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_danheng",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "丹恒",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 巡猎",
+    "quote": "重新介绍一下自己，我叫丹恒，担任列车的护卫，列车的智库也由我维护。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1002.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1008",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "阿兰",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 毁灭",
+    "quote": "为了保护大家受伤，本来就是一件值得自豪的事。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1008.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_asta",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "艾丝妲",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 同谐",
+    "quote": "嗨，开拓者，我是空间站『黑塔』的站长艾丝妲。要你帮忙的时候，我一定会告诉你…你放心，不和你客气。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1009.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_1013",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "黑塔",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 智识",
+    "quote": "我已经够完美了，还有什么事要做？",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1013.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1103",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "希露瓦",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 智识",
+    "quote": "摇滚明星，怎么能连这点自信都没有呢？",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1103.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1105",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "娜塔莎",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "物理 · 丰饶",
+    "quote": "没有医生在的话，真的不行呢。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1105.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_pela",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "佩拉",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 虚无",
+    "quote": "银鬃铁卫情报官，佩拉格娅·谢尔盖耶夫娜前来报到。你可以叫我佩拉。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1106.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_1108",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "桑博",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 虚无",
+    "quote": "在我这儿没有什么生意是不能谈的，只要钱到位。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1108.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "WIND"
+  },
+  {
+    "id": "hsr_1109",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "虎克",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 毁灭",
+    "quote": "你问我是谁？我就是罩着这里的老大，你可以叫我，漆黑的虎克大人！",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1109.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_lynx",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "玲可",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "量子 · 丰饶",
+    "quote": "…我是玲可，贝洛伯格雪原科考队员。工作的事情麻烦工作期间找我，其他时间…我都不在。嗯，就这样，再见。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1110.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1111",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "卢卡",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "物理 · 虚无",
+    "quote": "偷偷告诉你，冠军的秘诀就是趁着别人休息的时候刻苦训练。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1111.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1201",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "青雀",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "量子 · 智识",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1201.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1202",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "停云",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 同谐",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1202.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1206",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "素裳",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "物理 · 巡猎",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1206.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_yukong",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "驭空",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "虚数 · 同谐",
+    "quote": "你好，『星穹列车』的客人，我是『罗浮』天舶司的驭空，欢迎来到仙舟做客。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1207.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_1210",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "桂乃芬",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 虚无",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1210.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_xueyi",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "雪衣",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "量子 · 毁灭",
+    "quote": "十王司判官，雪衣。奉十王诰谕还阳行事。有事便讲，吾的时间不多。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1214.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "QUANTUM"
+  },
+  {
+    "id": "hsr_1215",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "寒鸦",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "物理 · 同谐",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1215.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PHYSICAL"
+  },
+  {
+    "id": "hsr_1223",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "貊泽",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 巡猎",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1223.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "LIGHTNING"
+  },
+  {
+    "id": "hsr_1224",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "三月七",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "虚数 · 巡猎",
+    "quote": "",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1224.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "IMAGINARY"
+  },
+  {
+    "id": "hsr_gallagher",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "加拉赫",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 丰饶",
+    "quote": "我是加拉赫，这儿的「猎犬」之一。欢迎来到梦想之地「匹诺康尼」，新手无名客。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1301.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "FIRE"
+  },
+  {
+    "id": "hsr_misha",
+    "gameId": "hsr",
+    "itemType": "character",
+    "name": "米沙",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 毁灭",
+    "quote": "我是「白日梦酒店」的门童米沙，欢迎来到匹诺康尼，请这边走，我来为你搬运行李！",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1312.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ICE"
+  },
+  {
+    "id": "hsr_lc4_ddd",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "舞！舞！舞！",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "同谐 · 光锥",
+    "quote": "「为什么虎克不能像克拉拉一样跳舞转圈圈呢…」 她握紧拳头，嘟囔起嘴，圆乎乎的面颊被毛毡帽烘得红润。 「史瓦罗先生，可以帮帮虎克么？」 不苟言笑的大机器人，一言不发地伸出机械手。 「要、要转晕啦！！可恶…快放我下来！」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/21018.png",
+    "themeColors": [
+      "#c084fc",
+      "#f472b6"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc4_gnsw",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "晚安与睡颜",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "虚无 · 光锥",
+    "quote": "静谧的灯光勾勒出尘埃的轨迹， 平稳的呼吸里有少女香甜的梦呓。 一个人影出现在她身后，悄无声息。 「啧啧啧，果然还是摘掉眼镜比较可爱嘛。」 吉他手端详着她的睡颜喃喃自语： 「晚安，爱操心的天才少女。」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/21001.png",
+    "themeColors": [
+      "#818cf8",
+      "#4c1d95"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc4_resolution",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "决心如汗珠般闪耀",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "虚无 · 光锥",
+    "quote": "拳台灯光闪耀， 却闪耀不过从背脊间滑落的汗珠。 他早已决心用自己的双拳守护重要的人们。 而给予他决心的，也正是他们 ——不管是台上台下，都站在他的背后。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/21015.png",
+    "themeColors": [
+      "#f43f5e",
+      "#7c3aed"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc4_memories",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "记忆中的模样",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "同谐 · 光锥",
+    "quote": "官邸的桌上摆放着一张老相片，在远远的一角。 偶尔目光落在上面，她总会不自觉地错开视线。 记忆中的模样虽已远去，但今天的梦仍自萦绕。",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/21004.png",
+    "themeColors": [
+      "#a855f7",
+      "#38bdf8"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc3_cog",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "轮契",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "同谐 · 光锥",
+    "quote": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。 「没有比这更和谐的声响，人人各就其位，庞大的机器应声而动。」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/20012.png",
+    "themeColors": [
+      "#60a5fa",
+      "#334155"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc3_mult",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "蕃息",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "丰饶 · 光锥",
+    "quote": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。 「当生命失却意蕴时，请继续赐以生命。」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/20015.png",
+    "themeColors": [
+      "#38bdf8",
+      "#0f766e"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc3_adversarial",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "相抗",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "巡猎 · 光锥",
+    "quote": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。 「为自由而战的人不会死，他的故事将被永远传唱。」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/20014.png",
+    "themeColors": [
+      "#38bdf8",
+      "#1e3a8a"
+    ],
+    "emblem": "CONE"
+  },
+  {
+    "id": "hsr_lc3_darting",
+    "gameId": "hsr",
+    "itemType": "lightcone",
+    "name": "锋镝",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "巡猎 · 光锥",
+    "quote": "自时光中凝取的稀薄力量。正是所有微不足道的刹那，编织成了壮绝的命运。 「飞矢在弦、挽弓逐鹿的那一刻，猎人的双眸最为清澈。」",
+    "image": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/light_cone_portrait/20000.png",
+    "themeColors": [
+      "#60a5fa",
+      "#1e293b"
+    ],
+    "emblem": "CONE"
+  }
+]

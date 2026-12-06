@@ -1,0 +1,2411 @@
+[
+  {
+    "id": "gs_diluc",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "迪卢克",
+    "title": "晨曦的暗面",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 双手剑",
+    "quote": "偶尔悠闲一下，也不错。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_qin",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "琴",
+    "title": "蒲公英骑士",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 单手剑",
+    "quote": "行动起来吧，我们不该在这里停留。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_xiao",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "魈",
+    "title": "护法夜叉",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 长柄武器",
+    "quote": "我居然沦落到如此闲散的地步，可笑。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_zhongli",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "钟离",
+    "title": "尘世闲游",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 长柄武器",
+    "quote": "旅程总有一天会迎来终点，不必匆忙。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_qiqi",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "七七",
+    "title": "冻冻回魂夜",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "我是七七，是个僵尸…啊，还要说什么来着。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_klee",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "可莉",
+    "title": "逃跑的太阳",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 法器",
+    "quote": "可莉今天又勇敢地抓到了花纹奇怪的蜥蜴！从没见过这种图案，你要看看吗？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_ayaka",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "神里绫华",
+    "title": "白鹭霜华",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "像这样悠闲安稳的时光，如果再多一点就好了…我真贪心啊。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_mona",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "莫娜",
+    "title": "星天水镜",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "占星术是对群星轨迹的阐释，而我，阿斯托洛吉斯·莫娜·梅姬斯图斯，则是世上少有的伟大的占星术士。既然你我结伴，唔……也就是说，从今以后，你就要为这全提瓦特最聪明的脑瓜负责了。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_keqing",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "刻晴",
+    "title": "霆霓快雨",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 单手剑",
+    "quote": "我是刻晴，璃月七星中的「玉衡」。变革的时机已经到来，维持了千年的秩序即将被改写。这历史性的时刻，你愿意和我一起见证吗？",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_ganyu",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "甘雨",
+    "title": "循循守月",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 弓",
+    "quote": "安逸的氛围…喜欢。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_albedo",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "阿贝多",
+    "title": "白垩之子",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 单手剑",
+    "quote": "风景不错，趁着休息，就把这一幕画下来吧。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_tartaglia",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "达达利亚",
+    "title": "「公子」",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 弓",
+    "quote": "在这干站着，也不会有对手找上门的。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_raiden",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "雷电将军",
+    "title": "一心净土",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "无须行礼，此身虽然尊贵殊胜，不过此般前来，是想要做些微服游历民间的事。我看上了你的身手，现在你就是我的御侧保镖了。不用担心，遇到危险，我会出手的。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_yoimiya",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "宵宫",
+    "title": "琉焰华舞",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 弓",
+    "quote": "烟花易逝，人情长存。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_venti",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "温迪",
+    "title": "风色诗人",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 弓",
+    "quote": "嗯…想接着听下去的话，送我一个苹果吧。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_kokomi",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "珊瑚宫心海",
+    "title": "真珠之智",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "八重堂出版的许多作品，深入浅出地阐明了兵法原理，我很喜欢。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_kazuha",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "枫原万叶",
+    "title": "红叶逐荒波",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 单手剑",
+    "quote": "见到了这么美丽的景色，自然会产生云游四海的想法吧？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_hutao",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "胡桃",
+    "title": "雪霁梅香",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 长柄武器",
+    "quote": "不如去我那儿喝杯茶？嘿~",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_yae",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "八重神子",
+    "title": "浮世笑百姿",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 法器",
+    "quote": "最近八重堂穿越异世的小说也太多了，哼，就对自己的世界如此不满吗。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_yelan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "夜兰",
+    "title": "兰生幽谷",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 弓",
+    "quote": "线人来信了，嗯，看来又出现了新的变数。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_eula",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "优菈",
+    "title": "浪沫的旋舞",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 双手剑",
+    "quote": "骑士和贵族的礼仪一脉相承，只是前者脚踏实地，简化了繁文缛节。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_ayato",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "神里绫人",
+    "title": "磐祭叶守",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 单手剑",
+    "quote": "好像忘带什么东西了…算了，等想起来的时候再差人送来好了。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_nahida",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "纳西妲",
+    "title": "白草净华",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 法器",
+    "quote": "初次见面，我已经关注你很久了。我叫纳西妲，别看我像个孩子，我比任何一位大人都了解这个世界。所以，我可以用我的知识，换取你路上的见闻吗？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_itto",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "荒泷一斗",
+    "title": "花坂豪快",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 双手剑",
+    "quote": "嘿嘿，荒泷天下第一斗到此一游！ 哈哈哈哈…咳…",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_nilou",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "妮露",
+    "title": "莲光落舞筵",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 单手剑",
+    "quote": "先这样…下一个动作是…这样吧，嗯…嗯！",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_tighnari",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "提纳里",
+    "title": "浅蔚轻行",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 弓",
+    "quote": "将树叶夹在干燥的纸页之间简单压制，就能做成好看又好用的书签了。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_wanderer",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "流浪者",
+    "title": "久世浮倾",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 法器",
+    "quote": "这世上没有纯粹的自由。风也会有吹到头的时候。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_shenhe",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "申鹤",
+    "title": "孤辰茕怀",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 长柄武器",
+    "quote": "人间的归宿是一种奢望，我早已习惯跟山川与鸟兽作伴了。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_cyno",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "赛诺",
+    "title": "缄秘的裁遣",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "善与恶，最终都会被称量。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_neuvillette",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "那维莱特",
+    "title": "谕告的潮音",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "您好，我是枫丹的最高审判官，称呼我的姓氏那维莱特就可以。并不是想要疏远您的意思，但太过亲近会被人怀疑司法体系的不公。有什么诉求的话——当然，合法范围内——我们可以坐下来谈一谈……",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_furina",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "芙宁娜",
+    "title": "不休独舞",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 单手剑",
+    "quote": "站在那里做什么？该不会是因为太激动，说不出话了吧？没错，站在你面前的是枫丹人人皆知的大明星——芙宁娜喔。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_dehya",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "迪希雅",
+    "title": "炽鬃之狮",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 双手剑",
+    "quote": "你问佣兵的工作原则？嗯…很简单，谁出的钱多，就给谁办事。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_wriothesley",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "莱欧斯利",
+    "title": "寂罪的密使",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 法器",
+    "quote": "如果看到我背后粘着美露莘画的贴纸，帮我揭掉吧？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_alhatham",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "艾尔海森",
+    "title": "诲韬诤言",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 单手剑",
+    "quote": "书记官的工作很简单，我就是因此才做了这个职位。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_baizhuer",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "白术",
+    "title": "遵生合和",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 法器",
+    "quote": "白术：这一路上的无限风光，得慢慢欣赏才有意趣。 长生：你是不是跑不动了？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_liuyun",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "闲云",
+    "title": "鸾音鹤信",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 法器",
+    "quote": "机关术奥妙无穷，并非三言两语能道明。但为什么每次都会把人聊困呢？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_liney",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "林尼",
+    "title": "惑光幻戏",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 弓",
+    "quote": "大魔术师就在面前，还有心思东张西望吗？这样可就要错过最精彩的一幕咯！",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_sigewinne",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "希格雯",
+    "title": "龙女妙变",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 弓",
+    "quote": "没有哦，我没有在你背后贴贴纸。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_chiori",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "千织",
+    "title": "鸣雷的裁锦师",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 单手剑",
+    "quote": "我来决定自己该怎么走，要成为谁。没人能对我指手画脚。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_emilie",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "艾梅莉埃",
+    "title": "千缕之踪",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 长柄武器",
+    "quote": "突然有了新的灵感…请稍等片刻，容我记录下来。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_mualani",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "玛拉妮",
+    "title": "哗啦啦逐浪客",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "「出来玩」最重要的就是「出来」，只要你来了，剩下的全都交给我来安排吧。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_arlecchino",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "阿蕾奇诺",
+    "title": "孤暝厄月",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 长柄武器",
+    "quote": "不要一直盯着我的眼睛，不保证你会看到什么。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_clorinde",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "克洛琳德",
+    "title": "秉烛狝影",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 单手剑",
+    "quote": "我在决斗中遇见过不少对手，他们大部分都落败了，剩下的则主动投降…我有没有输过？没有。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_chasca",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "恰斯卡",
+    "title": "巡宇翦定",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 弓",
+    "quote": "如果迷失了方向，不如飞到高处去看看吧。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_kinich",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "基尼奇",
+    "title": "回火之狩",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 双手剑",
+    "quote": "基尼奇：阿乔性情乖戾，多数时候，不必听信它的话。 阿乔：基尼奇！！你有本事就放我出来——！",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_mizuki",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "梦见月瑞希",
+    "title": "绮梦缱绻",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 法器",
+    "quote": "昨晚的梦境…味道很美妙，感谢你与我分享。",
+    "isLimited": false,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_navia",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "娜维娅",
+    "title": "明花蔓舵",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 双手剑",
+    "quote": "好想去旅游呀——！去哪无所谓啦，主要是想跟朋友们一起玩，嘿嘿。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_escoffier",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "爱可菲",
+    "title": "明绚千韵",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 长柄武器",
+    "quote": "最近有什么新的交响乐唱片吗…适当更换烹饪时的背景音乐，有助于找到新的灵感，制作不同的菜肴…",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_mavuika",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "玛薇卡",
+    "title": "焚夜以炎",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 双手剑",
+    "quote": "探索与挑战…嗯，冒险家的生活很合我的胃口。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_varesa",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "瓦雷莎",
+    "title": "悠暇豪劲",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 法器",
+    "quote": "爸爸妈妈都说，不管有多忙，饿了的时候都要开开心心吃个饱！所以我喜欢把吃的叠高高，「呼」一下，压在一起。既能吃得心满意足，又不怎么花时间。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_citlali",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "茜特菈莉",
+    "title": "白星黑曜",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 法器",
+    "quote": "基、基本上八重堂出版过的小说我都看过。也、也不奇怪吧！",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_skirknew",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "丝柯克",
+    "title": "虚渊暗星",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "深渊就像世界的影子。它一直在那里，永远不凋亡。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_SkirkNew.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_lauma",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "菈乌玛",
+    "title": "永月的祀歌",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 法器",
+    "quote": "即使不在夜晚，即使看不到天空，月光也从未消散。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_zibai",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "兹白",
+    "title": "驹隙隐泉",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 单手剑",
+    "quote": "天下从来共云雨，明月何曾是他乡…",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_flins",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "菲林斯",
+    "title": "诡灯陌影",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "让我们对人类的复杂性和丰富性保有一点耐心，少数人的荒唐卑劣不值得我们激愤。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_linnea",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "莉奈娅",
+    "title": "博闻异旅",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 弓",
+    "quote": "你好！我叫莉奈娅，是冒险家协会的顾问，这个小家伙是露米，是我的伙伴。关于野外冒险你有什么想知道的，尽管问我好啦！",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_ineffa",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "伊涅芙",
+    "title": "轰隆雷鸣波",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "正在确认今日待办事项…还有要追加的指令吗？没关系，稍后补充也可以，我很习惯。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_durin",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "杜林",
+    "title": "「不熄灭的火」",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 单手剑",
+    "quote": "每天都是故事里新的一页，翻页前我想好好体验每一处风景，每一个注脚。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_columbina",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "哥伦比娅",
+    "title": "空月归乡",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "我的歌并不为谁而唱。但如果有人驻足聆听，我希望他能从中获得片刻的安宁。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_varka",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "法尔伽",
+    "title": "北风骑士",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 双手剑",
+    "quote": "人逢喜事千杯少，没喜事也少不了…哈哈…",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_xilonen",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "希诺宁",
+    "title": "焮火铸魂",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "岩 · 单手剑",
+    "quote": "唉，阳台上的那盆花又枯了，我明明每天都给它浇水…难道这次是浇太多了？",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_nefer",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "奈芙尔",
+    "title": "湮沙的秘闻",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "草 · 法器",
+    "quote": "阿舍鲁为什么在柜台上？喔，那是它在进行招待客人的工作。阿舍鲁得自力更生，为自己挣点猫粮。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_marionettenew",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "桑多涅",
+    "title": "镜水析谬",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 双手剑",
+    "quote": "差不多该约一次茶会了吧？也不知道其他人有没有空。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_vodyanitsa",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "沃雅妮莎",
+    "title": "幽歌萦渊",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "水 · 法器",
+    "quote": "…嗯？你小声点，我好像又听见有人在说悄悄话，嘻嘻嘻，让我仔细听听看…",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_nicole",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "尼可",
+    "title": "喧寂于心",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "火 · 法器",
+    "quote": "嗯…不是个好点子。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nicole.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_mitya",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "米提亚",
+    "title": "列律名虚",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "雷 · 法器",
+    "quote": "呃啊…我是很想聊聊工作趣闻啦，可围巾老是不让。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_vesna",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "薇斯纳",
+    "title": "雪宴之锋",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "风 · 单手剑",
+    "quote": "冬契军只听命于女皇陛下，当然不能随随便便就为你效劳了。但，风仙薇斯纳可以噢，亲爱的朋友。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_odette",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "奥黛塔",
+    "title": "翾风回雪",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "如果没有别的事情的话，我先去练习舞蹈了。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_lohen",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "洛恩",
+    "title": "恣锐锋镞",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冰 · 长柄武器",
+    "quote": "想要成为队长，光有「队长级」的实力可不够。更重要的是…呵，我也不知道，不然我已经成队长了。",
+    "isLimited": true,
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_beidou",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "北斗",
+    "title": "无冕的龙王",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 双手剑",
+    "quote": "我是北斗，听过我的「南十字」船队吗？如果你也喜欢冒险，那就跟着我吧。我罩你。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_ambor",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "安柏",
+    "title": "飞行冠军",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 弓",
+    "quote": "好想跑一会儿步呀。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_barbara",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "芭芭拉",
+    "title": "闪耀偶像",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "水 · 法器",
+    "quote": "再这样站下去，会…想睡觉的…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_ningguang",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "凝光",
+    "title": "掩月天权",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 法器",
+    "quote": "就算古玩价值连城，给人的快乐也只有刚拥有的一瞬。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_xingqiu",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "行秋",
+    "title": "少年春衫薄",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "水 · 单手剑",
+    "quote": "「有时明月无人夜，独向昭潭制恶龙。」",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_bennett",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "班尼特",
+    "title": "命运试金石",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 单手剑",
+    "quote": "这就是你的冒险团吗？真好啊…又热闹，又有人情味。啊，我是「班尼冒险团」的团长班尼特！能把我列入你们的合作伙伴吗？拜托了！",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_lisa",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "丽莎",
+    "title": "蔷薇魔女",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 法器",
+    "quote": "明明是该喝下午茶的时间。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_xiangling",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "香菱",
+    "title": "万民百味",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 长柄武器",
+    "quote": "要吃点点心休息一下吗？我准备了一箩！",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_fischl",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "菲谢尔",
+    "title": "断罪皇女！！",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 弓",
+    "quote": "我听见命运的嚅嗫，低声呼唤我之尊名…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_chongyun",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "重云",
+    "title": "雪融有踪",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 双手剑",
+    "quote": "方士驱邪一靠咒术，二赖武艺。另辟蹊径亦可，但终非正道。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_diona",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "迪奥娜",
+    "title": "猫尾特调",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 弓",
+    "quote": "哈~~好舒服，身体都变得更柔软了。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_sucrose",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "砂糖",
+    "title": "无害甜度",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 法器",
+    "quote": "那是什么？啊…不见了，我可以去看看吗！",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_kaeya",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "凯亚",
+    "title": "寒风剑士",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "没想到你也知道忙里偷闲。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_rosaria",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "罗莎莉亚",
+    "title": "棘冠恩典",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 长柄武器",
+    "quote": "还不走吗？",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_noel",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "诺艾尔",
+    "title": "未授勋之花",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 双手剑",
+    "quote": "交给我吧！什么都可以交给我！——对了，你要拜托我做什么来着？我还没来得及听…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_razor",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "雷泽",
+    "title": "狼少年",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 双手剑",
+    "quote": "唔，兔子的味道…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_sara",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "九条裟罗",
+    "title": "黑羽鸣镝",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 弓",
+    "quote": "我的名字是九条裟罗，你记不住也无妨，只需知道：我将永远护卫稻妻、践行鸣神的意志，不论神鬼，遇敌必除！呼…别紧张，既然答应与你并肩，我自当尽心尽职。大义外的事情，我不会计较的。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_sayu",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "早柚",
+    "title": "忍里之貉",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 双手剑",
+    "quote": "呼啊…呼噜呼噜——",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_xinyan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "辛焱",
+    "title": "燥热旋律",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 双手剑",
+    "quote": "摇滚不可缺少的，就是激情——喂，别发呆了，快动起来！",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_tohma",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "托马",
+    "title": "渡来介者",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 长柄武器",
+    "quote": "嗯…找个时间一起吃顿好的怎么样，我请客。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_gorou",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "五郎",
+    "title": "戎犬锵锵",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 弓",
+    "quote": "枕戈坐甲，才能应对变数。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_feiyan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "烟绯",
+    "title": "智明无邪",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 法器",
+    "quote": "律法既是约束，也是工具，请你千万记住哦！记不住的话，我就多给你念叨两遍。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_collei",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "柯莱",
+    "title": "萃念初蘖",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "草 · 弓",
+    "quote": "见习巡林员柯莱，前来报到！我会保障你在林间出行时的安全——呼，总算能说出这句出场词了，我没念错字吧…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_dori",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "多莉",
+    "title": "梦园藏金",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 双手剑",
+    "quote": "我爱摩拉，摩拉爱我，啦啦啦。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_momoka",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "绮良良",
+    "title": "檐宇猫游",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "草 · 单手剑",
+    "quote": "唔…包裹里装了什么呢？好好奇…不行不行，不能看客户的东西。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_shinobu",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "久岐忍",
+    "title": "烦恼刈除",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 单手剑",
+    "quote": "有麻烦事要处理的话，直接告诉我就好，我来摆平。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_heizo",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "鹿野院平藏",
+    "title": "心朝乂安",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 法器",
+    "quote": "唔…我好像闻到了罪案的味道。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_layla",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "莱依拉",
+    "title": "绮思晚星",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 单手剑",
+    "quote": "就算我们不抬头仰望，星空，也永远注视着我们。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_yaoyao",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "瑶瑶",
+    "title": "仙蕊玲珑",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "草 · 长柄武器",
+    "quote": "「明日复明日，明日何其多…」总之，快快行动起来吧。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_yunjin",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "云堇",
+    "title": "红毹婵娟",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 长柄武器",
+    "quote": "这两天总觉得身上腰封有点紧，难道…我胖了？",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_faruzan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "珐露珊",
+    "title": "机逐封秘",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 弓",
+    "quote": "都过去一百年了，教令院的这些傻规矩怎么一点没改啊…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_mika",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "米卡",
+    "title": "晴霜的标绘",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 长柄武器",
+    "quote": "赶快调整好状态，不知道下个任务什么时候会来。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_charlotte",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "夏洛蒂",
+    "title": "朗镜索真",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 法器",
+    "quote": "初次见面，我是《蒸汽鸟报》记者夏洛蒂，很高兴见到你。有空的话，你愿意接受我的专项访谈吗？记者的直觉告诉我，你的身上能挖掘出不少爆炸性新闻。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_chevreuse",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "夏沃蕾",
+    "title": "明律决罚",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 长柄武器",
+    "quote": "初次见面…我是枫丹特巡队队长夏沃蕾，寒暄就免了，有什么棘手的案件需要处理吗？",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_kaveh",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "卡维",
+    "title": "天穹之镜",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "草 · 双手剑",
+    "quote": "懂得欣赏美是一种好的品德。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "DENDRO"
+  },
+  {
+    "id": "gs_candace",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "坎蒂丝",
+    "title": "浮金的誓愿",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "水 · 长柄武器",
+    "quote": "为了保护珍贵之物，只有盾是不够的。所以…我才会握起枪。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_freminet",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "菲米尼",
+    "title": "潜怀遐梦",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冰 · 双手剑",
+    "quote": "想去无人的海底，一个人安静地待着…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CRYO"
+  },
+  {
+    "id": "gs_linette",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "琳妮特",
+    "title": "丽影绮行",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 单手剑",
+    "quote": "茶泡好了，接下来可以休息一会儿了。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_sethos",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "赛索斯",
+    "title": "衡明知度",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 弓",
+    "quote": "过度思考「为什么」很容易钻牛角尖，不如放过自己。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_kachina",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "卡齐娜",
+    "title": "斑金矿朴",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 长柄武器",
+    "quote": "啊…我刚刚发现有块砖没有堆整齐。怎么办？现在感觉心里有只小龙在不停地挠啊挠。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_olorun",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "欧洛伦",
+    "title": "深黯的谜烟",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 弓",
+    "quote": "你听谁说的烟谜主里都是怪人？我以为只有我一个。还有谁啊？",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_iansan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "伊安珊",
+    "title": "熔石百炼",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "今天的指标还不够，再做一组吧。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_lanyan",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "蓝砚",
+    "title": "翦玉编春",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 法器",
+    "quote": "今天的计划？嗯…听随当下的心意而动。明天也是，每天都是，嘻嘻。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_aino",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "爱诺",
+    "title": "妙械咣咣铛",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "水 · 双手剑",
+    "quote": "好久没吃甜点了，脑子像生锈的螺丝转不动了…决定了！今天的晚餐我要吃五碟蛋卷！就算伊涅芙进入超级生气模式也拦不下我。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_ifa",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "伊法",
+    "title": "蔚风引灵",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 法器",
+    "quote": "哎，世界上哪有那么多一劳永逸的好事。休息够了就动起来吧。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_illuga",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "叶洛亚",
+    "title": "魇夜燃芯",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "岩 · 长柄武器",
+    "quote": "越是平静的地方，就越有可能隐藏着危险…我也不知道这话对不对，但警惕点总没错。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GEO"
+  },
+  {
+    "id": "gs_dahlia",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "塔利雅",
+    "title": "颂礼祝祭",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "水 · 单手剑",
+    "quote": "你听到了吗？风中的声音…好像有人被石子敲到了头？",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HYDRO"
+  },
+  {
+    "id": "gs_jahoda",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "雅珂达",
+    "title": "系风攘影",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 弓",
+    "quote": "唔…老板什么时候给我涨点工资呢，还有好多想买的东西…",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_alyosha",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "阿罗夏",
+    "title": "疾掠弋缇",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 长柄武器",
+    "quote": "打靶练出来的枪法和打猎练出来的枪法，完全不能相提并论。当然，还有一种枪法是打仗练出来的，嗯…不说也罢。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_gaming",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "嘉明",
+    "title": "骏猊頕首",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "火 · 双手剑",
+    "quote": "咚咚锵，睁眼！咚咚咚咚锵，洗须！唔…不好不好，还要练多点先。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "PYRO"
+  },
+  {
+    "id": "gs_valeriy",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "瓦列里",
+    "title": "霆骇军垒",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "雷 · 单手剑",
+    "quote": "时间节点已到，该检查各单位的训练进度了。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "gs_prune",
+    "gameId": "genshin",
+    "itemType": "character",
+    "name": "布伦妮",
+    "title": "稚梦归心",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "风 · 法器",
+    "quote": "艾莉丝——别躲了！我迟早会找到你的，给我等着！",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ANEMO"
+  },
+  {
+    "id": "gs_w4_favonius",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "西风剑",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "单手剑",
+    "quote": "西风骑士团的制式长剑。轻快锐利之余，也能轻易导出元素力量。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Sword_Zephyrus.png",
+    "themeColors": [
+      "#a78bfa",
+      "#38bdf8"
+    ],
+    "emblem": "SWORD"
+  },
+  {
+    "id": "gs_w4_sacrificial",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "祭礼剑",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "单手剑",
+    "quote": "在漫长岁月中石化的道具剑，上面的仪式性装饰依然清晰可见。拥有受时间之风冲刷的祝福力量。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Sword_Fossil.png",
+    "themeColors": [
+      "#818cf8",
+      "#6366f1"
+    ],
+    "emblem": "SWORD"
+  },
+  {
+    "id": "gs_w4_widsith",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "流浪乐章",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "法器",
+    "quote": "记载着歌谱的厚重记事簿。尽管遭受了虫蛀和风化，残留的手迹仍透露出力量。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Catalyst_Troupe.png",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "CATALYST"
+  },
+  {
+    "id": "gs_w4_dragonsbane",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "匣里灭辰",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "长柄武器",
+    "quote": "金龙缠绕的长枪，轻快锐利无比。大抵真能轻易屠龙。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Pole_Stardust.png",
+    "themeColors": [
+      "#f97316",
+      "#b91c1c"
+    ],
+    "emblem": "POLEARM"
+  },
+  {
+    "id": "gs_w3_harbinger",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "黎明神剑",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "单手剑",
+    "quote": "一把曾经耀若朝阳的宝剑，掌握它的人会获得「自我感觉良好」的力量加持。剑身上的发光材料已经褪去。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Sword_Dawn.png",
+    "themeColors": [
+      "#38bdf8",
+      "#1e3a8a"
+    ],
+    "emblem": "SWORD"
+  },
+  {
+    "id": "gs_w3_ttds",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "讨龙英杰谭",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "法器",
+    "quote": "五名英雄踏上屠龙征途的虚构故事。文笔很差，结构散乱。失败的教训是这本书所拥有的伟大力量。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Catalyst_Pulpfic.png",
+    "themeColors": [
+      "#60a5fa",
+      "#312e81"
+    ],
+    "emblem": "CATALYST"
+  },
+  {
+    "id": "gs_w3_slingshot",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "弹弓",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "弓",
+    "quote": "其实就是一把弓。在无数的改进和实验中，发明出究极弹弓的人发现自己做了一把弓。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Bow_Sling.png",
+    "themeColors": [
+      "#38bdf8",
+      "#0f766e"
+    ],
+    "emblem": "BOW"
+  },
+  {
+    "id": "gs_w3_blacktassel",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "黑缨枪",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "长柄武器",
+    "quote": "解决了白缨容易弄脏问题的绝世好枪。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Pole_Noire.png",
+    "themeColors": [
+      "#64748b",
+      "#1e3a8a"
+    ],
+    "emblem": "POLEARM"
+  },
+  {
+    "id": "gs_w3_debateclub",
+    "gameId": "genshin",
+    "itemType": "weapon",
+    "name": "以理服人",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "双手剑",
+    "quote": "精钢打造的趁手大铁棒子。最好的理论依据。",
+    "image": "https://gi.yatta.moe/assets/UI/UI_Gacha_EquipIcon_Claymore_Reasoning.png",
+    "themeColors": [
+      "#38bdf8",
+      "#334155"
+    ],
+    "emblem": "CLAYMORE"
+  }
+]

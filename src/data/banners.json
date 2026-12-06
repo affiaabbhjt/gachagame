@@ -1,0 +1,5591 @@
+[
+  {
+    "id": "genshin_first_0_gs_mitya",
+    "gameId": "genshin",
+    "name": "万序衍盈",
+    "version": "7.2上半",
+    "subtitle": "米提亚",
+    "featured5Ids": [
+      "gs_mitya"
+    ],
+    "featured4Ids": [
+      "gs_valeriy",
+      "gs_charlotte",
+      "gs_rosaria"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "当期",
+    "era": "7.x",
+    "startTime": "2026-11-03",
+    "isCurrent": true
+  },
+  {
+    "id": "genshin_first_1_gs_vesna",
+    "gameId": "genshin",
+    "name": "煦风欢舞时",
+    "version": "7.1上半",
+    "subtitle": "薇斯纳",
+    "featured5Ids": [
+      "gs_vesna"
+    ],
+    "featured4Ids": [
+      "gs_diona",
+      "gs_faruzan",
+      "gs_chongyun"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "7.x",
+    "startTime": "2026-09-22"
+  },
+  {
+    "id": "genshin_first_2_gs_vodyanitsa",
+    "gameId": "genshin",
+    "name": "涌浪叙歌",
+    "version": "7.1上半",
+    "subtitle": "沃雅妮莎",
+    "featured5Ids": [
+      "gs_vodyanitsa"
+    ],
+    "featured4Ids": [
+      "gs_diona",
+      "gs_faruzan",
+      "gs_chongyun"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "7.x",
+    "startTime": "2026-09-22"
+  },
+  {
+    "id": "genshin_first_3_gs_odette",
+    "gameId": "genshin",
+    "name": "冰绡鹄影",
+    "version": "7.0上半",
+    "subtitle": "奥黛塔",
+    "featured5Ids": [
+      "gs_odette"
+    ],
+    "featured4Ids": [
+      "gs_alyosha",
+      "gs_sucrose",
+      "gs_linette"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "7.x",
+    "startTime": "2026-08-11"
+  },
+  {
+    "id": "genshin_first_4_gs_marionettenew",
+    "gameId": "genshin",
+    "name": "镜中的茶宴",
+    "version": "月之八上半",
+    "subtitle": "桑多涅",
+    "featured5Ids": [
+      "gs_marionettenew"
+    ],
+    "featured4Ids": [
+      "gs_beidou",
+      "gs_diona",
+      "gs_freminet"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-06-30"
+  },
+  {
+    "id": "genshin_first_5_gs_lohen",
+    "gameId": "genshin",
+    "name": "霜锋夜白",
+    "version": "月之七下半",
+    "subtitle": "洛恩",
+    "featured5Ids": [
+      "gs_lohen"
+    ],
+    "featured4Ids": [
+      "gs_mika",
+      "gs_xiangling",
+      "gs_bennett"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-06-09"
+  },
+  {
+    "id": "genshin_first_6_gs_nicole",
+    "gameId": "genshin",
+    "name": "炽天的默想曲",
+    "version": "月之七上半",
+    "subtitle": "尼可",
+    "featured5Ids": [
+      "gs_nicole"
+    ],
+    "featured4Ids": [
+      "gs_prune",
+      "gs_razor",
+      "gs_fischl"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-05-19"
+  },
+  {
+    "id": "genshin_first_7_gs_linnea",
+    "gameId": "genshin",
+    "name": "呀吼吼博物志",
+    "version": "月之六上半",
+    "subtitle": "莉奈娅",
+    "featured5Ids": [
+      "gs_linnea"
+    ],
+    "featured4Ids": [
+      "gs_illuga",
+      "gs_aino",
+      "gs_noel"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-04-07"
+  },
+  {
+    "id": "genshin_first_8_gs_varka",
+    "gameId": "genshin",
+    "name": "北风的凯旋歌",
+    "version": "月之五上半",
+    "subtitle": "法尔伽",
+    "featured5Ids": [
+      "gs_varka"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_xiangling",
+      "gs_sucrose"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-02-24"
+  },
+  {
+    "id": "genshin_first_9_gs_zibai",
+    "gameId": "genshin",
+    "name": "华黍由仪",
+    "version": "月之四下半",
+    "subtitle": "兹白",
+    "featured5Ids": [
+      "gs_zibai"
+    ],
+    "featured4Ids": [
+      "gs_gorou",
+      "gs_aino",
+      "gs_illuga"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-02-03"
+  },
+  {
+    "id": "genshin_first_10_gs_columbina",
+    "gameId": "genshin",
+    "name": "伴月同眠",
+    "version": "月之四上半",
+    "subtitle": "哥伦比娅",
+    "featured5Ids": [
+      "gs_columbina"
+    ],
+    "featured4Ids": [
+      "gs_fischl",
+      "gs_sethos",
+      "gs_ifa"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2026-01-13"
+  },
+  {
+    "id": "genshin_first_11_gs_durin",
+    "gameId": "genshin",
+    "name": "白礜赤成",
+    "version": "月之三上半",
+    "subtitle": "杜林",
+    "featured5Ids": [
+      "gs_durin"
+    ],
+    "featured4Ids": [
+      "gs_jahoda",
+      "gs_bennett",
+      "gs_faruzan"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2025-12-03"
+  },
+  {
+    "id": "genshin_first_12_gs_nefer",
+    "gameId": "genshin",
+    "name": "赤沙的诱言",
+    "version": "月之二上半",
+    "subtitle": "奈芙尔",
+    "featured5Ids": [
+      "gs_nefer"
+    ],
+    "featured4Ids": [
+      "gs_xingqiu",
+      "gs_collei",
+      "gs_yaoyao"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2025-10-21"
+  },
+  {
+    "id": "genshin_first_13_gs_flins",
+    "gameId": "genshin",
+    "name": "孤灯夜访",
+    "version": "月之一下半",
+    "subtitle": "菲林斯",
+    "featured5Ids": [
+      "gs_flins"
+    ],
+    "featured4Ids": [
+      "gs_sucrose",
+      "gs_dori",
+      "gs_aino"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2025-09-30"
+  },
+  {
+    "id": "genshin_first_14_gs_lauma",
+    "gameId": "genshin",
+    "name": "苍林月祷",
+    "version": "月之一上半",
+    "subtitle": "菈乌玛",
+    "featured5Ids": [
+      "gs_lauma"
+    ],
+    "featured4Ids": [
+      "gs_barbara",
+      "gs_shinobu",
+      "gs_kaveh"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "月之版本",
+    "startTime": "2025-09-09"
+  },
+  {
+    "id": "genshin_first_15_gs_ineffa",
+    "gameId": "genshin",
+    "name": "聚星源动",
+    "version": "5.8上半",
+    "subtitle": "伊涅芙",
+    "featured5Ids": [
+      "gs_ineffa"
+    ],
+    "featured4Ids": [
+      "gs_fischl",
+      "gs_xingqiu",
+      "gs_sethos"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-07-30"
+  },
+  {
+    "id": "genshin_first_16_gs_skirknew",
+    "gameId": "genshin",
+    "name": "虚星临渡",
+    "version": "5.7上半",
+    "subtitle": "丝柯克",
+    "featured5Ids": [
+      "gs_skirknew"
+    ],
+    "featured4Ids": [
+      "gs_diona",
+      "gs_dahlia",
+      "gs_candace"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-06-18"
+  },
+  {
+    "id": "genshin_first_17_gs_escoffier",
+    "gameId": "genshin",
+    "name": "莓色香颂",
+    "version": "5.6上半",
+    "subtitle": "爱可菲",
+    "featured5Ids": [
+      "gs_escoffier"
+    ],
+    "featured4Ids": [
+      "gs_layla",
+      "gs_olorun",
+      "gs_ifa"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-05-07"
+  },
+  {
+    "id": "genshin_first_18_gs_varesa",
+    "gameId": "genshin",
+    "name": "饫宴角戏",
+    "version": "5.5上半",
+    "subtitle": "瓦雷莎",
+    "featured5Ids": [
+      "gs_varesa"
+    ],
+    "featured4Ids": [
+      "gs_gaming",
+      "gs_chevreuse",
+      "gs_iansan"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-03-26"
+  },
+  {
+    "id": "genshin_first_19_gs_mizuki",
+    "gameId": "genshin",
+    "name": "浮枕朝颜",
+    "version": "5.4上半",
+    "subtitle": "梦见月瑞希",
+    "featured5Ids": [
+      "gs_mizuki"
+    ],
+    "featured4Ids": [
+      "gs_xiangling",
+      "gs_sayu",
+      "gs_gorou"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-02-12"
+  },
+  {
+    "id": "genshin_first_20_gs_mavuika",
+    "gameId": "genshin",
+    "name": "宿古的赫炎",
+    "version": "5.3上半",
+    "subtitle": "玛薇卡",
+    "featured5Ids": [
+      "gs_mavuika"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_diona",
+      "gs_kachina"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-01-01"
+  },
+  {
+    "id": "genshin_first_21_gs_citlali",
+    "gameId": "genshin",
+    "name": "星边夜语",
+    "version": "5.3上半",
+    "subtitle": "茜特菈莉",
+    "featured5Ids": [
+      "gs_citlali"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_diona",
+      "gs_kachina"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2025-01-01"
+  },
+  {
+    "id": "genshin_first_22_gs_chasca",
+    "gameId": "genshin",
+    "name": "饮羽散红",
+    "version": "5.2上半",
+    "subtitle": "恰斯卡",
+    "featured5Ids": [
+      "gs_chasca"
+    ],
+    "featured4Ids": [
+      "gs_olorun",
+      "gs_barbara",
+      "gs_sucrose"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2024-11-20"
+  },
+  {
+    "id": "genshin_first_23_gs_xilonen",
+    "gameId": "genshin",
+    "name": "煅火的祝赐",
+    "version": "5.1上半",
+    "subtitle": "希诺宁",
+    "featured5Ids": [
+      "gs_xilonen"
+    ],
+    "featured4Ids": [
+      "gs_collei",
+      "gs_dori",
+      "gs_candace"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2024-10-09"
+  },
+  {
+    "id": "genshin_first_24_gs_kinich",
+    "gameId": "genshin",
+    "name": "巡火猎秘",
+    "version": "5.0下半",
+    "subtitle": "基尼奇",
+    "featured5Ids": [
+      "gs_kinich"
+    ],
+    "featured4Ids": [
+      "gs_sara",
+      "gs_tohma",
+      "gs_chevreuse"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2024-09-17"
+  },
+  {
+    "id": "genshin_first_25_gs_mualani",
+    "gameId": "genshin",
+    "name": "鲨鲨逐浪游",
+    "version": "5.0上半",
+    "subtitle": "玛拉妮",
+    "featured5Ids": [
+      "gs_mualani"
+    ],
+    "featured4Ids": [
+      "gs_kachina",
+      "gs_bennett",
+      "gs_xinyan"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "5.x",
+    "startTime": "2024-08-28"
+  },
+  {
+    "id": "genshin_first_26_gs_emilie",
+    "gameId": "genshin",
+    "name": "凝露轻芳",
+    "version": "4.8下半",
+    "subtitle": "艾梅莉埃",
+    "featured5Ids": [
+      "gs_emilie"
+    ],
+    "featured4Ids": [
+      "gs_razor",
+      "gs_feiyan",
+      "gs_xiangling"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-08-06"
+  },
+  {
+    "id": "genshin_first_27_gs_sigewinne",
+    "gameId": "genshin",
+    "name": "柔柔海露心",
+    "version": "4.7下半",
+    "subtitle": "希格雯",
+    "featured5Ids": [
+      "gs_sigewinne"
+    ],
+    "featured4Ids": [
+      "gs_noel",
+      "gs_rosaria",
+      "gs_gaming"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-06-25"
+  },
+  {
+    "id": "genshin_first_28_gs_clorinde",
+    "gameId": "genshin",
+    "name": "流霆贯夜",
+    "version": "4.7上半",
+    "subtitle": "克洛琳德",
+    "featured5Ids": [
+      "gs_clorinde"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_tohma",
+      "gs_sethos"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-06-05"
+  },
+  {
+    "id": "genshin_first_29_gs_arlecchino",
+    "gameId": "genshin",
+    "name": "炉边烬影",
+    "version": "4.6上半",
+    "subtitle": "阿蕾奇诺",
+    "featured5Ids": [
+      "gs_arlecchino"
+    ],
+    "featured4Ids": [
+      "gs_freminet",
+      "gs_linette",
+      "gs_xiangling"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-04-24"
+  },
+  {
+    "id": "genshin_first_30_gs_chiori",
+    "gameId": "genshin",
+    "name": "千云绘羽织",
+    "version": "4.5上半",
+    "subtitle": "千织",
+    "featured5Ids": [
+      "gs_chiori"
+    ],
+    "featured4Ids": [
+      "gs_gorou",
+      "gs_yunjin",
+      "gs_dori"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-03-13"
+  },
+  {
+    "id": "genshin_first_31_gs_liuyun",
+    "gameId": "genshin",
+    "name": "云府鹤行",
+    "version": "4.4上半",
+    "subtitle": "闲云",
+    "featured5Ids": [
+      "gs_liuyun"
+    ],
+    "featured4Ids": [
+      "gs_gaming",
+      "gs_faruzan",
+      "gs_noel"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2024-01-31"
+  },
+  {
+    "id": "genshin_first_32_gs_navia",
+    "gameId": "genshin",
+    "name": "刺玫的铭誓",
+    "version": "4.3上半",
+    "subtitle": "娜维娅",
+    "featured5Ids": [
+      "gs_navia"
+    ],
+    "featured4Ids": [
+      "gs_sucrose",
+      "gs_rosaria",
+      "gs_candace"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2023-12-20"
+  },
+  {
+    "id": "genshin_first_33_gs_furina",
+    "gameId": "genshin",
+    "name": "众水的颂诗",
+    "version": "4.2上半",
+    "subtitle": "芙宁娜",
+    "featured5Ids": [
+      "gs_furina"
+    ],
+    "featured4Ids": [
+      "gs_charlotte",
+      "gs_collei",
+      "gs_beidou"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2023-11-08"
+  },
+  {
+    "id": "genshin_first_34_gs_wriothesley",
+    "gameId": "genshin",
+    "name": "劫中泛滥",
+    "version": "4.1下半",
+    "subtitle": "莱欧斯利",
+    "featured5Ids": [
+      "gs_wriothesley"
+    ],
+    "featured4Ids": [
+      "gs_chongyun",
+      "gs_tohma",
+      "gs_dori"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2023-10-17"
+  },
+  {
+    "id": "genshin_first_35_gs_neuvillette",
+    "gameId": "genshin",
+    "name": "渊海界令",
+    "version": "4.1上半",
+    "subtitle": "那维莱特",
+    "featured5Ids": [
+      "gs_neuvillette"
+    ],
+    "featured4Ids": [
+      "gs_fischl",
+      "gs_xingqiu",
+      "gs_diona"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2023-09-27"
+  },
+  {
+    "id": "genshin_first_36_gs_liney",
+    "gameId": "genshin",
+    "name": "光与影的戏术",
+    "version": "4.0上半",
+    "subtitle": "林尼",
+    "featured5Ids": [
+      "gs_liney"
+    ],
+    "featured4Ids": [
+      "gs_linette",
+      "gs_bennett",
+      "gs_barbara"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2023-08-16"
+  },
+  {
+    "id": "genshin_first_37_gs_baizhuer",
+    "gameId": "genshin",
+    "name": "心珠循琅",
+    "version": "3.6下半",
+    "subtitle": "白术",
+    "featured5Ids": [
+      "gs_baizhuer"
+    ],
+    "featured4Ids": [
+      "gs_kaveh",
+      "gs_candace",
+      "gs_fischl"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2023-05-02"
+  },
+  {
+    "id": "genshin_first_38_gs_dehya",
+    "gameId": "genshin",
+    "name": "烈阳烁金",
+    "version": "3.5上半",
+    "subtitle": "迪希雅",
+    "featured5Ids": [
+      "gs_dehya"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_barbara",
+      "gs_collei"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2023-03-01"
+  },
+  {
+    "id": "genshin_first_39_gs_alhatham",
+    "gameId": "genshin",
+    "name": "敕诫枢谋",
+    "version": "3.4上半",
+    "subtitle": "艾尔海森",
+    "featured5Ids": [
+      "gs_alhatham"
+    ],
+    "featured4Ids": [
+      "gs_yaoyao",
+      "gs_yunjin",
+      "gs_xinyan"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2023-01-18"
+  },
+  {
+    "id": "genshin_first_40_gs_wanderer",
+    "gameId": "genshin",
+    "name": "余火变相",
+    "version": "3.3上半",
+    "subtitle": "流浪者",
+    "featured5Ids": [
+      "gs_wanderer"
+    ],
+    "featured4Ids": [
+      "gs_faruzan",
+      "gs_gorou",
+      "gs_feiyan"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2022-12-07"
+  },
+  {
+    "id": "genshin_first_41_gs_nahida",
+    "gameId": "genshin",
+    "name": "月草的赐慧",
+    "version": "3.2上半",
+    "subtitle": "纳西妲",
+    "featured5Ids": [
+      "gs_nahida"
+    ],
+    "featured4Ids": [
+      "gs_razor",
+      "gs_noel",
+      "gs_bennett"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2022-11-02"
+  },
+  {
+    "id": "genshin_first_42_gs_nilou",
+    "gameId": "genshin",
+    "name": "翩舞歈莲",
+    "version": "3.1下半",
+    "subtitle": "妮露",
+    "featured5Ids": [
+      "gs_nilou"
+    ],
+    "featured4Ids": [
+      "gs_beidou",
+      "gs_barbara",
+      "gs_xiangling"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2022-10-14"
+  },
+  {
+    "id": "genshin_first_43_gs_cyno",
+    "gameId": "genshin",
+    "name": "雳裁冥昭",
+    "version": "3.1上半",
+    "subtitle": "赛诺",
+    "featured5Ids": [
+      "gs_cyno"
+    ],
+    "featured4Ids": [
+      "gs_candace",
+      "gs_shinobu",
+      "gs_sayu"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2022-09-28"
+  },
+  {
+    "id": "genshin_first_44_gs_tighnari",
+    "gameId": "genshin",
+    "name": "巡御蘙荟",
+    "version": "3.0上半",
+    "subtitle": "提纳里",
+    "featured5Ids": [
+      "gs_tighnari"
+    ],
+    "featured4Ids": [
+      "gs_collei",
+      "gs_diona",
+      "gs_fischl"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2022-08-24"
+  },
+  {
+    "id": "genshin_first_45_gs_yelan",
+    "gameId": "genshin",
+    "name": "素霓伣天",
+    "version": "2.7上半",
+    "subtitle": "夜兰",
+    "featured5Ids": [
+      "gs_yelan"
+    ],
+    "featured4Ids": [
+      "gs_barbara",
+      "gs_feiyan",
+      "gs_noel"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2022-05-31"
+  },
+  {
+    "id": "genshin_first_46_gs_ayato",
+    "gameId": "genshin",
+    "name": "苍流踏花",
+    "version": "2.6上半",
+    "subtitle": "神里绫人",
+    "featured5Ids": [
+      "gs_ayato"
+    ],
+    "featured4Ids": [
+      "gs_sucrose",
+      "gs_xiangling",
+      "gs_yunjin"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2022-03-30"
+  },
+  {
+    "id": "genshin_first_47_gs_yae",
+    "gameId": "genshin",
+    "name": "华紫樱绯",
+    "version": "2.5上半",
+    "subtitle": "八重神子",
+    "featured5Ids": [
+      "gs_yae"
+    ],
+    "featured4Ids": [
+      "gs_tohma",
+      "gs_fischl",
+      "gs_diona"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2022-02-15"
+  },
+  {
+    "id": "genshin_first_48_gs_shenhe",
+    "gameId": "genshin",
+    "name": "出尘入世",
+    "version": "2.4上半",
+    "subtitle": "申鹤",
+    "featured5Ids": [
+      "gs_shenhe"
+    ],
+    "featured4Ids": [
+      "gs_yunjin",
+      "gs_ningguang",
+      "gs_chongyun"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2022-01-05"
+  },
+  {
+    "id": "genshin_first_49_gs_itto",
+    "gameId": "genshin",
+    "name": "鬼门斗宴",
+    "version": "2.3下半",
+    "subtitle": "荒泷一斗",
+    "featured5Ids": [
+      "gs_itto"
+    ],
+    "featured4Ids": [
+      "gs_gorou",
+      "gs_barbara",
+      "gs_xiangling"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2021-12-13"
+  },
+  {
+    "id": "genshin_first_50_gs_kokomi",
+    "gameId": "genshin",
+    "name": "浮岳虹珠",
+    "version": "2.1下半",
+    "subtitle": "珊瑚宫心海",
+    "featured5Ids": [
+      "gs_kokomi"
+    ],
+    "featured4Ids": [
+      "gs_rosaria",
+      "gs_beidou",
+      "gs_xingqiu"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2021-09-20"
+  },
+  {
+    "id": "genshin_first_51_gs_raiden",
+    "gameId": "genshin",
+    "name": "影寂天下人",
+    "version": "2.1上半",
+    "subtitle": "雷电将军",
+    "featured5Ids": [
+      "gs_raiden"
+    ],
+    "featured4Ids": [
+      "gs_sara",
+      "gs_xiangling",
+      "gs_sucrose"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2021-08-31"
+  },
+  {
+    "id": "genshin_first_52_gs_yoimiya",
+    "gameId": "genshin",
+    "name": "焰色天河",
+    "version": "2.0下半",
+    "subtitle": "宵宫",
+    "featured5Ids": [
+      "gs_yoimiya"
+    ],
+    "featured4Ids": [
+      "gs_sayu",
+      "gs_diona",
+      "gs_xinyan"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2021-08-09"
+  },
+  {
+    "id": "genshin_first_53_gs_ayaka",
+    "gameId": "genshin",
+    "name": "白鹭之庭",
+    "version": "2.0上半",
+    "subtitle": "神里绫华",
+    "featured5Ids": [
+      "gs_ayaka"
+    ],
+    "featured4Ids": [
+      "gs_ningguang",
+      "gs_chongyun",
+      "gs_feiyan"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2021-07-20"
+  },
+  {
+    "id": "genshin_first_54_gs_kazuha",
+    "gameId": "genshin",
+    "name": "叶落风随",
+    "version": "1.6下半",
+    "subtitle": "枫原万叶",
+    "featured5Ids": [
+      "gs_kazuha"
+    ],
+    "featured4Ids": [
+      "gs_rosaria",
+      "gs_bennett",
+      "gs_razor"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-06-28"
+  },
+  {
+    "id": "genshin_first_55_gs_eula",
+    "gameId": "genshin",
+    "name": "浪涌之瞬",
+    "version": "1.5下半",
+    "subtitle": "优菈",
+    "featured5Ids": [
+      "gs_eula"
+    ],
+    "featured4Ids": [
+      "gs_xinyan",
+      "gs_xingqiu",
+      "gs_beidou"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-05-17"
+  },
+  {
+    "id": "genshin_first_56_gs_hutao",
+    "gameId": "genshin",
+    "name": "赤团开时",
+    "version": "1.3下半",
+    "subtitle": "胡桃",
+    "featured5Ids": [
+      "gs_hutao"
+    ],
+    "featured4Ids": [
+      "gs_xingqiu",
+      "gs_xiangling",
+      "gs_chongyun"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-03-01"
+  },
+  {
+    "id": "genshin_first_57_gs_keqing",
+    "gameId": "genshin",
+    "name": "鱼龙灯昼",
+    "version": "1.3中",
+    "subtitle": "刻晴",
+    "featured5Ids": [
+      "gs_keqing"
+    ],
+    "featured4Ids": [
+      "gs_bennett",
+      "gs_ningguang",
+      "gs_barbara"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-02-16"
+  },
+  {
+    "id": "genshin_first_58_gs_xiao",
+    "gameId": "genshin",
+    "name": "烟火之邀",
+    "version": "1.3上半",
+    "subtitle": "魈",
+    "featured5Ids": [
+      "gs_xiao"
+    ],
+    "featured4Ids": [
+      "gs_diona",
+      "gs_beidou",
+      "gs_xinyan"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-02-02"
+  },
+  {
+    "id": "genshin_first_59_gs_ganyu",
+    "gameId": "genshin",
+    "name": "浮生孰来",
+    "version": "1.2下半",
+    "subtitle": "甘雨",
+    "featured5Ids": [
+      "gs_ganyu"
+    ],
+    "featured4Ids": [
+      "gs_xiangling",
+      "gs_xingqiu",
+      "gs_noel"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2021-01-11"
+  },
+  {
+    "id": "genshin_first_60_gs_albedo",
+    "gameId": "genshin",
+    "name": "深秘之息",
+    "version": "1.2上半",
+    "subtitle": "阿贝多",
+    "featured5Ids": [
+      "gs_albedo"
+    ],
+    "featured4Ids": [
+      "gs_fischl",
+      "gs_sucrose",
+      "gs_bennett"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2020-12-22"
+  },
+  {
+    "id": "genshin_first_61_gs_zhongli",
+    "gameId": "genshin",
+    "name": "陵薮市朝",
+    "version": "1.1下半",
+    "subtitle": "钟离",
+    "featured5Ids": [
+      "gs_zhongli"
+    ],
+    "featured4Ids": [
+      "gs_xinyan",
+      "gs_razor",
+      "gs_chongyun"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2020-11-30"
+  },
+  {
+    "id": "genshin_first_62_gs_tartaglia",
+    "gameId": "genshin",
+    "name": "暂别冬都",
+    "version": "1.1上半",
+    "subtitle": "达达利亚",
+    "featured5Ids": [
+      "gs_tartaglia"
+    ],
+    "featured4Ids": [
+      "gs_diona",
+      "gs_beidou",
+      "gs_ningguang"
+    ],
+    "accentColors": [
+      "#a855f7",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2020-11-10"
+  },
+  {
+    "id": "genshin_first_63_gs_klee",
+    "gameId": "genshin",
+    "name": "闪焰的驻足",
+    "version": "1.0下半",
+    "subtitle": "可莉",
+    "featured5Ids": [
+      "gs_klee"
+    ],
+    "featured4Ids": [
+      "gs_xingqiu",
+      "gs_noel",
+      "gs_sucrose"
+    ],
+    "accentColors": [
+      "#4ade80",
+      "#10b981"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2020-10-19"
+  },
+  {
+    "id": "genshin_first_64_gs_venti",
+    "gameId": "genshin",
+    "name": "杯装之诗",
+    "version": "1.0上半",
+    "subtitle": "温迪",
+    "featured5Ids": [
+      "gs_venti"
+    ],
+    "featured4Ids": [
+      "gs_barbara",
+      "gs_fischl",
+      "gs_xiangling"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2020-09-27"
+  },
+  {
+    "id": "hsr_first_0_hsr_aha",
+    "gameId": "hsr",
+    "name": "愚戏众星",
+    "version": "4.7",
+    "subtitle": "星神★阿哈",
+    "featured5Ids": [
+      "hsr_aha"
+    ],
+    "featured4Ids": [
+      "hsr_asta",
+      "hsr_lynx",
+      "hsr_yukong"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "当期",
+    "isCurrent": true,
+    "era": "4.x",
+    "startTime": "2026-11-11"
+  },
+  {
+    "id": "hsr_first_1_hsr_1503",
+    "gameId": "hsr",
+    "name": "沧海萃珠",
+    "version": "4.6",
+    "subtitle": "真珠",
+    "featured5Ids": [
+      "hsr_1503"
+    ],
+    "featured4Ids": [
+      "hsr_1201",
+      "hsr_xueyi",
+      "hsr_misha"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-09-28"
+  },
+  {
+    "id": "hsr_first_2_hsr_1513",
+    "gameId": "hsr",
+    "name": "激浪跃金",
+    "version": "4.5",
+    "subtitle": "砂金•戏浪",
+    "featured5Ids": [
+      "hsr_1513"
+    ],
+    "featured4Ids": [
+      "hsr_1108",
+      "hsr_1109",
+      "hsr_1210"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-09-12"
+  },
+  {
+    "id": "hsr_first_3_hsr_1512",
+    "gameId": "hsr",
+    "name": "晴音和鸣",
+    "version": "4.5",
+    "subtitle": "知更鸟•晴歌",
+    "featured5Ids": [
+      "hsr_1512"
+    ],
+    "featured4Ids": [
+      "hsr_danheng",
+      "hsr_1201",
+      "hsr_gallagher"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-08-26"
+  },
+  {
+    "id": "hsr_first_4_hsr_1509",
+    "gameId": "hsr",
+    "name": "原初开辟之星",
+    "version": "4.4",
+    "subtitle": "吉尔伽美什",
+    "featured5Ids": [
+      "hsr_1509"
+    ],
+    "featured4Ids": [],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-07-24"
+  },
+  {
+    "id": "hsr_first_5_hsr_1508",
+    "gameId": "hsr",
+    "name": "魔石赤染流光",
+    "version": "4.4",
+    "subtitle": "远坂凛",
+    "featured5Ids": [
+      "hsr_1508"
+    ],
+    "featured4Ids": [],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-07-24"
+  },
+  {
+    "id": "hsr_first_6_hsr_1510",
+    "gameId": "hsr",
+    "name": "拓星启明",
+    "version": "4.4",
+    "subtitle": "姬子•启行",
+    "featured5Ids": [
+      "hsr_1510"
+    ],
+    "featured4Ids": [
+      "hsr_1223",
+      "hsr_1215",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-07-15"
+  },
+  {
+    "id": "hsr_first_7_hsr_1507",
+    "gameId": "hsr",
+    "name": "我身即刃",
+    "version": "4.3",
+    "subtitle": "千冶•刃",
+    "featured5Ids": [
+      "hsr_1507"
+    ],
+    "featured4Ids": [
+      "hsr_1108",
+      "hsr_1111",
+      "hsr_1202"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-06-01"
+  },
+  {
+    "id": "hsr_first_8_hsr_1505",
+    "gameId": "hsr",
+    "name": "韶艾裁英",
+    "version": "4.2",
+    "subtitle": "绯英",
+    "featured5Ids": [
+      "hsr_1505"
+    ],
+    "featured4Ids": [
+      "hsr_1210",
+      "hsr_lynx",
+      "hsr_1206"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-05-13"
+  },
+  {
+    "id": "hsr_first_9_hsr_silverwolf_999",
+    "gameId": "hsr",
+    "name": "无敌玩家",
+    "version": "4.2",
+    "subtitle": "银狼LV.999",
+    "featured5Ids": [
+      "hsr_silverwolf_999"
+    ],
+    "featured4Ids": [
+      "hsr_gallagher",
+      "hsr_xueyi",
+      "hsr_1109"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-04-22"
+  },
+  {
+    "id": "hsr_first_10_hsr_1504",
+    "gameId": "hsr",
+    "name": "长夜狩影",
+    "version": "4.1",
+    "subtitle": "不死途",
+    "featured5Ids": [
+      "hsr_1504"
+    ],
+    "featured4Ids": [
+      "hsr_asta",
+      "hsr_1223",
+      "hsr_misha"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-03-25"
+  },
+  {
+    "id": "hsr_first_11_hsr_sparkle_huohua",
+    "gameId": "hsr",
+    "name": "狂欢企划",
+    "version": "4.0",
+    "subtitle": "火花",
+    "featured5Ids": [
+      "hsr_sparkle_huohua"
+    ],
+    "featured4Ids": [
+      "hsr_pela",
+      "hsr_1215",
+      "hsr_1201"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-03-03"
+  },
+  {
+    "id": "hsr_first_12_hsr_yaoguang",
+    "gameId": "hsr",
+    "name": "光映千翎",
+    "version": "4.0",
+    "subtitle": "爻光",
+    "featured5Ids": [
+      "hsr_yaoguang"
+    ],
+    "featured4Ids": [
+      "hsr_pela",
+      "hsr_1215",
+      "hsr_1201"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "4.x",
+    "startTime": "2026-02-13"
+  },
+  {
+    "id": "hsr_first_13_hsr_1321",
+    "gameId": "hsr",
+    "name": "烛中翩影",
+    "version": "3.8",
+    "subtitle": "大丽花",
+    "featured5Ids": [
+      "hsr_1321"
+    ],
+    "featured4Ids": [
+      "hsr_1111",
+      "hsr_gallagher"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-12-17"
+  },
+  {
+    "id": "hsr_first_14_hsr_1415",
+    "gameId": "hsr",
+    "name": "涟漪回环",
+    "version": "3.7",
+    "subtitle": "昔涟",
+    "featured5Ids": [
+      "hsr_1415"
+    ],
+    "featured4Ids": [
+      "hsr_1223",
+      "hsr_lynx",
+      "hsr_pela"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-11-05"
+  },
+  {
+    "id": "hsr_first_15_hsr_1414",
+    "gameId": "hsr",
+    "name": "八荒诛邪",
+    "version": "3.6",
+    "subtitle": "丹恒•腾荒",
+    "featured5Ids": [
+      "hsr_1414"
+    ],
+    "featured4Ids": [
+      "hsr_1206",
+      "hsr_1215",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-10-15"
+  },
+  {
+    "id": "hsr_first_16_hsr_1413",
+    "gameId": "hsr",
+    "name": "无我所忆",
+    "version": "3.6",
+    "subtitle": "长夜月",
+    "featured5Ids": [
+      "hsr_1413"
+    ],
+    "featured4Ids": [
+      "hsr_misha",
+      "hsr_1210",
+      "hsr_xueyi"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-09-24"
+  },
+  {
+    "id": "hsr_first_17_hsr_1412",
+    "gameId": "hsr",
+    "name": "弄潮铁血",
+    "version": "3.5",
+    "subtitle": "刻律德菈",
+    "featured5Ids": [
+      "hsr_1412"
+    ],
+    "featured4Ids": [
+      "hsr_1108",
+      "hsr_1201",
+      "hsr_danheng"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-09-02"
+  },
+  {
+    "id": "hsr_first_18_hsr_1410",
+    "gameId": "hsr",
+    "name": "绀碧绝音",
+    "version": "3.5",
+    "subtitle": "海瑟音",
+    "featured5Ids": [
+      "hsr_1410"
+    ],
+    "featured4Ids": [
+      "hsr_asta",
+      "hsr_1008",
+      "hsr_1109"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-08-13"
+  },
+  {
+    "id": "hsr_first_19_hsr_1014",
+    "gameId": "hsr",
+    "name": "圣剑辉烈之誓",
+    "version": "3.4",
+    "subtitle": "Saber",
+    "featured5Ids": [
+      "hsr_1014"
+    ],
+    "featured4Ids": [],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-07-11"
+  },
+  {
+    "id": "hsr_first_20_hsr_1015",
+    "gameId": "hsr",
+    "name": "此身剑所天成",
+    "version": "3.4",
+    "subtitle": "Archer",
+    "featured5Ids": [
+      "hsr_1015"
+    ],
+    "featured4Ids": [],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-07-11"
+  },
+  {
+    "id": "hsr_first_21_hsr_1408",
+    "gameId": "hsr",
+    "name": "永劫燔阳",
+    "version": "3.4",
+    "subtitle": "白厄",
+    "featured5Ids": [
+      "hsr_1408"
+    ],
+    "featured4Ids": [
+      "hsr_1202",
+      "hsr_yukong"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-07-02"
+  },
+  {
+    "id": "hsr_first_22_hsr_1406",
+    "gameId": "hsr",
+    "name": "捷足盗天",
+    "version": "3.3",
+    "subtitle": "赛飞儿",
+    "featured5Ids": [
+      "hsr_1406"
+    ],
+    "featured4Ids": [
+      "hsr_1201",
+      "hsr_xueyi",
+      "hsr_1206"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-06-11"
+  },
+  {
+    "id": "hsr_first_23_hsr_1409",
+    "gameId": "hsr",
+    "name": "虹隽晨昏",
+    "version": "3.3",
+    "subtitle": "风堇",
+    "featured5Ids": [
+      "hsr_1409"
+    ],
+    "featured4Ids": [
+      "hsr_misha",
+      "hsr_1103",
+      "hsr_1105"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-05-21"
+  },
+  {
+    "id": "hsr_first_24_hsr_1405",
+    "gameId": "hsr",
+    "name": "胚中万物",
+    "version": "3.2",
+    "subtitle": "那刻夏",
+    "featured5Ids": [
+      "hsr_1405"
+    ],
+    "featured4Ids": [
+      "hsr_danheng",
+      "hsr_1103",
+      "hsr_1223"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-04-30"
+  },
+  {
+    "id": "hsr_first_25_hsr_1407",
+    "gameId": "hsr",
+    "name": "冥途生花",
+    "version": "3.2",
+    "subtitle": "遐蝶",
+    "featured5Ids": [
+      "hsr_1407"
+    ],
+    "featured4Ids": [
+      "hsr_pela",
+      "hsr_gallagher",
+      "hsr_lynx"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-04-09"
+  },
+  {
+    "id": "hsr_first_26_hsr_1404",
+    "gameId": "hsr",
+    "name": "血炬狮心",
+    "version": "3.1",
+    "subtitle": "万敌",
+    "featured5Ids": [
+      "hsr_1404"
+    ],
+    "featured4Ids": [
+      "hsr_1008",
+      "hsr_xueyi",
+      "hsr_1105"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-03-19"
+  },
+  {
+    "id": "hsr_first_27_hsr_1403",
+    "gameId": "hsr",
+    "name": "径复原初",
+    "version": "3.1",
+    "subtitle": "缇宝",
+    "featured5Ids": [
+      "hsr_1403"
+    ],
+    "featured4Ids": [
+      "hsr_lynx",
+      "hsr_1109",
+      "hsr_1210"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-02-26"
+  },
+  {
+    "id": "hsr_first_28_hsr_1402",
+    "gameId": "hsr",
+    "name": "裁酌天命",
+    "version": "3.0",
+    "subtitle": "阿格莱雅",
+    "featured5Ids": [
+      "hsr_1402"
+    ],
+    "featured4Ids": [
+      "hsr_1202",
+      "hsr_1215",
+      "hsr_1206"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-02-05"
+  },
+  {
+    "id": "hsr_first_29_hsr_1401",
+    "gameId": "hsr",
+    "name": "视界来信",
+    "version": "3.0",
+    "subtitle": "大黑塔",
+    "featured5Ids": [
+      "hsr_1401"
+    ],
+    "featured4Ids": [
+      "hsr_1105",
+      "hsr_asta",
+      "hsr_1223"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-01-15"
+  },
+  {
+    "id": "hsr_first_30_hsr_1225",
+    "gameId": "hsr",
+    "name": "归路迢迢",
+    "version": "2.7",
+    "subtitle": "忘归人",
+    "featured5Ids": [
+      "hsr_1225"
+    ],
+    "featured4Ids": [
+      "hsr_gallagher",
+      "hsr_yukong",
+      "hsr_misha"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-12-25"
+  },
+  {
+    "id": "hsr_first_31_hsr_1313",
+    "gameId": "hsr",
+    "name": "向星举目",
+    "version": "2.7",
+    "subtitle": "星期日",
+    "featured5Ids": [
+      "hsr_1313"
+    ],
+    "featured4Ids": [
+      "hsr_1201",
+      "hsr_1008",
+      "hsr_1202"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-12-04"
+  },
+  {
+    "id": "hsr_first_32_hsr_1317",
+    "gameId": "hsr",
+    "name": "忍视眈眈",
+    "version": "2.6",
+    "subtitle": "乱破",
+    "featured5Ids": [
+      "hsr_1317"
+    ],
+    "featured4Ids": [
+      "hsr_lynx",
+      "hsr_xueyi",
+      "hsr_yukong"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-10-23"
+  },
+  {
+    "id": "hsr_first_33_hsr_1222",
+    "gameId": "hsr",
+    "name": "卧香沉水",
+    "version": "2.5",
+    "subtitle": "灵砂",
+    "featured5Ids": [
+      "hsr_1222"
+    ],
+    "featured4Ids": [
+      "hsr_misha",
+      "hsr_1105",
+      "hsr_1210"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-10-02"
+  },
+  {
+    "id": "hsr_first_34_hsr_1220",
+    "gameId": "hsr",
+    "name": "飙驭霆击",
+    "version": "2.5",
+    "subtitle": "飞霄",
+    "featured5Ids": [
+      "hsr_1220"
+    ],
+    "featured4Ids": [
+      "hsr_1223",
+      "hsr_asta",
+      "hsr_1111"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-09-10"
+  },
+  {
+    "id": "hsr_first_35_hsr_1218",
+    "gameId": "hsr",
+    "name": "鼎中捭阖",
+    "version": "2.4",
+    "subtitle": "椒丘",
+    "featured5Ids": [
+      "hsr_1218"
+    ],
+    "featured4Ids": [
+      "hsr_1109",
+      "hsr_1210",
+      "hsr_1008"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-08-21"
+  },
+  {
+    "id": "hsr_first_36_hsr_1221",
+    "gameId": "hsr",
+    "name": "掷山破云",
+    "version": "2.4",
+    "subtitle": "云璃",
+    "featured5Ids": [
+      "hsr_1221"
+    ],
+    "featured4Ids": [
+      "hsr_1215",
+      "hsr_yukong",
+      "hsr_lynx"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-07-31"
+  },
+  {
+    "id": "hsr_first_37_hsr_1314",
+    "gameId": "hsr",
+    "name": "质生契运",
+    "version": "2.3",
+    "subtitle": "翡翠",
+    "featured5Ids": [
+      "hsr_1314"
+    ],
+    "featured4Ids": [
+      "hsr_1103",
+      "hsr_1105",
+      "hsr_asta"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-07-10"
+  },
+  {
+    "id": "hsr_first_38_hsr_firefly",
+    "gameId": "hsr",
+    "name": "盈茧炽盛",
+    "version": "2.3",
+    "subtitle": "流萤",
+    "featured5Ids": [
+      "hsr_firefly"
+    ],
+    "featured4Ids": [
+      "hsr_gallagher",
+      "hsr_misha",
+      "hsr_xueyi"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-06-19"
+  },
+  {
+    "id": "hsr_first_39_hsr_1315",
+    "gameId": "hsr",
+    "name": "扬尘孤星",
+    "version": "2.2",
+    "subtitle": "波提欧",
+    "featured5Ids": [
+      "hsr_1315"
+    ],
+    "featured4Ids": [
+      "hsr_pela",
+      "hsr_1111",
+      "hsr_1109"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-05-29"
+  },
+  {
+    "id": "hsr_first_40_hsr_robin",
+    "gameId": "hsr",
+    "name": "翼声纯律",
+    "version": "2.2",
+    "subtitle": "知更鸟",
+    "featured5Ids": [
+      "hsr_robin"
+    ],
+    "featured4Ids": [
+      "hsr_1215",
+      "hsr_xueyi"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-05-08"
+  },
+  {
+    "id": "hsr_first_41_hsr_1304",
+    "gameId": "hsr",
+    "name": "囚石铸金",
+    "version": "2.1",
+    "subtitle": "砂金",
+    "featured5Ids": [
+      "hsr_1304"
+    ],
+    "featured4Ids": [
+      "hsr_lynx",
+      "hsr_1111",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-04-17"
+  },
+  {
+    "id": "hsr_first_42_hsr_acheron",
+    "gameId": "hsr",
+    "name": "远辞畴昔",
+    "version": "2.1",
+    "subtitle": "黄泉",
+    "featured5Ids": [
+      "hsr_acheron"
+    ],
+    "featured4Ids": [
+      "hsr_gallagher",
+      "hsr_pela",
+      "hsr_danheng"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-03-27"
+  },
+  {
+    "id": "hsr_first_43_hsr_1306",
+    "gameId": "hsr",
+    "name": "焰锦游鱼",
+    "version": "2.0",
+    "subtitle": "花火",
+    "featured5Ids": [
+      "hsr_1306"
+    ],
+    "featured4Ids": [
+      "hsr_1108",
+      "hsr_1201",
+      "hsr_1215"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-02-29"
+  },
+  {
+    "id": "hsr_first_44_hsr_1307",
+    "gameId": "hsr",
+    "name": "镜映婆娑",
+    "version": "2.0",
+    "subtitle": "黑天鹅",
+    "featured5Ids": [
+      "hsr_1307"
+    ],
+    "featured4Ids": [
+      "hsr_misha",
+      "hsr_1202",
+      "hsr_1210"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2024-02-06"
+  },
+  {
+    "id": "hsr_first_45_hsr_1305",
+    "gameId": "hsr",
+    "name": "万物皆流",
+    "version": "1.6",
+    "subtitle": "真理医生",
+    "featured5Ids": [
+      "hsr_1305"
+    ],
+    "featured4Ids": [
+      "hsr_1206",
+      "hsr_1105",
+      "hsr_1109"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-01-17"
+  },
+  {
+    "id": "hsr_first_46_hsr_1303",
+    "gameId": "hsr",
+    "name": "疏影三迭",
+    "version": "1.6",
+    "subtitle": "阮•梅",
+    "featured5Ids": [
+      "hsr_1303"
+    ],
+    "featured4Ids": [
+      "hsr_1202",
+      "hsr_xueyi"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-12-27"
+  },
+  {
+    "id": "hsr_first_47_hsr_1302",
+    "gameId": "hsr",
+    "name": "荆冠芳勋",
+    "version": "1.5",
+    "subtitle": "银枝",
+    "featured5Ids": [
+      "hsr_1302"
+    ],
+    "featured4Ids": [
+      "hsr_1215",
+      "hsr_lynx",
+      "hsr_asta"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-12-06"
+  },
+  {
+    "id": "hsr_first_48_hsr_1217",
+    "gameId": "hsr",
+    "name": "令奉贞凶",
+    "version": "1.5",
+    "subtitle": "藿藿",
+    "featured5Ids": [
+      "hsr_1217"
+    ],
+    "featured4Ids": [
+      "hsr_danheng",
+      "hsr_1008",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-11-15"
+  },
+  {
+    "id": "hsr_first_49_hsr_1112",
+    "gameId": "hsr",
+    "name": "落日条款",
+    "version": "1.4",
+    "subtitle": "托帕&账账",
+    "featured5Ids": [
+      "hsr_1112"
+    ],
+    "featured4Ids": [
+      "hsr_1210",
+      "hsr_1111",
+      "hsr_1206"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-10-27"
+  },
+  {
+    "id": "hsr_first_50_hsr_1212",
+    "gameId": "hsr",
+    "name": "月有薄蚀",
+    "version": "1.4",
+    "subtitle": "镜流",
+    "featured5Ids": [
+      "hsr_1212"
+    ],
+    "featured4Ids": [
+      "hsr_1202",
+      "hsr_1201",
+      "hsr_1108"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-10-11"
+  },
+  {
+    "id": "hsr_first_51_hsr_1208",
+    "gameId": "hsr",
+    "name": "穷观妙算",
+    "version": "1.3",
+    "subtitle": "符玄",
+    "featured5Ids": [
+      "hsr_1208"
+    ],
+    "featured4Ids": [
+      "hsr_lynx",
+      "hsr_1109",
+      "hsr_pela"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-09-20"
+  },
+  {
+    "id": "hsr_first_52_hsr_1213",
+    "gameId": "hsr",
+    "name": "濯世垂虹",
+    "version": "1.3",
+    "subtitle": "丹恒•饮月",
+    "featured5Ids": [
+      "hsr_1213"
+    ],
+    "featured4Ids": [
+      "hsr_yukong",
+      "hsr_asta"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-08-30"
+  },
+  {
+    "id": "hsr_first_53_hsr_kafka",
+    "gameId": "hsr",
+    "name": "夜将不眠",
+    "version": "1.2",
+    "subtitle": "卡芙卡",
+    "featured5Ids": [
+      "hsr_kafka"
+    ],
+    "featured4Ids": [
+      "hsr_1111",
+      "hsr_1108",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-08-09"
+  },
+  {
+    "id": "hsr_first_54_hsr_1205",
+    "gameId": "hsr",
+    "name": "业途游魂",
+    "version": "1.2",
+    "subtitle": "刃",
+    "featured5Ids": [
+      "hsr_1205"
+    ],
+    "featured4Ids": [
+      "hsr_1008",
+      "hsr_1206",
+      "hsr_1105"
+    ],
+    "accentColors": [
+      "#f472b6",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-07-19"
+  },
+  {
+    "id": "hsr_first_55_hsr_1203",
+    "gameId": "hsr",
+    "name": "寻索世间",
+    "version": "1.1",
+    "subtitle": "罗刹",
+    "featured5Ids": [
+      "hsr_1203"
+    ],
+    "featured4Ids": [
+      "hsr_pela",
+      "hsr_1201",
+      "hsr_yukong"
+    ],
+    "accentColors": [
+      "#c084fc",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-06-28"
+  },
+  {
+    "id": "hsr_first_56_hsr_1006",
+    "gameId": "hsr",
+    "name": "零号协议",
+    "version": "1.1",
+    "subtitle": "银狼",
+    "featured5Ids": [
+      "hsr_1006"
+    ],
+    "featured4Ids": [
+      "hsr_danheng",
+      "hsr_asta",
+      "hsr_1103"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f43f5e"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-06-07"
+  },
+  {
+    "id": "hsr_first_57_hsr_1204",
+    "gameId": "hsr",
+    "name": "天戈麾斥",
+    "version": "1.0",
+    "subtitle": "景元",
+    "featured5Ids": [
+      "hsr_1204"
+    ],
+    "featured4Ids": [
+      "hsr_1206",
+      "hsr_1202"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#fb923c"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-05-17"
+  },
+  {
+    "id": "hsr_first_58_hsr_1102",
+    "gameId": "hsr",
+    "name": "蝶立锋锷",
+    "version": "1.0",
+    "subtitle": "希儿",
+    "featured5Ids": [
+      "hsr_1102"
+    ],
+    "featured4Ids": [
+      "hsr_1105",
+      "hsr_1109",
+      "hsr_pela"
+    ],
+    "accentColors": [
+      "#60a5fa",
+      "#818cf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2023-04-26"
+  },
+  {
+    "id": "wuwa_first_0_ww_1512",
+    "gameId": "wuwa",
+    "name": "昨日梦土之花",
+    "version": "3.8",
+    "subtitle": "莉莉",
+    "featured5Ids": [
+      "ww_1512"
+    ],
+    "featured4Ids": [
+      "ww_1403",
+      "ww_1106",
+      "ww_yangyang"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "当期",
+    "era": "3.x",
+    "startTime": "2026-11-12",
+    "isCurrent": true
+  },
+  {
+    "id": "wuwa_first_1_ww_1312",
+    "gameId": "wuwa",
+    "name": "Nine Deaths, One Unbent Heart",
+    "version": "3.7",
+    "subtitle": "锁暝",
+    "featured5Ids": [
+      "ww_1312"
+    ],
+    "featured4Ids": [
+      "ww_1504",
+      "ww_danjin",
+      "ww_chixia"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-10-22"
+  },
+  {
+    "id": "wuwa_first_2_ww_1311",
+    "gameId": "wuwa",
+    "name": "但愿长圆如此夜",
+    "version": "3.7",
+    "subtitle": "心",
+    "featured5Ids": [
+      "ww_1311"
+    ],
+    "featured4Ids": [
+      "ww_1307",
+      "ww_taoqi",
+      "ww_1106"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-09-30"
+  },
+  {
+    "id": "wuwa_first_3_ww_1212",
+    "gameId": "wuwa",
+    "name": "身赴三途",
+    "version": "3.6",
+    "subtitle": "景燃",
+    "featured5Ids": [
+      "ww_1212"
+    ],
+    "featured4Ids": [
+      "ww_1204",
+      "ww_1403",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-09-10"
+  },
+  {
+    "id": "wuwa_first_4_ww_1413",
+    "gameId": "wuwa",
+    "name": "仙风玉影水天清",
+    "version": "3.6",
+    "subtitle": "清宵",
+    "featured5Ids": [
+      "ww_1413"
+    ],
+    "featured4Ids": [
+      "ww_baizhi",
+      "ww_yangyang",
+      "ww_sanhua"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-08-20"
+  },
+  {
+    "id": "wuwa_first_5_ww_suisui",
+    "gameId": "wuwa",
+    "name": "斟雨祝荷风",
+    "version": "3.5",
+    "subtitle": "穗穗",
+    "featured5Ids": [
+      "ww_suisui"
+    ],
+    "featured4Ids": [
+      "ww_baizhi",
+      "ww_1204",
+      "ww_1504"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-07-30"
+  },
+  {
+    "id": "wuwa_first_6_ww_yangyang_xuanling",
+    "gameId": "wuwa",
+    "name": "牵翎祈万声",
+    "version": "3.5",
+    "subtitle": "秧秧·玄翎",
+    "featured5Ids": [
+      "ww_yangyang_xuanling"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_chixia",
+      "ww_1403"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-07-10"
+  },
+  {
+    "id": "wuwa_first_7_ww_1109",
+    "gameId": "wuwa",
+    "name": "显影于明日",
+    "version": "3.4",
+    "subtitle": "洛瑟菈",
+    "featured5Ids": [
+      "ww_1109"
+    ],
+    "featured4Ids": [
+      "ww_1504",
+      "ww_1106",
+      "ww_taoqi"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-06-13"
+  },
+  {
+    "id": "wuwa_first_8_ww_1211",
+    "gameId": "wuwa",
+    "name": "予明日以谎言",
+    "version": "3.3",
+    "subtitle": "达妮娅",
+    "featured5Ids": [
+      "ww_1211"
+    ],
+    "featured4Ids": [
+      "ww_chixia",
+      "ww_1307",
+      "ww_yangyang"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-05-21"
+  },
+  {
+    "id": "wuwa_first_9_ww_feixue",
+    "gameId": "wuwa",
+    "name": "雪色所映千般未来",
+    "version": "3.3",
+    "subtitle": "绯雪",
+    "featured5Ids": [
+      "ww_feixue"
+    ],
+    "featured4Ids": [
+      "ww_baizhi",
+      "ww_1403",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-04-30"
+  },
+  {
+    "id": "wuwa_first_10_ww_1412",
+    "gameId": "wuwa",
+    "name": "符文烁醒之刻",
+    "version": "3.2",
+    "subtitle": "西格莉卡",
+    "featured5Ids": [
+      "ww_1412"
+    ],
+    "featured4Ids": [
+      "ww_yangyang",
+      "ww_sanhua",
+      "ww_1307"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-03-19"
+  },
+  {
+    "id": "wuwa_first_11_ww_1510",
+    "gameId": "wuwa",
+    "name": "逾此长冬",
+    "version": "3.1",
+    "subtitle": "陆·赫斯",
+    "featured5Ids": [
+      "ww_1510"
+    ],
+    "featured4Ids": [
+      "ww_1504",
+      "ww_sanhua",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-02-26"
+  },
+  {
+    "id": "wuwa_first_12_ww_1210",
+    "gameId": "wuwa",
+    "name": "飞星自春天启航",
+    "version": "3.1",
+    "subtitle": "爱弥斯",
+    "featured5Ids": [
+      "ww_1210"
+    ],
+    "featured4Ids": [
+      "ww_1204",
+      "ww_taoqi",
+      "ww_1403"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-02-05"
+  },
+  {
+    "id": "wuwa_first_13_ww_1209",
+    "gameId": "wuwa",
+    "name": "纵使星光于无穷远",
+    "version": "3.0",
+    "subtitle": "莫宁",
+    "featured5Ids": [
+      "ww_1209"
+    ],
+    "featured4Ids": [
+      "ww_chixia",
+      "ww_sanhua",
+      "ww_danjin"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2026-01-15"
+  },
+  {
+    "id": "wuwa_first_14_ww_1509",
+    "gameId": "wuwa",
+    "name": "非定义光谱",
+    "version": "3.0",
+    "subtitle": "琳奈",
+    "featured5Ids": [
+      "ww_1509"
+    ],
+    "featured4Ids": [
+      "ww_yangyang",
+      "ww_1106",
+      "ww_baizhi"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "3.x",
+    "startTime": "2025-12-25"
+  },
+  {
+    "id": "wuwa_first_15_ww_1508",
+    "gameId": "wuwa",
+    "name": "Horizon of Dawnbreak",
+    "version": "2.8",
+    "subtitle": "千咲",
+    "featured5Ids": [
+      "ww_1508"
+    ],
+    "featured4Ids": [
+      "ww_taoqi",
+      "ww_yuanwu",
+      "ww_1403"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-11-20"
+  },
+  {
+    "id": "wuwa_first_16_ww_1411",
+    "gameId": "wuwa",
+    "name": "倦客不知身近远",
+    "version": "2.7",
+    "subtitle": "仇远",
+    "featured5Ids": [
+      "ww_1411"
+    ],
+    "featured4Ids": [
+      "ww_yangyang",
+      "ww_taoqi",
+      "ww_danjin"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-10-30"
+  },
+  {
+    "id": "wuwa_first_17_ww_1208",
+    "gameId": "wuwa",
+    "name": "于灰烬中",
+    "version": "2.7",
+    "subtitle": "嘉贝莉娜",
+    "featured5Ids": [
+      "ww_1208"
+    ],
+    "featured4Ids": [
+      "ww_sanhua",
+      "ww_1204",
+      "ww_1504"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-10-09"
+  },
+  {
+    "id": "wuwa_first_18_ww_1410",
+    "gameId": "wuwa",
+    "name": "漫于盈缺时轴",
+    "version": "2.6",
+    "subtitle": "尤诺",
+    "featured5Ids": [
+      "ww_1410"
+    ],
+    "featured4Ids": [
+      "ww_1403",
+      "ww_baizhi",
+      "ww_taoqi"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-09-17"
+  },
+  {
+    "id": "wuwa_first_19_ww_1306",
+    "gameId": "wuwa",
+    "name": "不坠烜冕",
+    "version": "2.6",
+    "subtitle": "奥古斯塔",
+    "featured5Ids": [
+      "ww_1306"
+    ],
+    "featured4Ids": [
+      "ww_chixia",
+      "ww_1106",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-08-28"
+  },
+  {
+    "id": "wuwa_first_20_ww_1608",
+    "gameId": "wuwa",
+    "name": "挽歌永不落幕",
+    "version": "2.5",
+    "subtitle": "弗洛洛",
+    "featured5Ids": [
+      "ww_1608"
+    ],
+    "featured4Ids": [
+      "ww_taoqi",
+      "ww_1504",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-07-24"
+  },
+  {
+    "id": "wuwa_first_21_ww_1207",
+    "gameId": "wuwa",
+    "name": "胜利为我喝彩",
+    "version": "2.4",
+    "subtitle": "露帕",
+    "featured5Ids": [
+      "ww_1207"
+    ],
+    "featured4Ids": [
+      "ww_sanhua",
+      "ww_taoqi",
+      "ww_chixia"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-07-03"
+  },
+  {
+    "id": "wuwa_first_22_ww_1409",
+    "gameId": "wuwa",
+    "name": "却也在风潮后轻舞",
+    "version": "2.4",
+    "subtitle": "卡提希娅",
+    "featured5Ids": [
+      "ww_1409"
+    ],
+    "featured4Ids": [
+      "ww_1403",
+      "ww_baizhi",
+      "ww_1106"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-06-12"
+  },
+  {
+    "id": "wuwa_first_23_ww_1407",
+    "gameId": "wuwa",
+    "name": "诗与乐的交响",
+    "version": "2.3",
+    "subtitle": "夏空",
+    "featured5Ids": [
+      "ww_1407"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_yangyang",
+      "ww_1204"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-05-22"
+  },
+  {
+    "id": "wuwa_first_24_ww_1507",
+    "gameId": "wuwa",
+    "name": "行于光影之间",
+    "version": "2.3",
+    "subtitle": "赞妮",
+    "featured5Ids": [
+      "ww_1507"
+    ],
+    "featured4Ids": [
+      "ww_1504",
+      "ww_taoqi",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-04-29"
+  },
+  {
+    "id": "wuwa_first_25_ww_1607",
+    "gameId": "wuwa",
+    "name": "映海之梦",
+    "version": "2.2",
+    "subtitle": "坎特蕾拉",
+    "featured5Ids": [
+      "ww_1607"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_chixia",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-03-27"
+  },
+  {
+    "id": "wuwa_first_26_ww_1206",
+    "gameId": "wuwa",
+    "name": "燃焰于海",
+    "version": "2.1",
+    "subtitle": "布兰特",
+    "featured5Ids": [
+      "ww_1206"
+    ],
+    "featured4Ids": [
+      "ww_1106",
+      "ww_taoqi",
+      "ww_1204"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-03-06"
+  },
+  {
+    "id": "wuwa_first_27_ww_1506",
+    "gameId": "wuwa",
+    "name": "于静谧呢喃",
+    "version": "2.1",
+    "subtitle": "菲比",
+    "featured5Ids": [
+      "ww_1506"
+    ],
+    "featured4Ids": [
+      "ww_1504",
+      "ww_chixia",
+      "ww_1403"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-02-13"
+  },
+  {
+    "id": "wuwa_first_28_ww_1606",
+    "gameId": "wuwa",
+    "name": "箱中舞台",
+    "version": "2.0",
+    "subtitle": "洛可可",
+    "featured5Ids": [
+      "ww_1606"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_1106",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-01-23"
+  },
+  {
+    "id": "wuwa_first_29_ww_1107",
+    "gameId": "wuwa",
+    "name": "另一种喧嚣",
+    "version": "2.0",
+    "subtitle": "珂莱塔",
+    "featured5Ids": [
+      "ww_1107"
+    ],
+    "featured4Ids": [
+      "ww_chixia",
+      "ww_sanhua",
+      "ww_1204"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "2.x",
+    "startTime": "2025-01-02"
+  },
+  {
+    "id": "wuwa_first_30_ww_camellya",
+    "gameId": "wuwa",
+    "name": "徘徊迷宫尽处",
+    "version": "1.4",
+    "subtitle": "椿",
+    "featured5Ids": [
+      "ww_camellya"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_yangyang",
+      "ww_1403"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-11-14"
+  },
+  {
+    "id": "wuwa_first_31_ww_shorekeeper",
+    "gameId": "wuwa",
+    "name": "直至海水褪色",
+    "version": "1.3",
+    "subtitle": "守岸人",
+    "featured5Ids": [
+      "ww_shorekeeper"
+    ],
+    "featured4Ids": [
+      "ww_taoqi",
+      "ww_yangyang",
+      "ww_chixia"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-09-29"
+  },
+  {
+    "id": "wuwa_first_32_ww_1305",
+    "gameId": "wuwa",
+    "name": "千机逐星野",
+    "version": "1.2",
+    "subtitle": "相里要",
+    "featured5Ids": [
+      "ww_1305"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_1403",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-09-07"
+  },
+  {
+    "id": "wuwa_first_33_ww_1105",
+    "gameId": "wuwa",
+    "name": "赋彩作长吟",
+    "version": "1.2",
+    "subtitle": "折枝",
+    "featured5Ids": [
+      "ww_1105"
+    ],
+    "featured4Ids": [
+      "ww_chixia",
+      "ww_baizhi",
+      "ww_sanhua"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-08-15"
+  },
+  {
+    "id": "wuwa_first_34_ww_changli",
+    "gameId": "wuwa",
+    "name": "炽羽策阵星",
+    "version": "1.1",
+    "subtitle": "长离",
+    "featured5Ids": [
+      "ww_changli"
+    ],
+    "featured4Ids": [
+      "ww_taoqi",
+      "ww_baizhi",
+      "ww_1204"
+    ],
+    "accentColors": [
+      "#f43f5e",
+      "#a855f7"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-07-22"
+  },
+  {
+    "id": "wuwa_first_35_ww_jinhsi",
+    "gameId": "wuwa",
+    "name": "寒尽觉春生",
+    "version": "1.1",
+    "subtitle": "今汐",
+    "featured5Ids": [
+      "ww_jinhsi"
+    ],
+    "featured4Ids": [
+      "ww_sanhua",
+      "ww_danjin",
+      "ww_yangyang"
+    ],
+    "accentColors": [
+      "#fbbf24",
+      "#f97316"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-06-28"
+  },
+  {
+    "id": "wuwa_first_36_ww_1302",
+    "gameId": "wuwa",
+    "name": "惊霆雨时节",
+    "version": "1.0",
+    "subtitle": "吟霖",
+    "featured5Ids": [
+      "ww_1302"
+    ],
+    "featured4Ids": [
+      "ww_taoqi",
+      "ww_1403",
+      "ww_yuanwu"
+    ],
+    "accentColors": [
+      "#2dd4bf",
+      "#38bdf8"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-06-06"
+  },
+  {
+    "id": "wuwa_first_37_ww_1404",
+    "gameId": "wuwa",
+    "name": "夜将寒色去",
+    "version": "1.0",
+    "subtitle": "忌炎",
+    "featured5Ids": [
+      "ww_1404"
+    ],
+    "featured4Ids": [
+      "ww_danjin",
+      "ww_chixia",
+      "ww_1204"
+    ],
+    "accentColors": [
+      "#67e8f9",
+      "#fbbf24"
+    ],
+    "tag": "首发",
+    "era": "1.x",
+    "startTime": "2024-05-23"
+  },
+  {
+    "id": "ak_first_0_ak_mofeisi",
+    "gameId": "arknights",
+    "name": "惊奇幻想夜",
+    "version": "2026.12",
+    "subtitle": "莫菲丝",
+    "featured5Ids": [
+      "ak_mofeisi"
+    ],
+    "featured4Ids": [
+      "ak_e69d8fe4bb81",
+      "ak_luolan"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "当期",
+    "isCurrent": true,
+    "era": "2026",
+    "startTime": "2026-12-01"
+  },
+  {
+    "id": "ak_first_1_ak_e5a194e99c",
+    "gameId": "arknights",
+    "name": "将雪投火",
+    "version": "2026.11",
+    "subtitle": "塔露拉 / 冻河",
+    "featured5Ids": [
+      "ak_e5a194e99c",
+      "ak_e586bbe6b2"
+    ],
+    "featured4Ids": [
+      "ak_e5a5a5e5b0"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-11-01"
+  },
+  {
+    "id": "ak_first_2_ak_e5858be88eb1",
+    "gameId": "arknights",
+    "name": "海渊巡游",
+    "version": "2026.10",
+    "subtitle": "克莱门莎",
+    "featured5Ids": [
+      "ak_e5858be88eb1"
+    ],
+    "featured4Ids": [
+      "ak_e781abe593a8",
+      "ak_e5beb7c2b7e6"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2026",
+    "startTime": "2026-10-09"
+  },
+  {
+    "id": "ak_first_3_ak_e7bb93e59f8e",
+    "gameId": "arknights",
+    "name": "石白深蓝之夜",
+    "version": "2026.09",
+    "subtitle": "结城理",
+    "featured5Ids": [
+      "ak_e7bb93e59f8e"
+    ],
+    "featured4Ids": [
+      "ak_e59f83e799b8",
+      "ak_e5b2b3e7bebd"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-09-04"
+  },
+  {
+    "id": "ak_first_4_ak_e4ba88e684bf",
+    "gameId": "arknights",
+    "name": "车辙与风的归所",
+    "version": "2026.08",
+    "subtitle": "予愿安洁莉娜 / 珊比",
+    "featured5Ids": [
+      "ak_e4ba88e684bf",
+      "ak_e78f8ae6af94"
+    ],
+    "featured4Ids": [
+      "ak_e59889e8be9b"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-08-01"
+  },
+  {
+    "id": "ak_first_5_ak_e8b0ace59ba0",
+    "gameId": "arknights",
+    "name": "确定性混沌",
+    "version": "2026.07",
+    "subtitle": "谬因",
+    "featured5Ids": [
+      "ak_e8b0ace59ba0"
+    ],
+    "featured4Ids": [
+      "ak_e4bda9e5beb7",
+      "ak_e992bce99385"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2026",
+    "startTime": "2026-07-10"
+  },
+  {
+    "id": "ak_first_6_ak_e784b0e78b90",
+    "gameId": "arknights",
+    "name": "幽境狩人",
+    "version": "2026.06",
+    "subtitle": "焰狐龙梓兰",
+    "featured5Ids": [
+      "ak_e784b0e78b90"
+    ],
+    "featured4Ids": [
+      "ak_e99bb7e78bbc"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-06-01"
+  },
+  {
+    "id": "ak_first_7_ak_e587afe5b094",
+    "gameId": "arknights",
+    "name": "承诺",
+    "version": "2026.04",
+    "subtitle": "凯尔希·思衡托 / 可露希尔",
+    "featured5Ids": [
+      "ak_e587afe5b094",
+      "ak_e58fafe99cb2"
+    ],
+    "featured4Ids": [
+      "ak_e8a382e5938d"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-04-30"
+  },
+  {
+    "id": "ak_first_8_ak_e68092e6bdae",
+    "gameId": "arknights",
+    "name": "辟路之人",
+    "version": "2026.04",
+    "subtitle": "怒潮凛冬",
+    "featured5Ids": [
+      "ak_e68092e6bdae"
+    ],
+    "featured4Ids": [
+      "ak_e4b98ce595be",
+      "ak_e6b8a1e6a1a5"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2026",
+    "startTime": "2026-04-06"
+  },
+  {
+    "id": "ak_first_9_ak_e8b49de6b49b",
+    "gameId": "arknights",
+    "name": "以我的方式",
+    "version": "2026.03",
+    "subtitle": "贝洛内",
+    "featured5Ids": [
+      "ak_e8b49de6b49b"
+    ],
+    "featured4Ids": [
+      "ak_e5a48de5a58f",
+      "ak_e6b48be781b0"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2026",
+    "startTime": "2026-03-09"
+  },
+  {
+    "id": "ak_first_10_ak_e69c9b",
+    "gameId": "arknights",
+    "name": "劫尽古今",
+    "version": "2026.02",
+    "subtitle": "望 / 赤刃明霄陈",
+    "featured5Ids": [
+      "ak_e69c9b",
+      "ak_e8b5a4e58883"
+    ],
+    "featured4Ids": [
+      "ak_e9a38ee7b5ae"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "限定",
+    "era": "2026",
+    "startTime": "2026-02-10"
+  },
+  {
+    "id": "ak_first_11_ak_e7bc87e7bc87",
+    "gameId": "arknights",
+    "name": "在凝固的时光中探寻",
+    "version": "2026.01",
+    "subtitle": "缇缇",
+    "featured5Ids": [
+      "ak_e7bc87e7bc87"
+    ],
+    "featured4Ids": [
+      "ak_e692b7e88bb1",
+      "ak_e6b5b7e99c93"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2026",
+    "startTime": "2026-01-08"
+  },
+  {
+    "id": "ak_first_12_ak_e5a89ce696af",
+    "gameId": "arknights",
+    "name": "现实之上六百米",
+    "version": "2025.12",
+    "subtitle": "娜斯提",
+    "featured5Ids": [
+      "ak_e5a89ce696af"
+    ],
+    "featured4Ids": [
+      "ak_e6b49be6b49b",
+      "ak_e5938de79fb3"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-12-04"
+  },
+  {
+    "id": "ak_first_13_ak_e5879be5be",
+    "gameId": "arknights",
+    "name": "以风雪为誓",
+    "version": "2025.11",
+    "subtitle": "凛御银灰 / 圣聆初雪",
+    "featured5Ids": [
+      "ak_e5879be5be",
+      "ak_e59ca3e88186"
+    ],
+    "featured4Ids": [
+      "ak_e99baae78c8e"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2025",
+    "startTime": "2025-11-01"
+  },
+  {
+    "id": "ak_first_14_ak_e79c9fe8a880",
+    "gameId": "arknights",
+    "name": "空白频段",
+    "version": "2025.10",
+    "subtitle": "真言",
+    "featured5Ids": [
+      "ak_e79c9fe8a880"
+    ],
+    "featured4Ids": [
+      "ak_e68a98e6a1a0",
+      "ak_e9938ee99383",
+      "ak_e586ace697b6"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-10-09"
+  },
+  {
+    "id": "ak_first_15_ak_e4b8b0e5b79d",
+    "gameId": "arknights",
+    "name": "人偶的歌谣",
+    "version": "2025.09",
+    "subtitle": "丰川祥子",
+    "featured5Ids": [
+      "ak_e4b8b0e5b79d"
+    ],
+    "featured4Ids": [
+      "ak_e4b889e8a792",
+      "ak_e88ba5e58fb6"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2025",
+    "startTime": "2025-09-04"
+  },
+  {
+    "id": "ak_first_16_ak_e696a9e4b89a",
+    "gameId": "arknights",
+    "name": "不归花火",
+    "version": "2025.08",
+    "subtitle": "斩业星熊 / 遥",
+    "featured5Ids": [
+      "ak_e696a9e4b89a",
+      "ak_e981a5"
+    ],
+    "featured4Ids": [
+      "ak_e59089e6989f"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2025",
+    "startTime": "2025-08-02"
+  },
+  {
+    "id": "ak_first_17_ak_e58fb8e99c86",
+    "gameId": "arknights",
+    "name": "青霆重明",
+    "version": "2025.07",
+    "subtitle": "司霆惊蛰",
+    "featured5Ids": [
+      "ak_e58fb8e99c86"
+    ],
+    "featured4Ids": [
+      "ak_fang_alter",
+      "ak_e5bd95e6ada6"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-07-08"
+  },
+  {
+    "id": "ak_first_18_ak_e98592e7a59e",
+    "gameId": "arknights",
+    "name": "永不落幕",
+    "version": "2025.06",
+    "subtitle": "酒神",
+    "featured5Ids": [
+      "ak_e98592e7a59e"
+    ],
+    "featured4Ids": [
+      "ak_e8a1a1e6b299",
+      "ak_e89282e6af94"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-06-05"
+  },
+  {
+    "id": "ak_first_19_ak_e696b0e7ba",
+    "gameId": "arknights",
+    "name": "布道自由",
+    "version": "2025.05",
+    "subtitle": "新约能天使 / 蕾缪安",
+    "featured5Ids": [
+      "ak_e696b0e7ba",
+      "ak_e895bee7bcaa"
+    ],
+    "featured4Ids": [
+      "ak_e88186e99fb3"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2025",
+    "startTime": "2025-05-01"
+  },
+  {
+    "id": "ak_first_20_ak_4d6f6e337472",
+    "gameId": "arknights",
+    "name": "指令·重构",
+    "version": "2025.04",
+    "subtitle": "Mon3tr",
+    "featured5Ids": [
+      "ak_4d6f6e337472"
+    ],
+    "featured4Ids": [
+      "ak_e998bfe585b0",
+      "ak_lunacub",
+      "ak_e9aa8be9a38e"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-04-07"
+  },
+  {
+    "id": "ak_first_21_ak_e6adbbe88a92",
+    "gameId": "arknights",
+    "name": "自火中归还",
+    "version": "2025.03",
+    "subtitle": "死芒",
+    "featured5Ids": [
+      "ak_e6adbbe88a92"
+    ],
+    "featured4Ids": [
+      "ak_e992bce99385",
+      "ak_e8a1a1e6b299"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-03-07"
+  },
+  {
+    "id": "ak_first_22_ak_e99a90e5beb7",
+    "gameId": "arknights",
+    "name": "她们渡船而来",
+    "version": "2025.02",
+    "subtitle": "隐德来希",
+    "featured5Ids": [
+      "ak_e99a90e5beb7"
+    ],
+    "featured4Ids": [
+      "ak_e8afbae5a881",
+      "ak_e6b8a9e7b1b3"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2025",
+    "startTime": "2025-02-14"
+  },
+  {
+    "id": "ak_first_23_ak_e4bd99",
+    "gameId": "arknights",
+    "name": "炽吾生平",
+    "version": "2025.01",
+    "subtitle": "余 / 烛煌",
+    "featured5Ids": [
+      "ak_e4bd99",
+      "ak_e7839be7858c"
+    ],
+    "featured4Ids": [
+      "ak_e5afbbe6be9c"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2025",
+    "startTime": "2025-01-22"
+  },
+  {
+    "id": "ak_first_24_ak_e5bc95e6989f",
+    "gameId": "arknights",
+    "name": "证实，完成，指引",
+    "version": "2024.12",
+    "subtitle": "引星棘刺",
+    "featured5Ids": [
+      "ak_e5bc95e6989f"
+    ],
+    "featured4Ids": [
+      "ak_e69d8fe4bb81",
+      "ak_e789b9e5858b"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-12-05"
+  },
+  {
+    "id": "ak_first_25_ak_e88d92e88a",
+    "gameId": "arknights",
+    "name": "恶人寥寥",
+    "version": "2024.11",
+    "subtitle": "荒芜拉普兰德 / 忍冬",
+    "featured5Ids": [
+      "ak_e88d92e88a",
+      "ak_e5bf8de586ac"
+    ],
+    "featured4Ids": [
+      "ak_e8a381e5baa6"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-11-01"
+  },
+  {
+    "id": "ak_first_26_ak_e7bbb4e5a89c",
+    "gameId": "arknights",
+    "name": "未致蒙尘",
+    "version": "2024.10",
+    "subtitle": "维娜·维多利亚",
+    "featured5Ids": [
+      "ak_e7bbb4e5a89c"
+    ],
+    "featured4Ids": [
+      "ak_e6b3a2e58d9c",
+      "ak_e6b7b1e5be8b"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-10-09"
+  },
+  {
+    "id": "ak_first_27_ak_e78e9be99cb2",
+    "gameId": "arknights",
+    "name": "泰拉饭，呜呼，泰拉饭",
+    "version": "2024.09",
+    "subtitle": "玛露西尔",
+    "featured5Ids": [
+      "ak_e78e9be99cb2"
+    ],
+    "featured4Ids": [
+      "ak_e88eb1e6aca7",
+      "ak_e9bd90e5b094"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-09-02"
+  },
+  {
+    "id": "ak_first_28_ak_e4bda9e4bd",
+    "gameId": "arknights",
+    "name": "在流沙上刻印",
+    "version": "2024.08",
+    "subtitle": "佩佩 / 娜仁图亚",
+    "featured5Ids": [
+      "ak_e4bda9e4bd",
+      "ak_e5a89ce4bb81"
+    ],
+    "featured4Ids": [
+      "ak_e8a1a1e6b299"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-08-01"
+  },
+  {
+    "id": "ak_first_29_ak_e5a6aee88a",
+    "gameId": "arknights",
+    "name": "心与镜的印痕",
+    "version": "2024.07",
+    "subtitle": "妮芙",
+    "featured5Ids": [
+      "ak_e5a6aee88a"
+    ],
+    "featured4Ids": [
+      "ak_e6b8a1e6a1a5",
+      "ak_e5a49ce58d8a"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-07-09"
+  },
+  {
+    "id": "ak_first_30_ak_e4b98ce5b094",
+    "gameId": "arknights",
+    "name": "沉向深渊的锚",
+    "version": "2024.06",
+    "subtitle": "乌尔比安",
+    "featured5Ids": [
+      "ak_e4b98ce5b094"
+    ],
+    "featured4Ids": [
+      "ak_e6b5b7e99c93",
+      "ak_e5b08fe6bb"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-06-05"
+  },
+  {
+    "id": "ak_first_31_ak_wisadel",
+    "gameId": "arknights",
+    "name": "何以为我",
+    "version": "2024.05",
+    "subtitle": "维什戴尔 / 逻各斯",
+    "featured5Ids": [
+      "ak_wisadel",
+      "ak_logos"
+    ],
+    "featured4Ids": [
+      "ak_fang_alter"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-05-01"
+  },
+  {
+    "id": "ak_first_32_ak_e998bfe696",
+    "gameId": "arknights",
+    "name": "如死亦终",
+    "version": "2024.04",
+    "subtitle": "阿斯卡纶",
+    "featured5Ids": [
+      "ak_e998bfe696"
+    ],
+    "featured4Ids": [
+      "ak_e69993e6ad8c",
+      "ak_e998bfe7bd97",
+      "ak_e99cb2e68998"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-04-11"
+  },
+  {
+    "id": "ak_first_33_ak_e889bee68b89",
+    "gameId": "arknights",
+    "name": "突破，援助，任务循环",
+    "version": "2024.03",
+    "subtitle": "艾拉",
+    "featured5Ids": [
+      "ak_e889bee68b89"
+    ],
+    "featured4Ids": [
+      "ak_e58cbbe7949f",
+      "ak_e58f8ce69c88"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-03-07"
+  },
+  {
+    "id": "ak_first_34_ak_shu",
+    "gameId": "arknights",
+    "name": "千秋一粟",
+    "version": "2024.02",
+    "subtitle": "黍 / 左乐",
+    "featured5Ids": [
+      "ak_shu",
+      "ak_e5b7a6e4b9"
+    ],
+    "featured4Ids": [
+      "ak_e5b08fe6bb"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "限定",
+    "era": "2024",
+    "startTime": "2024-02-01"
+  },
+  {
+    "id": "ak_first_35_ak_e88eb1e4bc8a",
+    "gameId": "arknights",
+    "name": "一线微明",
+    "version": "2024.01",
+    "subtitle": "莱伊",
+    "featured5Ids": [
+      "ak_e88eb1e4bc8a"
+    ],
+    "featured4Ids": [
+      "ak_e6a191e8919a",
+      "ak_e6b8a9e7b1b3"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2024",
+    "startTime": "2024-01-09"
+  },
+  {
+    "id": "ak_first_36_ak_e9948f",
+    "gameId": "arknights",
+    "name": "游邦者",
+    "version": "2023.12",
+    "subtitle": "锏",
+    "featured5Ids": [
+      "ak_e9948f"
+    ],
+    "featured4Ids": [
+      "ak_e78388e5a48f",
+      "ak_e69c88e7a6be"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-12-05"
+  },
+  {
+    "id": "ak_first_37_ak_e5a191e5bf",
+    "gameId": "arknights",
+    "name": "宿愿",
+    "version": "2023.11",
+    "subtitle": "塑心 / 薇薇安娜",
+    "featured5Ids": [
+      "ak_e5a191e5bf",
+      "ak_e89687e89687"
+    ],
+    "featured4Ids": [
+      "ak_e6b7b1e5be8b"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2023",
+    "startTime": "2023-11-01"
+  },
+  {
+    "id": "ak_first_38_ak_e8b5abe5beb7",
+    "gameId": "arknights",
+    "name": "烁尘烟中",
+    "version": "2023.10",
+    "subtitle": "赫德雷",
+    "featured5Ids": [
+      "ak_e8b5abe5beb7"
+    ],
+    "featured4Ids": [
+      "ak_e588bae78eab",
+      "ak_e5a48fe6a08e",
+      "ak_e7bbb4e88dbb"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-10-08"
+  },
+  {
+    "id": "ak_first_39_ak_e6b6a4e781ab",
+    "gameId": "arknights",
+    "name": "鸣铳",
+    "version": "2023.09",
+    "subtitle": "涤火杰西卡",
+    "featured5Ids": [
+      "ak_e6b6a4e781ab"
+    ],
+    "featured4Ids": [
+      "ak_e69d8fe4bb81",
+      "ak_e5a5a5e696af"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-09-05"
+  },
+  {
+    "id": "ak_first_40_ak_e7baafe783ac",
+    "gameId": "arknights",
+    "name": "云间清醒梦",
+    "version": "2023.08",
+    "subtitle": "纯烬艾雅法拉 / 琳琅诗怀雅",
+    "featured5Ids": [
+      "ak_e7baafe783ac",
+      "ak_e790b3e79085"
+    ],
+    "featured4Ids": [
+      "ak_e99d92e69eb3"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2023",
+    "startTime": "2023-08-01"
+  },
+  {
+    "id": "ak_first_41_ak_e68f90e4b8",
+    "gameId": "arknights",
+    "name": "射落灾异的风暴",
+    "version": "2023.07",
+    "subtitle": "提丰",
+    "featured5Ids": [
+      "ak_e68f90e4b8"
+    ],
+    "featured4Ids": [
+      "ak_e5af92e6aa80",
+      "ak_e89c9ce89ca1"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-07-06"
+  },
+  {
+    "id": "ak_first_42_ak_e59ca3e7ba",
+    "gameId": "arknights",
+    "name": "执裁者",
+    "version": "2023.06",
+    "subtitle": "圣约送葬人",
+    "featured5Ids": [
+      "ak_e59ca3e7ba"
+    ],
+    "featured4Ids": [
+      "ak_e7a9bae69e84",
+      "ak_e69993e6ad8c"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-06-08"
+  },
+  {
+    "id": "ak_first_43_ak_e7bcaae5b0",
+    "gameId": "arknights",
+    "name": "真理孑然",
+    "version": "2023.05",
+    "subtitle": "缪尔赛思 / 霍尔海雅",
+    "featured5Ids": [
+      "ak_e7bcaae5b0",
+      "ak_e99c8de5b094"
+    ],
+    "featured4Ids": [
+      "ak_e78eabe68b89"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2023",
+    "startTime": "2023-05-01"
+  },
+  {
+    "id": "ak_first_44_ak_e4bc8ae586",
+    "gameId": "arknights",
+    "name": "犹在影中",
+    "version": "2023.04",
+    "subtitle": "伊内丝",
+    "featured5Ids": [
+      "ak_e4bc8ae586"
+    ],
+    "featured4Ids": [
+      "ak_e6b48be781b0",
+      "ak_e68ea0e9a38e",
+      "ak_e4bc91e8b09f"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-04-06"
+  },
+  {
+    "id": "ak_first_45_ak_e9ba92e9ba9f",
+    "gameId": "arknights",
+    "name": "砺火成锋",
+    "version": "2023.03",
+    "subtitle": "麒麟X夜刀",
+    "featured5Ids": [
+      "ak_e9ba92e9ba9f"
+    ],
+    "featured4Ids": [
+      "ak_e781abe9be99"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-03-07"
+  },
+  {
+    "id": "ak_first_46_ak_e4bb87e799bd",
+    "gameId": "arknights",
+    "name": "春江逢雪",
+    "version": "2023.02",
+    "subtitle": "仇白",
+    "featured5Ids": [
+      "ak_e4bb87e799bd"
+    ],
+    "featured4Ids": [
+      "ak_e9938ee99383",
+      "ak_e590bd"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2023",
+    "startTime": "2023-02-14"
+  },
+  {
+    "id": "ak_first_47_ak_e9878de5b2",
+    "gameId": "arknights",
+    "name": "万象伶仃",
+    "version": "2023.01",
+    "subtitle": "重岳 / 林",
+    "featured5Ids": [
+      "ak_e9878de5b2",
+      "ak_e69e97"
+    ],
+    "featured4Ids": [
+      "ak_e781abe593a8"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2023",
+    "startTime": "2023-01-17"
+  },
+  {
+    "id": "ak_first_48_ak_e784b0e5bd",
+    "gameId": "arknights",
+    "name": "枯焰生花",
+    "version": "2022.12",
+    "subtitle": "焰影苇草",
+    "featured5Ids": [
+      "ak_e784b0e5bd"
+    ],
+    "featured4Ids": [
+      "ak_e5928ce5bca6",
+      "ak_e5a4a9e781ab"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-12-15"
+  },
+  {
+    "id": "ak_first_49_ak_texas_alter",
+    "gameId": "arknights",
+    "name": "斩荆辟路",
+    "version": "2022.11",
+    "subtitle": "缄默德克萨斯 / 斥罪",
+    "featured5Ids": [
+      "ak_texas_alter",
+      "ak_penance"
+    ],
+    "featured4Ids": [
+      "ak_lunacub"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2022",
+    "startTime": "2022-11-01"
+  },
+  {
+    "id": "ak_first_50_ak_e799bde99381",
+    "gameId": "arknights",
+    "name": "轴承与火星",
+    "version": "2022.10",
+    "subtitle": "白铁",
+    "featured5Ids": [
+      "ak_e799bde99381"
+    ],
+    "featured4Ids": [
+      "ak_e6988ee6a492",
+      "ak_e5b496e5bf83",
+      "ak_e99385e8b89d"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-10-11"
+  },
+  {
+    "id": "ak_first_51_ak_mlynar",
+    "gameId": "arknights",
+    "name": "未曾起誓",
+    "version": "2022.09",
+    "subtitle": "玛恩纳",
+    "featured5Ids": [
+      "ak_mlynar"
+    ],
+    "featured4Ids": [
+      "ak_e4bd86e4b9a6",
+      "ak_e88a99e585b0"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-09-08"
+  },
+  {
+    "id": "ak_first_52_ak_e799bee782",
+    "gameId": "arknights",
+    "name": "巨斧与笔尖",
+    "version": "2022.08",
+    "subtitle": "百炼嘉维尔 / 鸿雪",
+    "featured5Ids": [
+      "ak_e799bee782",
+      "ak_e9b8bfe99baa"
+    ],
+    "featured4Ids": [
+      "ak_e69993e6ad8c"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2022",
+    "startTime": "2022-08-11"
+  },
+  {
+    "id": "ak_first_53_ak_e5a49ae8909d",
+    "gameId": "arknights",
+    "name": "沙洲引路人",
+    "version": "2022.07",
+    "subtitle": "多萝西",
+    "featured5Ids": [
+      "ak_e5a49ae8909d"
+    ],
+    "featured4Ids": [
+      "ak_e689bfe69ba6",
+      "ak_ptilopsis"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-07-05"
+  },
+  {
+    "id": "ak_first_54_ak_e9bb91e994ae",
+    "gameId": "arknights",
+    "name": "不协和音程",
+    "version": "2022.06",
+    "subtitle": "黑键",
+    "featured5Ids": [
+      "ak_e9bb91e994ae"
+    ],
+    "featured4Ids": [
+      "ak_e6bfafe5b098",
+      "ak_e8939de6af"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-06-09"
+  },
+  {
+    "id": "ak_first_55_ak_e5bd92e6ba9f",
+    "gameId": "arknights",
+    "name": "海蚀",
+    "version": "2022.05",
+    "subtitle": "归溟幽灵鲨 / 艾丽妮",
+    "featured5Ids": [
+      "ak_e5bd92e6ba9f",
+      "ak_e889bee4b8bd"
+    ],
+    "featured4Ids": [
+      "ak_e68ea0e9a38e"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2022",
+    "startTime": "2022-05-01"
+  },
+  {
+    "id": "ak_first_56_ak_e58fb7e8a7",
+    "gameId": "arknights",
+    "name": "奔崖怒号",
+    "version": "2022.04",
+    "subtitle": "号角",
+    "featured5Ids": [
+      "ak_e58fb7e8a7"
+    ],
+    "featured4Ids": [
+      "ak_e6b49be6b49b",
+      "ak_e58d8ee6b3",
+      "ak_e8a490e69e9c"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-04-14"
+  },
+  {
+    "id": "ak_first_57_ak_e88fb2e4ba9a",
+    "gameId": "arknights",
+    "name": "炽焰无霾",
+    "version": "2022.03",
+    "subtitle": "菲亚梅塔",
+    "featured5Ids": [
+      "ak_e88fb2e4ba9a"
+    ],
+    "featured4Ids": [
+      "ak_e9a38ee4b8b8",
+      "ak_e98081e891ac"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-03-15"
+  },
+  {
+    "id": "ak_first_58_ak_e6be84e997",
+    "gameId": "arknights",
+    "name": "火花绽放",
+    "version": "2022.02",
+    "subtitle": "澄闪",
+    "featured5Ids": [
+      "ak_e6be84e997"
+    ],
+    "featured4Ids": [
+      "ak_e5a48fe6a08e",
+      "ak_e5a4a9e781ab"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2022",
+    "startTime": "2022-02-15"
+  },
+  {
+    "id": "ak_first_59_ak_e4bba4",
+    "gameId": "arknights",
+    "name": "浊酒澄心",
+    "version": "2022.01",
+    "subtitle": "令 / 老鲤",
+    "featured5Ids": [
+      "ak_e4bba4",
+      "ak_e88081e9b2a4"
+    ],
+    "featured4Ids": [
+      "ak_e5a49ce58d8a"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2022",
+    "startTime": "2022-01-25"
+  },
+  {
+    "id": "ak_first_60_ak_e781b5e79fa5",
+    "gameId": "arknights",
+    "name": "雪融之诺",
+    "version": "2021.12",
+    "subtitle": "灵知",
+    "featured5Ids": [
+      "ak_e781b5e79fa5"
+    ],
+    "featured4Ids": [
+      "ak_e69e81e58589",
+      "ak_e5889de99baa"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-12-21"
+  },
+  {
+    "id": "ak_first_61_ak_e88080e9aa",
+    "gameId": "arknights",
+    "name": "循光道途",
+    "version": "2021.11",
+    "subtitle": "耀骑士临光 / 焰尾",
+    "featured5Ids": [
+      "ak_e88080e9aa",
+      "ak_e784b0e5b0be"
+    ],
+    "featured4Ids": [
+      "ak_e89a80e6b885"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2021",
+    "startTime": "2021-11-01"
+  },
+  {
+    "id": "ak_first_62_ak_e8bf9ce78999",
+    "gameId": "arknights",
+    "name": "漂泊于风",
+    "version": "2021.10",
+    "subtitle": "远牙",
+    "featured5Ids": [
+      "ak_e8bf9ce78999"
+    ],
+    "featured4Ids": [
+      "ak_e781b0e6afab",
+      "ak_e78baee89d8e"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-10-15"
+  },
+  {
+    "id": "ak_first_63_ak_e790b4e69fb3",
+    "gameId": "arknights",
+    "name": "小丘上的眠柳",
+    "version": "2021.09",
+    "subtitle": "琴柳",
+    "featured5Ids": [
+      "ak_e790b4e69fb3"
+    ],
+    "featured4Ids": [
+      "ak_e6a191e8919a",
+      "ak_e99bb7e89b87",
+      "ak_e7bd97e6af94"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-09-17"
+  },
+  {
+    "id": "ak_first_64_ak_e58187e697a5",
+    "gameId": "arknights",
+    "name": "盛夏新星",
+    "version": "2021.08",
+    "subtitle": "假日威龙陈 / 水月",
+    "featured5Ids": [
+      "ak_e58187e697a5",
+      "ak_e6b0b4e69c88"
+    ],
+    "featured4Ids": [
+      "ak_e7bebde6af9b"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2021",
+    "startTime": "2021-08-03"
+  },
+  {
+    "id": "ak_first_65_ak_e5b895e68b89",
+    "gameId": "arknights",
+    "name": "从星火中来",
+    "version": "2021.07",
+    "subtitle": "帕拉斯",
+    "featured5Ids": [
+      "ak_e5b895e68b89"
+    ],
+    "featured4Ids": [
+      "ak_specter",
+      "ak_e7baa2"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-07-02"
+  },
+  {
+    "id": "ak_first_66_ak_e58da1e6b685",
+    "gameId": "arknights",
+    "name": "革新交响曲",
+    "version": "2021.06",
+    "subtitle": "卡涅利安",
+    "featured5Ids": [
+      "ak_e58da1e6b685"
+    ],
+    "featured4Ids": [
+      "ak_e7bbaee889af",
+      "ak_e5b496e5bf83",
+      "ak_e6b7b1e99d9b"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-06-01"
+  },
+  {
+    "id": "ak_first_67_ak_e6b58ae5bf",
+    "gameId": "arknights",
+    "name": "深悼",
+    "version": "2021.05",
+    "subtitle": "浊心斯卡蒂 / 凯尔希",
+    "featured5Ids": [
+      "ak_e6b58ae5bf",
+      "ak_e587afe5b0"
+    ],
+    "featured4Ids": [
+      "ak_e8b5a4e586ac"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2021",
+    "startTime": "2021-05-01"
+  },
+  {
+    "id": "ak_first_68_ak_e5bc82e5aea2",
+    "gameId": "arknights",
+    "name": "沙海过客",
+    "version": "2021.04",
+    "subtitle": "异客",
+    "featured5Ids": [
+      "ak_e5bc82e5aea2"
+    ],
+    "featured4Ids": [
+      "ak_e78694e6b389",
+      "ak_e68591e7a082"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-04-15"
+  },
+  {
+    "id": "ak_first_69_ak_e781b0e783ac",
+    "gameId": "arknights",
+    "name": "进攻、防守、战术交汇",
+    "version": "2021.03",
+    "subtitle": "灰烬",
+    "featured5Ids": [
+      "ak_e781b0e783ac"
+    ],
+    "featured4Ids": [
+      "ak_e99c9ce58d8e",
+      "ak_e997aae587bb"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2021",
+    "startTime": "2021-03-09"
+  },
+  {
+    "id": "ak_first_70_ak_e5a495",
+    "gameId": "arknights",
+    "name": "月隐晦明",
+    "version": "2021.02",
+    "subtitle": "夕 / 嵯峨",
+    "featured5Ids": [
+      "ak_e5a495",
+      "ak_e5b5afe5b3a8"
+    ],
+    "featured4Ids": [
+      "ak_e4b98ce69c89"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "限定",
+    "era": "2021",
+    "startTime": "2021-02-05"
+  },
+  {
+    "id": "ak_first_71_ak_e7a9bae5bca6",
+    "gameId": "arknights",
+    "name": "麦穗与赞美诗",
+    "version": "2021.01",
+    "subtitle": "空弦",
+    "featured5Ids": [
+      "ak_e7a9bae5bca6"
+    ],
+    "featured4Ids": [
+      "ak_e788b1e4b8bd",
+      "ak_e8b4bee7bbb4",
+      "ak_e8b186e88b97"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2021",
+    "startTime": "2021-01-05"
+  },
+  {
+    "id": "ak_first_72_ak_e5b1b1",
+    "gameId": "arknights",
+    "name": "自由的囚徒",
+    "version": "2020.12",
+    "subtitle": "山",
+    "featured5Ids": [
+      "ak_e5b1b1"
+    ],
+    "featured4Ids": [
+      "ak_e58da1e5a4ab",
+      "ak_e8b5abe9bb",
+      "ak_e69dbee69e"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-12-17"
+  },
+  {
+    "id": "ak_first_73_ak_e8bfb7e8bf",
+    "gameId": "arknights",
+    "name": "勿忘我",
+    "version": "2020.11",
+    "subtitle": "迷迭香 / 泥岩",
+    "featured5Ids": [
+      "ak_e8bfb7e8bf",
+      "ak_e6b3a5e5b2"
+    ],
+    "featured4Ids": [
+      "ak_e7b5aee99ba8",
+      "ak_e69db0e5858b"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "限定",
+    "era": "2020",
+    "startTime": "2020-11-01"
+  },
+  {
+    "id": "ak_first_74_ak_e79195e58589",
+    "gameId": "arknights",
+    "name": "瑕光微明",
+    "version": "2020.10",
+    "subtitle": "瑕光",
+    "featured5Ids": [
+      "ak_e79195e58589"
+    ],
+    "featured4Ids": [
+      "ak_e5a5a5e696af",
+      "ak_e799bde98791",
+      "ak_e6b3a1e6b3a1"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-10-15"
+  },
+  {
+    "id": "ak_first_75_ak_surtr",
+    "gameId": "arknights",
+    "name": "无拘熔火",
+    "version": "2020.09",
+    "subtitle": "史尔特尔",
+    "featured5Ids": [
+      "ak_surtr"
+    ],
+    "featured4Ids": [
+      "ak_e59b9be69c88",
+      "ak_e69e81e5a2",
+      "ak_e88ab3e6b180"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-09-24"
+  },
+  {
+    "id": "ak_first_76_ak_e6a3aee89aba",
+    "gameId": "arknights",
+    "name": "燃钢之心:暴躁铁皮",
+    "version": "2020.08",
+    "subtitle": "森蚺",
+    "featured5Ids": [
+      "ak_e6a3aee89aba"
+    ],
+    "featured4Ids": [
+      "ak_e787a7e79fb3",
+      "ak_e999a8e698",
+      "ak_e985b8e7b396"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-08-25"
+  },
+  {
+    "id": "ak_first_77_ak_e6a398e588",
+    "gameId": "arknights",
+    "name": "不羁逆流",
+    "version": "2020.08",
+    "subtitle": "棘刺",
+    "featured5Ids": [
+      "ak_e6a398e588"
+    ],
+    "featured4Ids": [
+      "ak_e5ae89e593b2",
+      "ak_e699aee7bd97",
+      "ak_e5ad91"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-08-11"
+  },
+  {
+    "id": "ak_first_78_ak_e99383e585b0",
+    "gameId": "arknights",
+    "name": "君影轻灵",
+    "version": "2020.07",
+    "subtitle": "铃兰",
+    "featured5Ids": [
+      "ak_e99383e585b0"
+    ],
+    "featured4Ids": [
+      "ak_e696ade5b496",
+      "ak_e5a49ce9ad94",
+      "ak_e58da1e8bebe"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-07-09"
+  },
+  {
+    "id": "ak_first_79_ak_e697a9e99cb2",
+    "gameId": "arknights",
+    "name": "雪落晨心",
+    "version": "2020.06",
+    "subtitle": "早露",
+    "featured5Ids": [
+      "ak_e697a9e99cb2"
+    ],
+    "featured4Ids": [
+      "ak_e88eb1e681a9",
+      "ak_e79c9fe79086",
+      "ak_e6b3a2e799bb"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-06-18"
+  },
+  {
+    "id": "ak_first_80_ak_57",
+    "gameId": "arknights",
+    "name": "遗愿焰火",
+    "version": "2020.05",
+    "subtitle": "W / 温蒂",
+    "featured5Ids": [
+      "ak_57",
+      "ak_e6b8a9e89282"
+    ],
+    "featured4Ids": [
+      "ak_e69e81e5a2"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2020",
+    "startTime": "2020-05-01"
+  },
+  {
+    "id": "ak_first_81_ak_e58280e5bdb1",
+    "gameId": "arknights",
+    "name": "往日幻象",
+    "version": "2020.04",
+    "subtitle": "傀影",
+    "featured5Ids": [
+      "ak_e58280e5bdb1"
+    ],
+    "featured4Ids": [
+      "ak_e5b7abe681",
+      "ak_ptilopsis",
+      "ak_e588bbe58880"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-04-21"
+  },
+  {
+    "id": "ak_first_82_ak_e9a38ee7ac",
+    "gameId": "arknights",
+    "name": "草垛上的风笛声",
+    "version": "2020.03",
+    "subtitle": "风笛",
+    "featured5Ids": [
+      "ak_e9a38ee7ac"
+    ],
+    "featured4Ids": [
+      "ak_e68591e7a082",
+      "ak_e5879be586ac",
+      "ak_e5aeb4"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-03-17"
+  },
+  {
+    "id": "ak_first_83_ak_e588bbe4bf84",
+    "gameId": "arknights",
+    "name": "百种兵器",
+    "version": "2020.02",
+    "subtitle": "刻俄柏",
+    "featured5Ids": [
+      "ak_e588bbe4bf84"
+    ],
+    "featured4Ids": [
+      "ak_lappland",
+      "ak_e6838ae89bb0"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2020",
+    "startTime": "2020-02-25"
+  },
+  {
+    "id": "ak_first_84_ak_e5b9b4",
+    "gameId": "arknights",
+    "name": "地生五金",
+    "version": "2020.01",
+    "subtitle": "年 / 阿",
+    "featured5Ids": [
+      "ak_e5b9b4",
+      "ak_e998bf"
+    ],
+    "featured4Ids": [
+      "ak_e590bd"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "限定",
+    "era": "2020",
+    "startTime": "2020-01-16"
+  },
+  {
+    "id": "ak_first_85_ak_e7858c",
+    "gameId": "arknights",
+    "name": "热情，膨胀，爆发！",
+    "version": "2019.12",
+    "subtitle": "煌",
+    "featured5Ids": [
+      "ak_e7858c"
+    ],
+    "featured4Ids": [
+      "ak_e781b0e59689",
+      "ak_e5a4a9e781ab",
+      "ak_e5ae89e6af94"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-12-24"
+  },
+  {
+    "id": "ak_first_86_ak_exu",
+    "gameId": "arknights",
+    "name": "凝电之钻",
+    "version": "2019.12",
+    "subtitle": "能天使",
+    "featured5Ids": [
+      "ak_exu"
+    ],
+    "featured4Ids": [
+      "ak_e5b883e6b49b",
+      "ak_e88b87e88d89"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-12-10"
+  },
+  {
+    "id": "ak_first_87_ak_e88eabe696af",
+    "gameId": "arknights",
+    "name": "锁与匙的守卫者",
+    "version": "2019.11",
+    "subtitle": "莫斯提马",
+    "featured5Ids": [
+      "ak_e88eabe696af"
+    ],
+    "featured4Ids": [
+      "ak_e6a790e790a5",
+      "ak_e5ae88e69e97",
+      "ak_e6a285"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-11-19"
+  },
+  {
+    "id": "ak_first_88_ak_e9baa6e593b2",
+    "gameId": "arknights",
+    "name": "冰封原野",
+    "version": "2019.10",
+    "subtitle": "麦哲伦",
+    "featured5Ids": [
+      "ak_e9baa6e593b2"
+    ],
+    "featured4Ids": [
+      "ak_e98081e891ac",
+      "ak_e8b5abe9bb",
+      "ak_e7baa2e4ba91"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-10-15"
+  },
+  {
+    "id": "ak_first_89_ak_e889bee99b",
+    "gameId": "arknights",
+    "name": "火舞之人",
+    "version": "2019.10",
+    "subtitle": "艾雅法拉",
+    "featured5Ids": [
+      "ak_e889bee99b"
+    ],
+    "featured4Ids": [
+      "ak_e699aee7bd97",
+      "ak_specter"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-10-01"
+  },
+  {
+    "id": "ak_first_90_ak_e8b5abe68b89",
+    "gameId": "arknights",
+    "name": "久铸尘铁",
+    "version": "2019.09",
+    "subtitle": "赫拉格",
+    "featured5Ids": [
+      "ak_e8b5abe68b89"
+    ],
+    "featured4Ids": [
+      "ak_e6989fe69e81",
+      "ak_e58fafe9a282",
+      "ak_myrtle"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-09-10"
+  },
+  {
+    "id": "ak_first_91_ak_e9bb91",
+    "gameId": "arknights",
+    "name": "深夏的守夜人",
+    "version": "2019.08",
+    "subtitle": "黑",
+    "featured5Ids": [
+      "ak_e9bb91"
+    ],
+    "featured4Ids": [
+      "ak_e6a0bce58ab3",
+      "ak_e8939de6af",
+      "ak_e88b8fe88b"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-08-27"
+  },
+  {
+    "id": "ak_first_92_ak_e6989fe7868a",
+    "gameId": "arknights",
+    "name": "龙门特别行动专员寻访",
+    "version": "2019.07",
+    "subtitle": "星熊",
+    "featured5Ids": [
+      "ak_e6989fe7868a"
+    ],
+    "featured4Ids": [
+      "ak_e99bb7e89b87",
+      "ak_e999a8e698"
+    ],
+    "accentColors": [
+      "#fb923c",
+      "#ef4444"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-07-22"
+  },
+  {
+    "id": "ak_first_93_ak_e99988",
+    "gameId": "arknights",
+    "name": "鞘中赤红",
+    "version": "2019.07",
+    "subtitle": "陈",
+    "featured5Ids": [
+      "ak_e99988"
+    ],
+    "featured4Ids": [
+      "ak_e8af97e68080",
+      "ak_e9a39fe99381",
+      "ak_e6a0bce99bb7"
+    ],
+    "accentColors": [
+      "#f59e0b",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-07-09"
+  },
+  {
+    "id": "ak_first_94_ak_e696afe58da1",
+    "gameId": "arknights",
+    "name": "搅动潮汐之剑",
+    "version": "2019.05",
+    "subtitle": "斯卡蒂",
+    "featured5Ids": [
+      "ak_e696afe58da1"
+    ],
+    "featured4Ids": [
+      "ak_e5a49ce9ad94",
+      "ak_e4b8b4e58589",
+      "ak_e78c8ee89c82",
+      "ak_e69a97e7b4a2"
+    ],
+    "accentColors": [
+      "#34d399",
+      "#2dd4bf"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-05-30"
+  },
+  {
+    "id": "ak_first_95_ak_e993b6e781",
+    "gameId": "arknights",
+    "name": "银灰色的荣耀",
+    "version": "2019.05",
+    "subtitle": "银灰",
+    "featured5Ids": [
+      "ak_e993b6e781"
+    ],
+    "featured4Ids": [
+      "ak_e5889de99baa",
+      "ak_e5b496e5bf83",
+      "ak_e8a792e5b3b0"
+    ],
+    "accentColors": [
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "tag": "首发",
+    "era": "2019",
+    "startTime": "2019-05-23"
+  }
+]

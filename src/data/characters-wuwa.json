@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "ww_verina",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "维里奈",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 音感仪",
+    "quote": "……这朵花送给你，要开心呀。",
+    "isLimited": false,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleJueyuan.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "SPECTRO"
+  },
+  {
+    "id": "ww_1404",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "忌炎",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 长刃",
+    "quote": "夜归军忌炎，守护山河乃职责所在。你游历至此，若遇困难，我定会倾力相助。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleJiyan1.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_camellya",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "椿",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 迅刀",
+    "quote": "我是椿，黑海岸的执花。我们已经不是第一次见面了呢~我心爱的……命定之种。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleChun.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HAVOC"
+  },
+  {
+    "id": "ww_calcharo",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "卡卡罗",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 长刃",
+    "quote": "“幽灵猎犬”佣兵团团长，卡卡罗。听说过我们所做的那些生意？不用害怕。在委托完成之前，我会保证雇主的安全。",
+    "isLimited": false,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleKakaluo.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "ww_1104",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "凌阳",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 臂铠",
+    "quote": "我叫凌阳，比起我摘下狮头后的这幅模样，可能大家更习惯的，还是那位梅花桩上的“狮首”吧？希望相处之后，你能记住这个原原本本的我呀。",
+    "isLimited": false,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLingyang.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1405",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "鉴心",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 臂铠",
+    "quote": "风仪拳传人鉴心，多有叨扰。不知可否与你切磋武艺？",
+    "isLimited": false,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleJianxin.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1302",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "吟霖",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 音感仪",
+    "quote": "吟霖，我的身份……嘘，可不能随便暴露哦。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleYinlin.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_changli",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "长离",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 迅刀",
+    "quote": "我是长离，今州令尹参事。久仰漂泊者大名，如今终于到了相见的时候，贵客若是在今州遇到什么不便，请务必告诉我。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleChangli.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FUSION"
+  },
+  {
+    "id": "ww_1105",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "折枝",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 音感仪",
+    "quote": "我是折枝……是一名委托画师。还、还需要说什么吗？呃…在线求约稿，价格合理、画风不限、按需修改、从不拖欠！",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleZhezhi.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_encore",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "安可",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 音感仪",
+    "quote": "嗨嗨，你好呀！我是黑海岸的安可！准备好和安可一起玩黑白羊探险了吗？",
+    "isLimited": false,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleAnke.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "FUSION"
+  },
+  {
+    "id": "ww_shorekeeper",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "守岸人",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 音感仪",
+    "quote": "守岸人，这个称呼就很好。它表示，某种因你而有的意义和决心。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleShouanren.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "SPECTRO"
+  },
+  {
+    "id": "ww_1305",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "相里要",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 臂铠",
+    "quote": "我是相里要，华胥研究院的研究员。漂泊者，你的共鸣频率特殊而珍贵，我很好奇……在探寻真理的道路上，你是一枚独特的信标，还是等待在终点的旗帜？",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleXiangliyao.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1107",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "珂莱塔",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 佩枪",
+    "quote": "珂莱塔·莫塔里，莫塔里家族的次女，在某些场合你也可以称呼我为，欧泊。我擅长发掘价值，也擅长解决麻烦，要谈生意还是交朋友，你都可以找我。至于更亲密无间的合作……可以啊，不过，信仰、生命，还有关于未来可能性，将这些作为代价也没有关系吗？",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleKelaita.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1606",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "洛可可",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 臂铠",
+    "quote": "洛可可不只是愚人剧团的大副，还是舞台机械师和即兴喜剧演员。如果你在生活中遇到了有趣的事，可以分享给我，佩洛会把灵感吞进肚子里，我会用它们编织出新的即兴喜剧。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLuokeke.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1206",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "布兰特",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 迅刀",
+    "quote": "愚人剧团的剧团长布兰特，向你致意。随便怎么称呼我都好，在你面前的只是一介追求自由的「愚人」。打招呼环节就到这里，接下来的时间就都留给自由和欢笑吧！",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleBulante.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1607",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "坎特蕾拉",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 音感仪",
+    "quote": "翡萨烈现任家主，「毒药」坎特蕾拉。是「毒」，还是「药」，取决于你的用法哦……嘘，不用说出口，当你进入我的海域，周身浮现的波纹，已经将一切都告诉了我。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleKanteleila.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1507",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "赞妮",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 臂铠",
+    "quote": "我是赞妮，莫塔里家族的雇员。嗯？这可不是眼影哦。这是我努力的证明，是恪尽职守换来的勋章——哈，再这么说几次，说不定我自己就信了。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleZanni.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1407",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "夏空",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 佩枪",
+    "quote": "英雄的故事将被吟游诗人一直传唱下去，不必为我喝彩和献上鲜花，我不过是传唱者的普通一员，初次见面，传闻中的大英雄，你可以叫我夏空。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleXiakong.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1608",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "弗洛洛",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 音感仪",
+    "quote": "不要对残星会会监感到恐惧，静下心来，把脑海中那些聒噪的杂音去掉，才能留在这里，好好欣赏回荡在彼岸花海的完美旋律，和那即将到来的真正乐土。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleFuluoluo.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1506",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "菲比",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 音感仪",
+    "quote": "我是隐海修会的教士，菲比。岁主在上，愿你的旅途永远有爱与光明垂耀。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleFeibi.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1409",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "卡提希娅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 迅刀",
+    "quote": "卡提希娅，现在是一名流浪骑士。以恶念诞生的鸣式造物，懵懂前行的修会桂冠，沉眠于风潮中的忤逆者……模仿诗人和作家腔调报出的这些头衔，都已离我远去。未来……就让我们一起探寻吧！“持剑之人”。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleKatixiya.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1410",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "尤诺",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 臂铠",
+    "quote": "尤诺，传闻中诞生于月食之时的天才，能预见正确未来的谕女。好奇的话，就来我身边吧……不过，我可不保证能给你想要的完满哦。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_younuo_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1306",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "奥古斯塔",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 长刃",
+    "quote": "我名为奥古斯塔，七丘的总督。请记住这个名字吧——它属于七丘这片高地，也必将在你的记忆中刻下一道不可磨灭的深痕。无论你我将为宿敌，抑或是挚友，我与我的剑早已等待着那场注定战意奔涌的交锋。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_aogusita_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1208",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "嘉贝莉娜",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 佩枪",
+    "quote": "嘉贝莉娜，永火的恶魔，狩魔的猎人。随你称呼，我只需要知道，猎物在哪。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_jiabeilina_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1207",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "露帕",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 长刃",
+    "quote": "露帕，七丘的角斗士。别在意那些目光，搭档——让我们尽情享受胜利吧！",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLupa.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1508",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "千咲",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 长刃",
+    "quote": "朽叶千咲，星炬工学学部，战术开发学科群，共鸣能力偏向结构解析……抱歉，好像还不是这么正式的氛围。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleQianxiao.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1411",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "仇远",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 迅刀",
+    "quote": "仇远，只把我当做一把剑就好，至于你要怎么用，我不会多问。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleQiuyuan.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1209",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "莫宁",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 长刃",
+    "quote": "我是莫宁，深空联合研究院的工程师，星炬学院的教授。如果你有需要，我会为你留出时间。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleMoning.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1510",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "陆·赫斯",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 臂铠",
+    "quote": "共鸣医疗科，陆·赫斯。能被你叫来这里——算是难得的例外。叫我陆就好。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLuhesi.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1412",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "西格莉卡",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 臂铠",
+    "quote": "嗨，我是西格莉卡！想了解符文的含义？有事情需要帮忙？那找我就好啦！",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleXigelika.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1211",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "达妮娅",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 音感仪",
+    "quote": "见到我很意外吗？哈哈，别紧张嘛，我说过我们会再见面的。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_daniya_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1109",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "洛瑟菈",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 音感仪",
+    "quote": "星炬学院校长，洛瑟菈。今天，你又会带给我什么惊喜呢？",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_luosela_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1511",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "露西",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 佩枪",
+    "quote": "露西。我会执行一些边缘行者的任务，负责骇入相关的工作。如果只是单纯的委托，知道这些信息就足够了。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_luxi_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1308",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "丽贝卡",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 佩枪",
+    "quote": "叫我丽贝卡就好。我和露西一样是来自夜之城的边缘行者，今后多指教咯。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_LiBeiKa_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_feixue",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "绯雪",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 迅刀",
+    "quote": "绯雪，最后的灼樱巫女，若是为了讨伐鸣式，我与手中的刀，便都可为你所用。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_FeiXue_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GLACIO"
+  },
+  {
+    "id": "ww_1413",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "清宵",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "气动 · 迅刀",
+    "quote": "镇玄司骑，清宵，一介修行之人。岁月迢迢，既在此间重逢，便携剑同行吧。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_qingxiao_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_yangyang_xuanling",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "秧秧·玄翎",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "湮灭 · 迅刀",
+    "quote": "原今州夜归踏白，现玄方城后玄骑使临时代理，秧秧——太正式了吗？嗯……既然身份发生了变化，再做一次自我介绍也是需要的。不过，其他的就不必说了吧，总之，这段时间里，我们互相照顾吧。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_XuanLing_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "HAVOC"
+  },
+  {
+    "id": "ww_suisui",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "穗穗",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "冷凝 · 音感仪",
+    "quote": "若这还不够铺平前路，那就以这万里河山，来为我的心作注。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_SuiSui_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "GLACIO"
+  },
+  {
+    "id": "ww_1210",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "爱弥斯",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 迅刀",
+    "quote": "爱弥斯，拉贝尔学部的隧者适格者！不过，那都是生前的事了。现在的我，是电子幽灵哦~",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleAimisi.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1311",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "心",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 音感仪",
+    "quote": "我乃梦州文明的引导者，岁主「心月狐」。御者，我们终于见面了。 嗯~既是“初次见面”，果然应是这样的开场白才好，不过……御者往后还是要唤我“心”哦。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleXin.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1212",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "景燃",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "热熔 · 长刃",
+    "quote": "景燃，寻幽客。行于阴阳未判之处，踏遍祸福未卜之途，借阴路而行，自也向死地而生。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_jingran_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1312",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "锁暝",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "导电 · 迅刀",
+    "quote": "禁锁十契契主，梦州谛天鉴州监，锁暝。若是有人与梦州为敌，交给我便好。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconRolePile/T_IconRole_Pile_SuoMing_UI.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1512",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "莉莉",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 佩枪",
+    "quote": "叫我莉莉就好，如果你有什么烦心事，都可以向我倾诉。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLili.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1509",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "琳奈",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 佩枪",
+    "quote": "初次见面，我是琳奈！嗯，只是琳奈。现在和你一样，是星炬学院的预科新生。那么……请多指教哦。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleLinnai.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_jinhsi",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "今汐",
+    "title": "",
+    "rarity": 5,
+    "nativeRarityNum": 5,
+    "nativeRarity": "5★",
+    "elementOrClass": "衍射 · 长刃",
+    "quote": "命运向她指明神灵的方向，但她脚下的道路，仍然通向人类的未来。",
+    "isLimited": true,
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleJinxi.webp",
+    "themeColors": [
+      "#fbbf24",
+      "#d97706"
+    ],
+    "emblem": "SPECTRO"
+  },
+  {
+    "id": "ww_chixia",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "炽霞",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "热熔 · 佩枪",
+    "quote": "今巡尉炽霞，要是遇到什么需要帮忙的事儿，就找我吧！",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleZhixia.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "FUSION"
+  },
+  {
+    "id": "ww_yangyang",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "秧秧",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "气动 · 迅刀",
+    "quote": "我叫秧秧，夜归下属临时踏白，负责调查发生的异常。万事万物，凡是暴露在流息中的，我都能有所感知。所以遇到什么不对劲的，不要自己硬扛，第一时间告诉我，好吗？",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleYangyang.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "AERO"
+  },
+  {
+    "id": "ww_1403",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "秋水",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "气动 · 佩枪",
+    "quote": "哟——我是情报商人秋水，各种情报应有尽有，明码标价，童叟无欺。出门在外，掌握各地情报就是掌握先机，怎么样？要买一份吗？",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleQiushui.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1204",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "莫特斐",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "热熔 · 佩枪",
+    "quote": "华胥研究院安全科，莫特斐。若想改良黑石武器，可以来我的科室。不过，在敲门之前，你最好先想清楚自己的需求合不合理。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleMofeite.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_danjin",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "丹瑾",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "湮灭 · 迅刀",
+    "quote": "你好，我叫丹瑾，正在游历四方。如果你遇到了什么不平之事，可以告诉我。没有遇到？那最好。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleDanjin.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HAVOC"
+  },
+  {
+    "id": "ww_sanhua",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "散华",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冷凝 · 迅刀",
+    "quote": "令尹近卫，散华。若是要出发去危险的地方，请务必带上我，我会保护您的安全。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleSanhua.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GLACIO"
+  },
+  {
+    "id": "ww_yuanwu",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "渊武",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "导电 · 臂铠",
+    "quote": "你好，我叫渊武，经营一家拳馆。店不算大，但每一个客人我都会用心对待。有空的话，欢迎过来坐坐。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleYuanwu.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "ELECTRO"
+  },
+  {
+    "id": "ww_taoqi",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "桃祈",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "湮灭 · 长刃",
+    "quote": "我是桃祈，在天工负责边防事务，有需要可以随时找我，回复嘛，就请等到工作时间再进行确认吧。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleTaoqi.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "HAVOC"
+  },
+  {
+    "id": "ww_baizhi",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "白芷",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冷凝 · 音感仪",
+    "quote": "白芷，华胥研究院研究员。主攻回音声态，相关问题可以找我。嗯……其他方面的探讨我也不介意，只是非我擅长的领域，不排除无法给出答案的可能，能提前告知准备是最好的。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleBailian.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "GLACIO"
+  },
+  {
+    "id": "ww_1504",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "灯灯",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "导电 · 长刃",
+    "quote": "我是……噔噔噔——灯灯！你有想寄出的邮件吗？呜呜物流领航员灯灯，一定帮你平安送到！",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleDengdeng.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1106",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "釉瑚",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "冷凝 · 臂铠",
+    "quote": "鉴宝如破迷魂阵，细观岁月辨伪真，鉴宝大师釉瑚是也！",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleYouhu.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_1307",
+    "gameId": "wuwa",
+    "itemType": "character",
+    "name": "卜灵",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "导电 · 音感仪",
+    "quote": "梦州方士卜灵不仅卜卦灵，驱鬼祈福，测字解签，法宝符箓……样样都灵！",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/PixActivity/T_ActivityRoleBuling.webp",
+    "themeColors": [
+      "#c084fc",
+      "#7c3aed"
+    ],
+    "emblem": "RESONATOR"
+  },
+  {
+    "id": "ww_w4_overture",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "行进序曲",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "迅刀",
+    "quote": "以乐谱频率为灵感创作的迅刀。音阶上行，手持此刃，以悦耳之鸣，谱写华丽序曲。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21020024_UI.webp",
+    "themeColors": [
+      "#a855f7",
+      "#2dd4bf"
+    ],
+    "emblem": "SWORD"
+  },
+  {
+    "id": "ww_w4_variation",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "奇幻变奏",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "音感仪",
+    "quote": "以乐谱频率为灵感创作的音感仪。音阶下行，手持此器，将以洞悉之态寻觅战策，协奏就此变调。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21050024_UI.webp",
+    "themeColors": [
+      "#c084fc",
+      "#38bdf8"
+    ],
+    "emblem": "RECTIFIER"
+  },
+  {
+    "id": "ww_w4_discord",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "异响空灵",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "长刃",
+    "quote": "以乐谱频率为灵感创作的长刃。音阶下行，手持此刃，将以异响之力引领战局，佳作永不落幕。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21010024_UI.webp",
+    "themeColors": [
+      "#818cf8",
+      "#4f46e5"
+    ],
+    "emblem": "BROADBLADE"
+  },
+  {
+    "id": "ww_w4_cadenza",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "华彩乐段",
+    "title": "",
+    "rarity": 4,
+    "nativeRarityNum": 4,
+    "nativeRarity": "4★",
+    "elementOrClass": "佩枪",
+    "quote": "以乐谱频率为灵感创作的佩枪。音阶上行，手持此枪，将以破空之势贯穿雷霆，演绎绝妙乐章。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21030024_UI.webp",
+    "themeColors": [
+      "#a78bfa",
+      "#0ea5e9"
+    ],
+    "emblem": "PISTOLS"
+  },
+  {
+    "id": "ww_w3_guardian_sword",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "远行者迅刀·旅迹",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "迅刀",
+    "quote": "先行公约为远行者提供的迅刀，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21020043_UI.webp",
+    "themeColors": [
+      "#2dd4bf",
+      "#1e3a8a"
+    ],
+    "emblem": "SWORD"
+  },
+  {
+    "id": "ww_w3_voyager_rectifier",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "远行者矩阵·探幽",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "音感仪",
+    "quote": "先行公约为远行者提供的音感仪，色泽鲜明，不易丢失，质地坚硬，能长期应对多种极端环境，在探险家群体中极受欢迎。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21050043_UI.webp",
+    "themeColors": [
+      "#38bdf8",
+      "#1e293b"
+    ],
+    "emblem": "RECTIFIER"
+  },
+  {
+    "id": "ww_w3_guardian_blade",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "源能长刃·测壹",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "长刃",
+    "quote": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型长刃，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21010023_UI.webp",
+    "themeColors": [
+      "#60a5fa",
+      "#1e3a8a"
+    ],
+    "emblem": "BROADBLADE"
+  },
+  {
+    "id": "ww_w3_originite_pistols",
+    "gameId": "wuwa",
+    "itemType": "weapon",
+    "name": "源能佩枪·测叁",
+    "title": "",
+    "rarity": 3,
+    "nativeRarityNum": 3,
+    "nativeRarity": "3★",
+    "elementOrClass": "佩枪",
+    "quote": "为开发新型黑石武器，华胥研究院以技术验证为目的打造的测试型佩枪，除了不俗的武器性能，最大的特点是能通过攻击提高共鸣者身体活性治愈伤口。",
+    "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21030023_UI.webp",
+    "themeColors": [
+      "#38bdf8",
+      "#334155"
+    ],
+    "emblem": "PISTOLS"
+  }
+]
