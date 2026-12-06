@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { after, before, describe, it } from 'node:test';
 import { createServer } from 'vite';
+import { extractPrtsVoiceZh } from './prts-voice.mjs';
 
 let server;
 let engine;
@@ -49,6 +50,27 @@ describe('数据一致性与防回退检查', () => {
     for (const ch of engine.ALL_CHARACTERS.filter(engine.isCharacterItem)) {
       assert.ok(ch.quote && ch.quote.trim().length > 0, `角色 ${ch.id} (${ch.name}) 缺少台词`);
     }
+    for (const item of engine.ALL_CHARACTERS) {
+      assert.doesNotMatch(
+        item.quote || '',
+        /\{\{|\}\}|DrName|\{NICKNAME\}/i,
+        `条目 ${item.id} (${item.name}) 的台词/说明残留模板占位符: ${item.quote}`,
+      );
+    }
+    for (const banner of engine.ALL_BANNERS) {
+      assert.doesNotMatch(
+        banner.name,
+        /^[A-Za-z0-9\s'.,:;!?-]+$/,
+        `卡池 ${banner.id} 名称未中文化: ${banner.name}`,
+      );
+    }
+
+    const sampleVoice =
+      '|干员报到\n|台词11={{VoiceData/word|中文|你好！终于见到你了，罗德岛的{{DrName|前缀=Dr.}}，我很荣幸。}}{{VoiceData/word|日文|}}';
+    assert.equal(
+      extractPrtsVoiceZh(sampleVoice),
+      '你好！终于见到你了，罗德岛的博士，我很荣幸。',
+    );
   });
 
   it('源码中不含已废弃的自造名「星海祈愿」且所有组件文件低于 20KB', () => {

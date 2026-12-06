@@ -288,7 +288,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "近卫 · 本源近卫",
-    "quote": "你好！终于见到你了，罗德岛的{{DrName|前缀=Dr.",
+    "quote": "你好！终于见到你了，罗德岛的博士，我很荣幸。重新认识一下，塔露拉·雅特利亚斯，一名来自乌萨斯的感染者。来，握个手吧。",
     "image": "https://media.prts.wiki/c/c4/%E7%AB%8B%E7%BB%98_%E5%A1%94%E9%9C%B2%E6%8B%89_2.png",
     "themeColors": [
       "#fb923c",
@@ -612,7 +612,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "辅助 · 吟游者",
-    "quote": "我在等你，{{DrName|前缀=Dr.",
+    "quote": "我在等你，博士。我等你太久，太久了，我甚至已经忘了为什么要在这里等你……不过这些都不重要了。不再那么重要了。",
     "image": "https://media.prts.wiki/b/b3/%E7%AB%8B%E7%BB%98_%E6%B5%8A%E5%BF%83%E6%96%AF%E5%8D%A1%E8%92%82_2.png",
     "themeColors": [
       "#fb923c",
@@ -1278,7 +1278,7 @@
     "nativeRarityNum": 4,
     "nativeRarity": "4★",
     "elementOrClass": "先锋 · 冲锋手",
-    "quote": "请问，这里是{{DrName|前缀=Dr.",
+    "quote": "请问，这里是博士的办公室吗，我找博士很久了，麻烦你……什么？你就是博士？哼哼，干员红豆来报到了！",
     "image": "https://media.prts.wiki/2/26/%E7%AB%8B%E7%BB%98_%E7%BA%A2%E8%B1%86_2.png",
     "themeColors": [
       "#fb923c",
@@ -1350,7 +1350,7 @@
     "nativeRarityNum": 3,
     "nativeRarity": "3★",
     "elementOrClass": "辅助 · 凝滞师",
-    "quote": "预备行动组A6的组长，梓兰，前来报到。您就是{{DrName|前缀=Dr.",
+    "quote": "预备行动组A6的组长，梓兰，前来报到。您就是博士吗，接下来的工作请多多关照。",
     "image": "https://media.prts.wiki/b/bb/%E7%AB%8B%E7%BB%98_%E6%A2%93%E5%85%B0_1.png",
     "themeColors": [
       "#fb923c",
@@ -1695,7 +1695,7 @@
     "nativeRarityNum": 5,
     "nativeRarity": "5★",
     "elementOrClass": "近卫 · 教官",
-    "quote": "龙门高级警司诗怀雅，现在，作为训练顾问，受聘于罗德岛。{{DrName|前缀=Dr.",
+    "quote": "龙门高级警司诗怀雅，现在，作为训练顾问，受聘于罗德岛。博士，为了龙门的未来，我们两人可得好好相处！",
     "image": "https://media.prts.wiki/b/b8/%E7%AB%8B%E7%BB%98_%E8%AF%97%E6%80%80%E9%9B%85_2.png",
     "themeColors": [
       "#fb923c",
@@ -1986,7 +1986,7 @@
     "nativeRarityNum": 5,
     "nativeRarity": "5★",
     "elementOrClass": "狙击 · 速射手",
-    "quote": "你就是{{DrName",
+    "quote": "你就是博士？我听阿米娅提起过你，我就是灰喉，请不要让我失望。",
     "image": "https://media.prts.wiki/6/66/%E7%AB%8B%E7%BB%98_%E7%81%B0%E5%96%89_2.png",
     "themeColors": [
       "#fb923c",
@@ -2425,7 +2425,7 @@
     "nativeRarityNum": 4,
     "nativeRarity": "4★",
     "elementOrClass": "近卫 · 领主",
-    "quote": "代号芳汀，今天起正式加入。你就是博士啊……那就让我们试着好好相处吧，{{DrName",
+    "quote": "代号芳汀，今天起正式加入。你就是博士啊……那就让我们试着好好相处吧，博士老师。",
     "image": "https://media.prts.wiki/e/ee/%E7%AB%8B%E7%BB%98_%E8%8A%B3%E6%B1%80_2.png",
     "themeColors": [
       "#fb923c",
@@ -2643,7 +2643,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "术师 · 扩散术师",
-    "quote": "啊？{{DrName",
+    "quote": "啊？博士？又是合同？好了好了，签了以后你可别再来烦我。拿去……事先讲好，夕我，从不送画，谁都不送。也不接单！",
     "isLimited": true,
     "image": "https://media.prts.wiki/0/0a/%E7%AB%8B%E7%BB%98_%E5%A4%95_2.png",
     "themeColors": [
@@ -3105,7 +3105,7 @@
     "nativeRarityNum": 5,
     "nativeRarity": "5★",
     "elementOrClass": "术师 · 轰击术师",
-    "quote": "您好，{{DrName|前缀=Dr.",
+    "quote": "您好，博士。雷神工业派驻人员，蚀清，想必您已在百忙之中过目了相关的合同与表单。那么，请容我获知之后的工作安排流程吧。",
     "image": "https://media.prts.wiki/2/2b/%E7%AB%8B%E7%BB%98_%E8%9A%80%E6%B8%85_2.png",
     "themeColors": [
       "#fb923c",
@@ -3160,7 +3160,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "特种 · 行商",
-    "quote": "你好你好，阁下就是{{DrName|前缀=Dr.",
+    "quote": "你好你好，阁下就是博士？我家的雇员承蒙罗德岛照顾了，他们没给诸位添什么麻烦吧？对了，这是事务所的名片，您收好。",
     "isLimited": true,
     "image": "https://media.prts.wiki/1/1f/%E7%AB%8B%E7%BB%98_%E8%80%81%E9%B2%A4_2.png",
     "themeColors": [
@@ -3215,7 +3215,7 @@
     "nativeRarityNum": 4,
     "nativeRarity": "4★",
     "elementOrClass": "医疗 · 行医",
-    "quote": "{{DrName|前缀=Dr.",
+    "quote": "博士，初次见面，这个送给你。是我用搜集来的矿物做的标本箱，天青石、绿松石、梅花碧玺、玉髓……",
     "image": "https://media.prts.wiki/1/1b/%E7%AB%8B%E7%BB%98_%E8%A4%90%E6%9E%9C_2.png",
     "themeColors": [
       "#fb923c",
@@ -3345,7 +3345,7 @@
     "nativeRarityNum": 5,
     "nativeRarity": "5★",
     "elementOrClass": "术师 · 驭械术师",
-    "quote": "伦蒂尼姆市民自救军术师，洛洛，向你报到。{{DrName|前缀=Dr.",
+    "quote": "伦蒂尼姆市民自救军术师，洛洛，向你报到。博士，我们曾经有一些误会，但我不会再被那些偏见蒙蔽，希望我们能愉快地合作。",
     "image": "https://media.prts.wiki/7/78/%E7%AB%8B%E7%BB%98_%E6%B4%9B%E6%B4%9B_2.png",
     "themeColors": [
       "#fb923c",
@@ -3528,7 +3528,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "近卫 · 领主",
-    "quote": "{{DrName|前缀=Dr.",
+    "quote": "博士，我是仇白。此行会在罗德岛待多久，我还不清楚，但哪怕萍水相逢，也算一段际遇。我们应该能处得来。",
     "isLimited": false,
     "image": "https://media.prts.wiki/4/4e/%E7%AB%8B%E7%BB%98_%E4%BB%87%E7%99%BD_2.png",
     "themeColors": [
@@ -3582,7 +3582,7 @@
     "rarity": 5,
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
-    "elementOrClass": "干员",
+    "elementOrClass": "特种 · 处决者",
     "quote": "博士。没错，是我。我回来了，A4行动组组长夜刀，向您报到。关于新装备的来历，我已经写在任务汇报中了。",
     "isLimited": false,
     "image": "https://media.prts.wiki/9/9a/%E7%AB%8B%E7%BB%98_%E9%BA%92%E9%BA%9FR%E5%A4%9C%E5%88%80_2.png",
@@ -4945,7 +4945,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "特种 · 陷阱师",
-    "quote": "你就是{{DrName|前缀=Dr.",
+    "quote": "你就是博士？久仰。你既已见过不少我的兄弟姐妹，那便不必过多介绍。称呼我望便好，曾是一介谋士。更早之前的相遇……就当是无足挂齿的旧事吧。",
     "isLimited": true,
     "image": "https://media.prts.wiki/3/35/%E7%AB%8B%E7%BB%98_%E6%9C%9B_2.png",
     "themeColors": [
@@ -5094,7 +5094,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "医疗 · 守望者",
-    "quote": "{{DrName|前缀=Dr.",
+    "quote": "博士……？",
     "isLimited": true,
     "image": "https://media.prts.wiki/5/57/%E7%AB%8B%E7%BB%98_%E5%87%AF%E5%B0%94%E5%B8%8C%C2%B7%E6%80%9D%E8%A1%A1%E6%89%98_2.png",
     "themeColors": [
@@ -5205,7 +5205,7 @@
     "nativeRarityNum": 6,
     "nativeRarity": "6★",
     "elementOrClass": "特种 · 巡空者",
-    "quote": "安心院安洁莉娜，回来向您报到……嘿嘿，突然这么正式是不是有点不习惯，{{DrName|前缀=Dr.",
+    "quote": "安心院安洁莉娜，回来向您报到……嘿嘿，突然这么正式是不是有点不习惯，博士？",
     "isLimited": true,
     "image": "https://media.prts.wiki/0/0a/%E7%AB%8B%E7%BB%98_%E4%BA%88%E6%84%BF%E5%AE%89%E6%B4%81%E8%8E%89%E5%A8%9C_2.png",
     "themeColors": [
