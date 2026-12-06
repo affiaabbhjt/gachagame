@@ -1,8 +1,8 @@
 import { useEffect, useRef } from 'react';
 
 interface Star {
-  x: number;
-  y: number;
+  nx: number;
+  ny: number;
   r: number;
   alpha: number;
   speed: number;
@@ -48,8 +48,8 @@ export function StarfieldCanvas() {
 
     const starCount = Math.min(180, Math.floor((width * height) / 9500));
     const stars: Star[] = Array.from({ length: starCount }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
+      nx: Math.random(),
+      ny: Math.random(),
       r: Math.random() * 1.6 + 0.35,
       alpha: Math.random() * 0.65 + 0.25,
       speed: Math.random() * 0.015 + 0.005,
@@ -92,7 +92,7 @@ export function StarfieldCanvas() {
         const twinkle = 0.45 + 0.55 * Math.sin(s.phase);
         ctx.fillStyle = `hsla(${s.hue}, 85%, 88%, ${s.alpha * twinkle})`;
         ctx.beginPath();
-        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.arc(s.nx * width, s.ny * height, s.r, 0, Math.PI * 2);
         ctx.fill();
       }
 

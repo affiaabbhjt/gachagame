@@ -134,11 +134,12 @@
   border: 1px solid rgba(251, 191, 36, 0.35);
 }
 
-/* 移动端不支持原生 orientation.lock 时（如 iOS Safari / 系统竖屏锁定），用 90° 旋转容器提供完整横屏体验 */
+/* 移动端系统方向锁定 / iOS Safari 下，用稳定 90° 旋转容器提供完整横屏体验 */
 .app-simulated-landscape {
   position: fixed;
   top: 0;
   left: 100vw;
+  left: 100dvw;
   width: 100vh;
   width: 100dvh;
   height: 100vw;
@@ -147,5 +148,16 @@
   transform-origin: top left;
   overflow-x: hidden;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   background-color: #050712;
+}
+
+.safe-px {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.safe-pb {
+  padding-bottom: env(safe-area-inset-bottom);
 }

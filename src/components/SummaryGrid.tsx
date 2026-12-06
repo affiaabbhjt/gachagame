@@ -9,6 +9,8 @@ import { CharacterVisual } from './CharacterVisual';
 
 interface SummaryGridProps {
   batch: PullBatchResult;
+  compactLandscape?: boolean;
+  isSimulatedLandscape?: boolean;
   onClose: () => void;
   onPullAgain: (count: 1 | 10) => void;
   onGeneratePoster: () => void;
@@ -17,6 +19,8 @@ interface SummaryGridProps {
 
 export function SummaryGrid({
   batch,
+  compactLandscape = false,
+  isSimulatedLandscape = false,
   onClose,
   onPullAgain,
   onGeneratePoster,
@@ -31,14 +35,22 @@ export function SummaryGrid({
   }, [batch.maxRarity, batch.timestamp]);
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col overflow-y-auto bg-slate-950/90 px-4 py-6 backdrop-blur-xl md:px-8">
+    <div
+      className={`fixed inset-0 z-40 flex flex-col overflow-y-auto bg-slate-950/90 backdrop-blur-xl ${
+        compactLandscape ? 'px-4 py-3' : 'px-4 py-5 sm:py-6 md:px-8'
+      }`}
+    >
       <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-between">
         {/* 顶部结算标题 */}
-        <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2">
           <div>
             <div className="flex items-center gap-2">
-              <Sparkles className="h-5 w-5 text-amber-300" />
-              <h2 className="text-xl font-black text-white md:text-2xl">
+              <Sparkles className={`text-amber-300 ${compactLandscape ? 'h-4 w-4' : 'h-5 w-5'}`} />
+              <h2
+                className={`font-black text-white ${
+                  compactLandscape ? 'text-base' : 'text-xl md:text-2xl'
+                }`}
+              >
                 {batch.items.length === 10 ? '十连结果' : '单抽结果'}
               </h2>
               {batch.isFakePurpleToGold && (
@@ -47,7 +59,7 @@ export function SummaryGrid({
                 </span>
               )}
             </div>
-            <p className="mt-1 text-xs text-slate-400">
+            <p className="mt-0.5 text-xs text-slate-400">
               {batch.poolTitle} ·{' '}
               <strong className="text-amber-300">{fiveCount} 金</strong> /{' '}
               <strong className="text-purple-300">{fourCount} 紫</strong>
@@ -57,7 +69,9 @@ export function SummaryGrid({
           <button
             type="button"
             onClick={onClose}
-            className="flex cursor-pointer items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 transition hover:bg-white/15"
+            className={`flex cursor-pointer items-center gap-1.5 rounded-full border border-white/15 bg-white/5 text-xs font-bold text-slate-200 transition hover:bg-white/15 ${
+              compactLandscape ? 'px-3 py-1.5' : 'px-4 py-2'
+            }`}
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             返回
@@ -66,10 +80,14 @@ export function SummaryGrid({
 
         {/* 卡片展示网格 */}
         <div
-          className={`my-6 grid gap-3 ${
-            batch.items.length === 1
-              ? 'mx-auto w-full max-w-xs grid-cols-1'
-              : 'grid-cols-2 sm:grid-cols-3 md:grid-cols-5'
+          className={`grid ${
+            compactLandscape
+              ? batch.items.length === 1
+                ? 'mx-auto my-2 w-44 grid-cols-1 gap-2'
+                : 'my-2.5 grid-cols-5 gap-2'
+              : batch.items.length === 1
+                ? 'mx-auto my-6 w-full max-w-xs grid-cols-1 gap-3'
+                : 'my-5 grid-cols-2 gap-3 sm:my-6 sm:grid-cols-3 md:grid-cols-5'
           }`}
         >
           {batch.items.map((item, idx) => {
@@ -88,8 +106,16 @@ export function SummaryGrid({
               >
                 <CharacterVisual
                   character={ch}
-                  size={batch.items.length === 1 ? 'lg' : 'md'}
-                  className={batch.items.length === 1 ? 'h-96 w-full' : 'h-48 w-full sm:h-56'}
+                  size={batch.items.length === 1 && !compactLandscape ? 'lg' : 'md'}
+                  className={
+                    compactLandscape
+                      ? batch.items.length === 1
+                        ? 'h-52 w-full'
+                        : 'h-28 w-full'
+                      : batch.items.length === 1
+                        ? 'h-80 w-full sm:h-96'
+                        : 'h-48 w-full sm:h-56'
+                  }
                 />
 
                 {ch.rarity === 5 && (
@@ -139,12 +165,18 @@ export function SummaryGrid({
         </div>
 
         {/* 底部操作栏 */}
-        <div className="flex flex-wrap items-center justify-center gap-3 pb-2">
+        <div
+          className={`flex shrink-0 flex-wrap items-center justify-center gap-2.5 ${
+            compactLandscape ? 'pb-0.5' : 'gap-3 pb-2'
+          }`}
+        >
           <button
             type="button"
             disabled={generatingPoster}
             onClick={onGeneratePoster}
-            className="flex cursor-pointer items-center gap-2 rounded-2xl border border-sky-400/50 bg-sky-500/15 px-5 py-3 text-sm font-bold text-sky-100 transition hover:bg-sky-500/25 active:scale-95 disabled:opacity-60"
+            className={`flex cursor-pointer items-center gap-2 border border-sky-400/50 bg-sky-500/15 font-bold text-sky-100 transition hover:bg-sky-500/25 active:scale-95 disabled:opacity-60 ${
+              compactLandscape ? 'rounded-xl px-4 py-2 text-xs' : 'rounded-2xl px-5 py-3 text-sm'
+            }`}
           >
             <ImageIcon className="h-4 w-4 text-sky-300" />
             {generatingPoster ? '正在渲染战绩海报…' : '生成战绩分享图'}
@@ -153,7 +185,9 @@ export function SummaryGrid({
           <button
             type="button"
             onClick={() => onPullAgain(batch.items.length === 10 ? 10 : 1)}
-            className="flex cursor-pointer items-center gap-2 rounded-2xl border border-amber-300/80 bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-400 px-7 py-3 text-sm font-black text-slate-950 shadow-[0_0_28px_rgba(251,191,36,0.35)] transition hover:-translate-y-0.5 active:scale-95"
+            className={`flex cursor-pointer items-center gap-2 border border-amber-300/80 bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-400 font-black text-slate-950 shadow-[0_0_28px_rgba(251,191,36,0.35)] transition hover:-translate-y-0.5 active:scale-95 ${
+              compactLandscape ? 'rounded-xl px-5 py-2 text-xs' : 'rounded-2xl px-7 py-3 text-sm'
+            }`}
           >
             <RotateCw className="h-4 w-4" />
             {batch.items.length === 10 ? '再来十连 ×10' : '再来单抽 ×1'}
@@ -164,6 +198,8 @@ export function SummaryGrid({
       {/* 单张结果完整大图预览 */}
       <CharacterLightbox
         character={selected?.character ?? null}
+        compactLandscape={compactLandscape}
+        isSimulatedLandscape={isSimulatedLandscape}
         onClose={() => setSelected(null)}
       />
     </div>

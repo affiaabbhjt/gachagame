@@ -7,10 +7,17 @@ import type { CharacterItem } from '../types/gacha';
 
 interface CharacterLightboxProps {
   character: CharacterItem | null;
+  compactLandscape?: boolean;
+  isSimulatedLandscape?: boolean;
   onClose: () => void;
 }
 
-export function CharacterLightbox({ character, onClose }: CharacterLightboxProps) {
+export function CharacterLightbox({
+  character,
+  compactLandscape = false,
+  isSimulatedLandscape = false,
+  onClose,
+}: CharacterLightboxProps) {
   const [scale, setScale] = useState(1);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
   const [showInfo, setShowInfo] = useState(true);
@@ -86,9 +93,13 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
 
   const handlePointerMove = (e: React.PointerEvent) => {
     if (!dragging) return;
+    const rawDx = e.clientX - dragStartRef.current.x;
+    const rawDy = e.clientY - dragStartRef.current.y;
+    const dx = isSimulatedLandscape ? rawDy : rawDx;
+    const dy = isSimulatedLandscape ? -rawDx : rawDy;
     setOffset({
-      x: dragStartRef.current.ox + (e.clientX - dragStartRef.current.x),
-      y: dragStartRef.current.oy + (e.clientY - dragStartRef.current.y),
+      x: dragStartRef.current.ox + dx,
+      y: dragStartRef.current.oy + dy,
     });
   };
 
@@ -116,7 +127,7 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
 
       {/* 左上角：高清加载状态微标（仅在高清原图尚未加载完时显示） */}
       {!fullLoaded && previewLoaded && (
-        <div className="pointer-events-none fixed top-5 left-5 z-30 flex items-center gap-2 rounded-full border border-white/15 bg-slate-900/80 px-3 py-1.5 text-xs font-medium text-slate-200 backdrop-blur-md">
+        <div className="pointer-events-none absolute top-4 left-4 z-30 flex items-center gap-2 rounded-full border border-white/15 bg-slate-900/80 px-3 py-1.5 text-xs font-medium text-slate-200 backdrop-blur-md">
           <Loader2 className="h-3.5 w-3.5 animate-spin text-amber-300" />
           <span>加载高清大图…</span>
         </div>
@@ -124,7 +135,7 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
 
       {/* 右上角控制工具栏 */}
       <div
-        className="fixed top-4 right-4 z-30 flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-900/80 px-2.5 py-1.5 backdrop-blur-md"
+        className="absolute top-3 right-3 z-30 flex items-center gap-1.5 rounded-full border border-white/15 bg-slate-900/80 px-2.5 py-1.5 backdrop-blur-md sm:top-4 sm:right-4"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -235,7 +246,7 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
               }
             }}
             style={imgTransformStyle}
-            className={`max-h-[90vh] max-w-[94vw] object-contain drop-shadow-[0_18px_50px_rgba(0,0,0,0.75)] transition-opacity duration-200 ${
+            className={`max-h-full max-w-full object-contain drop-shadow-[0_18px_50px_rgba(0,0,0,0.75)] transition-opacity duration-200 ${
               previewLoaded ? 'opacity-100' : 'opacity-0'
             }`}
           />
@@ -262,7 +273,7 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
             style={imgTransformStyle}
             className={`${
               fullLoaded ? 'relative opacity-100' : 'pointer-events-none absolute opacity-0'
-            } max-h-[90vh] max-w-[94vw] object-contain drop-shadow-[0_18px_50px_rgba(0,0,0,0.75)] transition-transform duration-150`}
+            } max-h-full max-w-full object-contain drop-shadow-[0_18px_50px_rgba(0,0,0,0.75)] transition-transform duration-150`}
           />
         )}
       </div>
@@ -270,15 +281,21 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
       {/* 底部极简悬浮信息与官方台词/说明栏 */}
       {showInfo && (
         <div
-          className="fixed inset-x-4 bottom-5 z-20 mx-auto max-w-3xl rounded-2xl border border-white/15 bg-slate-950/75 px-5 py-4 backdrop-blur-xl"
+          className={`absolute z-20 mx-auto max-w-3xl overflow-y-auto rounded-2xl border border-white/15 bg-slate-950/78 backdrop-blur-xl ${
+            compactLandscape
+              ? 'inset-x-3 bottom-2.5 max-h-[38%] px-3.5 py-2.5'
+              : 'inset-x-3 bottom-4 max-h-[42%] px-4 py-3.5 sm:inset-x-4 sm:bottom-5 sm:px-5 sm:py-4'
+          }`}
           onClick={(e) => e.stopPropagation()}
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <div className="flex flex-wrap items-baseline gap-2.5">
-              <span className={`text-sm tracking-widest ${theme.textClass}`}>
+            <div className="flex flex-wrap items-baseline gap-2">
+              <span className={`text-xs tracking-widest sm:text-sm ${theme.textClass}`}>
                 {'★'.repeat(character.nativeRarityNum)}
               </span>
-              <h3 className="text-xl font-black text-white">{character.name}</h3>
+              <h3 className={`font-black text-white ${compactLandscape ? 'text-base' : 'text-lg sm:text-xl'}`}>
+                {character.name}
+              </h3>
               {character.title && (
                 <span className="text-xs font-medium text-slate-300">{character.title}</span>
               )}
@@ -291,7 +308,11 @@ export function CharacterLightbox({ character, onClose }: CharacterLightboxProps
           </div>
 
           {character.quote && (
-            <p className="mt-2 text-sm leading-relaxed text-slate-200">
+            <p
+              className={`leading-relaxed text-slate-200 ${
+                compactLandscape ? 'mt-1.5 text-xs' : 'mt-2 text-xs sm:text-sm'
+              }`}
+            >
               {character.itemType === 'weapon' || character.itemType === 'lightcone'
                 ? character.quote
                 : `“${character.quote}”`}

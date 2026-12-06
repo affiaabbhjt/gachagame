@@ -2,13 +2,16 @@ import { Check, ChevronDown, ChevronRight, Minus, Search, X } from 'lucide-react
 import { useState } from 'react';
 import { GAMES } from '../data/games';
 import { ALL_POOL_OPTION_IDS, getPoolOptionsByGame } from '../engine/gachaEngine';
-import type { ActivePoolContext, CharacterItem, GameId, PoolOption } from '../types/gacha';
+import type { ActivePoolContext, CharacterItem, GameId } from '../types/gacha';
+import { PoolDrawerLandscape } from './PoolDrawerLandscape';
+import { matchesPoolQuery, PoolGameTree } from './PoolGameTree';
 import { PoolRosterTab } from './PoolRosterTab';
 
 interface PoolDrawerProps {
   open: boolean;
   selectedPoolIds: string[];
   activePool: ActivePoolContext | null;
+  compactLandscape?: boolean;
   onClose: () => void;
   onTogglePool: (poolId: string) => void;
   onToggleGameAll: (gameId: GameId) => void;
@@ -21,6 +24,7 @@ export function PoolDrawer({
   open,
   selectedPoolIds,
   activePool,
+  compactLandscape = false,
   onClose,
   onTogglePool,
   onToggleGameAll,
@@ -30,6 +34,7 @@ export function PoolDrawer({
 }: PoolDrawerProps) {
   const [tab, setTab] = useState<'select' | 'roster'>('select');
   const [searchQuery, setSearchQuery] = useState('');
+  const [activeLandscapeGame, setActiveLandscapeGame] = useState<GameId>('genshin');
   const [expandedGames, setExpandedGames] = useState<Record<GameId, boolean>>({
     genshin: true,
     hsr: false,
@@ -63,17 +68,45 @@ export function PoolDrawer({
     setExpandedEras((prev) => ({ ...prev, [eraKey]: !prev[eraKey] }));
   };
 
+  if (compactLandscape) {
+    return (
+      <PoolDrawerLandscape
+        tab={tab}
+        searchQuery={searchQuery}
+        query={query}
+        activeGame={activeLandscapeGame}
+        selectedPoolIds={selectedPoolIds}
+        selectedSet={selectedSet}
+        activePool={activePool}
+        expandedHistory={expandedHistory}
+        expandedEras={expandedEras}
+        allSelected={allSelected}
+        noneSelected={noneSelected}
+        onChangeTab={setTab}
+        onChangeSearch={setSearchQuery}
+        onSelectActiveGame={setActiveLandscapeGame}
+        onClose={onClose}
+        onTogglePool={onTogglePool}
+        onToggleGameAll={onToggleGameAll}
+        onSelectAll={onSelectAll}
+        onClearAll={onClearAll}
+        onToggleHistory={toggleHistoryExpand}
+        onToggleEra={toggleEraExpand}
+        onInspectCharacter={onInspectCharacter}
+      />
+    );
+  }
+
   return (
     <div
       className="fixed inset-0 z-50 flex bg-slate-950/75 backdrop-blur-sm"
       onClick={onClose}
     >
       <aside
-        className="glass-panel flex h-full w-full max-w-[400px] flex-col border-r border-white/15 shadow-2xl"
+        className="glass-panel flex h-full w-full max-w-[400px] flex-col overflow-hidden border-r border-white/15 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* 头部切换 */}
-        <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
+        <div className="flex shrink-0 items-center justify-between border-b border-white/10 px-4 py-3.5 sm:px-5 sm:py-4">
           <div className="grid grid-cols-2 gap-1 rounded-xl border border-white/10 bg-slate-950/70 p-1">
             <button
               type="button"
@@ -101,6 +134,7 @@ export function PoolDrawer({
 
           <button
             type="button"
+            aria-label="关闭卡池面板"
             onClick={onClose}
             className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15"
           >
@@ -108,8 +142,7 @@ export function PoolDrawer({
           </button>
         </div>
 
-        {/* 顶部搜索栏 */}
-        <div className="border-b border-white/10 px-5 py-3">
+        <div className="shrink-0 border-b border-white/10 px-4 py-2.5 sm:px-5 sm:py-3">
           <div className="relative flex items-center">
             <Search className="pointer-events-none absolute left-3 h-3.5 w-3.5 text-slate-400" />
             <input
@@ -132,9 +165,8 @@ export function PoolDrawer({
         </div>
 
         {tab === 'select' ? (
-          <div className="flex flex-1 flex-col overflow-hidden">
-            {/* 全选 / 全不选 */}
-            <div className="flex items-center justify-between gap-2 border-b border-white/10 px-5 py-2.5">
+          <div className="flex min-h-0 flex-1 flex-col overflow-hidden">
+            <div className="flex shrink-0 items-center justify-between gap-2 border-b border-white/10 px-4 py-2.5 sm:px-5">
               <span className="text-xs font-bold text-slate-300 tabular-nums">
                 已选 {selectedPoolIds.length} / {ALL_POOL_OPTION_IDS.length}
               </span>
@@ -158,111 +190,28 @@ export function PoolDrawer({
               </div>
             </div>
 
-            {/* 一级游戏 + 二级卡池树（全池置顶 -> 当期卡池 -> 按大版本/年份折叠的往期首发卡池） */}
-            <div className="flex flex-1 flex-col gap-2.5 overflow-y-auto p-5">
+            <div className="flex min-h-0 flex-1 flex-col gap-2.5 overflow-y-auto p-4 sm:p-5">
               {GAMES.map((game) => {
                 const options = getPoolOptionsByGame(game.id);
-                const fullOption = options[0];
                 const bannerOptions = options.slice(1);
-
-                const matchesQuery = (opt: PoolOption) => {
-                  if (!query) return true;
-                  const hay = [
-                    game.name,
-                    opt.name,
-                    opt.subLabel,
-                    opt.banner?.subtitle ?? '',
-                    opt.banner?.version ?? '',
-                    opt.banner?.era ?? '',
-                  ]
-                    .join(' ')
-                    .toLowerCase();
-                  return hay.includes(query);
-                };
-
-                const filteredBanners = bannerOptions.filter(matchesQuery);
-                const gameMatched = !query || game.name.toLowerCase().includes(query) || filteredBanners.length > 0;
+                const filteredBanners = bannerOptions.filter((opt) =>
+                  matchesPoolQuery(game, opt, query),
+                );
+                const gameMatched =
+                  !query || game.name.toLowerCase().includes(query) || filteredBanners.length > 0;
                 if (!gameMatched) return null;
-
-                const currentBanners = filteredBanners.filter((o) => o.banner?.isCurrent);
-                const pastBanners = filteredBanners.filter((o) => !o.banner?.isCurrent);
-
-                // 将往期首发卡池按大版本/年份分组（维持时间倒序）
-                const eraGroups: Array<{ era: string; items: PoolOption[] }> = [];
-                for (const opt of pastBanners) {
-                  const era = opt.banner?.era || '其他';
-                  let group = eraGroups.find((g) => g.era === era);
-                  if (!group) {
-                    group = { era, items: [] };
-                    eraGroups.push(group);
-                  }
-                  group.items.push(opt);
-                }
 
                 const selectedCount = options.filter((o) => selectedSet.has(o.id)).length;
                 const isAllGameSelected = selectedCount === options.length;
                 const isPartialSelected = selectedCount > 0 && selectedCount < options.length;
                 const isExpanded = query ? true : expandedGames[game.id];
-                const isHistoryOpen = query ? true : expandedHistory[game.id];
-
-                const renderOptionButton = (opt: PoolOption) => {
-                  const checked = selectedSet.has(opt.id);
-                  return (
-                    <button
-                      key={opt.id}
-                      type="button"
-                      onClick={() => onTogglePool(opt.id)}
-                      className={`flex cursor-pointer items-center justify-between gap-2 rounded-lg border px-2.5 py-2 text-left transition ${
-                        checked
-                          ? 'border-amber-400/50 bg-amber-400/12 text-white'
-                          : 'border-transparent bg-transparent text-slate-300 hover:bg-white/5'
-                      }`}
-                    >
-                      <div className="flex min-w-0 items-center gap-2">
-                        <span
-                          className={`flex h-4 w-4 shrink-0 items-center justify-center rounded border transition ${
-                            checked
-                              ? 'border-amber-300 bg-amber-400 text-slate-950'
-                              : 'border-slate-600 bg-slate-950'
-                          }`}
-                        >
-                          {checked && <Check className="h-3 w-3 stroke-[3]" />}
-                        </span>
-                        <div className="min-w-0">
-                          <div className="truncate text-xs font-bold">{opt.name}</div>
-                          <div className="truncate text-xs text-slate-400">
-                            {opt.banner
-                              ? `${opt.banner.version} · ${opt.banner.subtitle}`
-                              : opt.subLabel}
-                          </div>
-                        </div>
-                      </div>
-
-                      {opt.banner && (
-                        <span
-                          className={`shrink-0 rounded px-1.5 py-0.5 text-xs font-bold ${
-                            opt.banner.isCurrent
-                              ? 'bg-amber-400/20 text-amber-200'
-                              : opt.banner.tag === '限定'
-                                ? 'bg-orange-400/20 text-orange-200'
-                                : 'bg-white/10 text-slate-300'
-                          }`}
-                        >
-                          {opt.banner.tag}
-                        </span>
-                      )}
-                    </button>
-                  );
-                };
 
                 return (
                   <div
                     key={game.id}
                     className="shrink-0 overflow-hidden rounded-xl border border-white/10 bg-slate-950/55"
                     style={
-                      selectedCount > 0
-                        ? { borderColor: `${game.accentColor}66` }
-                        : undefined
+                      selectedCount > 0 ? { borderColor: `${game.accentColor}66` } : undefined
                     }
                   >
                     <div className="flex items-center gap-2.5 px-3 py-2.5">
@@ -294,7 +243,6 @@ export function PoolDrawer({
                         </div>
 
                         <div className="flex shrink-0 items-center gap-1.5 text-slate-400">
-                          {/* 始终显示已选卡池数量（含 0/N） */}
                           <span
                             className={`rounded px-1.5 py-0.5 text-xs font-bold tabular-nums ${
                               selectedCount > 0
@@ -314,77 +262,18 @@ export function PoolDrawer({
                     </div>
 
                     {isExpanded && (
-                      <div className="flex flex-col gap-1 border-t border-white/10 bg-slate-900/50 p-2 pl-4">
-                        {/* 全池始终置顶 */}
-                        {fullOption &&
-                          (!query || game.name.toLowerCase().includes(query)) &&
-                          renderOptionButton(fullOption)}
-
-                        {/* 当期卡池直接展示 */}
-                        {currentBanners.map(renderOptionButton)}
-
-                        {/* 往期首发卡池（默认折叠，展开后按大版本/年份分组折叠） */}
-                        {pastBanners.length > 0 && (
-                          <div className="mt-1 border-t border-white/10 pt-1">
-                            <button
-                              type="button"
-                              onClick={() => toggleHistoryExpand(game.id)}
-                              className="flex w-full cursor-pointer items-center justify-between rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-white/5 hover:text-slate-200"
-                            >
-                              <span>往期首发卡池 ({pastBanners.length})</span>
-                              {isHistoryOpen ? (
-                                <ChevronDown className="h-3.5 w-3.5" />
-                              ) : (
-                                <ChevronRight className="h-3.5 w-3.5" />
-                              )}
-                            </button>
-
-                            {isHistoryOpen && (
-                              <div className="mt-1 flex flex-col gap-1.5 pl-1">
-                                {eraGroups.map(({ era, items }) => {
-                                  const eraKey = `${game.id}::${era}`;
-                                  const eraSelected = items.filter((o) => selectedSet.has(o.id)).length;
-                                  const isEraOpen = query ? true : Boolean(expandedEras[eraKey]);
-
-                                  return (
-                                    <div
-                                      key={eraKey}
-                                      className="rounded-lg border border-white/5 bg-slate-950/40"
-                                    >
-                                      <button
-                                        type="button"
-                                        onClick={() => toggleEraExpand(eraKey)}
-                                        className="flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-xs font-bold text-slate-300 transition hover:bg-white/5"
-                                      >
-                                        <span>{era}</span>
-                                        <div className="flex items-center gap-1.5">
-                                          <span
-                                            className={`text-xs tabular-nums ${
-                                              eraSelected > 0 ? 'text-amber-200' : 'text-slate-500'
-                                            }`}
-                                          >
-                                            {eraSelected}/{items.length}
-                                          </span>
-                                          {isEraOpen ? (
-                                            <ChevronDown className="h-3.5 w-3.5 text-slate-400" />
-                                          ) : (
-                                            <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
-                                          )}
-                                        </div>
-                                      </button>
-
-                                      {isEraOpen && (
-                                        <div className="flex flex-col gap-1 border-t border-white/5 p-1.5">
-                                          {items.map(renderOptionButton)}
-                                        </div>
-                                      )}
-                                    </div>
-                                  );
-                                })}
-                              </div>
-                            )}
-                          </div>
-                        )}
+                      <div className="border-t border-white/10 bg-slate-900/50 p-2 pl-3.5">
+                        <PoolGameTree
+                          game={game}
+                          options={options}
+                          selectedSet={selectedSet}
+                          query={query}
+                          isHistoryOpen={query ? true : expandedHistory[game.id]}
+                          expandedEras={expandedEras}
+                          onTogglePool={onTogglePool}
+                          onToggleHistory={() => toggleHistoryExpand(game.id)}
+                          onToggleEra={toggleEraExpand}
+                        />
                       </div>
                     )}
                   </div>

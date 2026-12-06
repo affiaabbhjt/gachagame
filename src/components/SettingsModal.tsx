@@ -6,6 +6,7 @@ interface SettingsModalProps {
   open: boolean;
   rulePresetId: RulePresetId;
   muted: boolean;
+  compactLandscape?: boolean;
   onClose: () => void;
   onChangeRule: (ruleId: RulePresetId) => void;
   onToggleMute: () => void;
@@ -15,6 +16,7 @@ export function SettingsModal({
   open,
   rulePresetId,
   muted,
+  compactLandscape = false,
   onClose,
   onChangeRule,
   onToggleMute,
@@ -23,34 +25,53 @@ export function SettingsModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-md"
+      className={`fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-md ${
+        compactLandscape ? 'p-2' : 'p-3 sm:p-4'
+      }`}
       onClick={onClose}
     >
       <div
-        className="glass-panel flex max-h-[90vh] w-full max-w-xl flex-col overflow-hidden rounded-3xl border border-white/15"
+        className={`glass-panel flex max-h-full w-full flex-col overflow-hidden border border-white/15 ${
+          compactLandscape ? 'max-w-3xl rounded-2xl' : 'max-w-xl rounded-3xl'
+        }`}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
+        <div
+          className={`flex shrink-0 items-center justify-between border-b border-white/10 ${
+            compactLandscape ? 'px-4 py-2' : 'px-5 py-3.5 sm:px-6 sm:py-4'
+          }`}
+        >
           <div className="flex items-center gap-2">
-            <Settings className="h-5 w-5 text-amber-300" />
-            <h2 className="text-lg font-black text-white">设置</h2>
+            <Settings className={`text-amber-300 ${compactLandscape ? 'h-4 w-4' : 'h-5 w-5'}`} />
+            <h2 className={`font-black text-white ${compactLandscape ? 'text-sm' : 'text-lg'}`}>
+              设置
+            </h2>
           </div>
           <button
             type="button"
+            aria-label="关闭设置"
             onClick={onClose}
-            className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15"
+            className={`flex cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15 ${
+              compactLandscape ? 'h-7 w-7' : 'h-8 w-8'
+            }`}
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
-        <div className="flex flex-col gap-5 overflow-y-auto p-6">
+        <div
+          className={`min-h-0 flex-1 overflow-y-auto ${
+            compactLandscape ? 'space-y-3 p-3.5' : 'space-y-5 p-4 sm:p-6'
+          }`}
+        >
           {/* 抽卡规则选择 */}
           <div>
-            <div className="mb-2.5 text-xs font-bold tracking-wider text-slate-300 uppercase">
+            <div className="mb-2 text-xs font-bold tracking-wider text-slate-300 uppercase">
               抽卡规则预设
             </div>
-            <div className="flex flex-col gap-2.5">
+            <div
+              className={compactLandscape ? 'grid grid-cols-2 gap-2' : 'flex flex-col gap-2.5'}
+            >
               {RULE_PRESETS.map((rule) => {
                 const active = rule.id === rulePresetId;
                 return (
@@ -58,14 +79,16 @@ export function SettingsModal({
                     key={rule.id}
                     type="button"
                     onClick={() => onChangeRule(rule.id)}
-                    className={`flex cursor-pointer items-start justify-between gap-3 rounded-2xl border p-3.5 text-left transition ${
+                    className={`flex cursor-pointer items-start justify-between gap-2.5 rounded-2xl border text-left transition ${
+                      compactLandscape ? 'p-2.5' : 'p-3.5'
+                    } ${
                       active
                         ? 'border-amber-400/65 bg-amber-500/15 shadow-[0_0_20px_rgba(251,191,36,0.12)]'
                         : 'border-white/10 bg-slate-950/55 hover:border-white/25 hover:bg-slate-900/75'
                     }`}
                   >
-                    <div>
-                      <div className="flex items-center gap-2">
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5">
                         <span className="text-sm font-bold text-white">{rule.name}</span>
                         <span className="rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-slate-300">
                           基础 {(rule.base5Rate * 100).toFixed(1)}% · {rule.hardPity5} 抽保底
@@ -91,7 +114,7 @@ export function SettingsModal({
           </div>
 
           {/* 音效设置 */}
-          <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-slate-950/55 px-4 py-3">
+          <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-slate-950/55 px-4 py-2.5">
             <div className="flex items-center gap-2.5">
               {muted ? (
                 <VolumeX className="h-4 w-4 text-rose-300" />

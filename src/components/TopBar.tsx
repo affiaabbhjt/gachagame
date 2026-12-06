@@ -26,10 +26,10 @@ export function TopBar({
   onToggleMute,
 }: TopBarProps) {
   return (
-    <header className="relative z-20 border-b border-white/10 bg-slate-950/65 backdrop-blur-xl">
+    <header className="relative z-20 shrink-0 border-b border-white/10 bg-slate-950/65 backdrop-blur-xl">
       <div
-        className={`mx-auto flex max-w-[1440px] items-center justify-between gap-1.5 sm:gap-2 md:px-6 ${
-          compactLandscape ? 'px-4 py-1.5' : 'px-3 py-2.5 sm:px-4 sm:py-3'
+        className={`safe-px mx-auto flex max-w-[1440px] items-center justify-between gap-1.5 sm:gap-2 md:px-6 ${
+          compactLandscape ? 'py-1.5' : 'py-2.5 sm:px-4 sm:py-3'
         }`}
       >
         <h1
@@ -103,7 +103,7 @@ export function TopBar({
             <span>设置</span>
           </button>
 
-          {/* 移动端横竖屏便捷切换按钮（桌面端不显示） */}
+          {/* 移动端横竖屏便捷切换按钮（仅竖屏或 CSS 模拟横屏时显示） */}
           {showLandscapeToggle && onToggleLandscape && (
             <button
               type="button"
@@ -113,15 +113,11 @@ export function TopBar({
               className={`flex shrink-0 cursor-pointer items-center justify-center gap-1 whitespace-nowrap rounded-full border text-xs font-semibold transition active:scale-95 ${
                 isLandscapeActive
                   ? 'border-sky-400/50 bg-sky-500/20 px-2.5 py-1 text-sky-100 hover:bg-sky-500/30'
-                  : compactLandscape
-                    ? 'border-white/15 bg-white/5 px-2.5 py-1 text-slate-200 hover:border-sky-400/45 hover:bg-sky-400/15'
-                    : 'h-8 w-8 border-sky-400/35 bg-sky-500/15 text-sky-200 hover:border-sky-300/60 hover:bg-sky-500/25'
+                  : 'h-8 w-8 border-sky-400/35 bg-sky-500/15 text-sky-200 hover:border-sky-300/60 hover:bg-sky-500/25'
               }`}
             >
               <RotateCw className="h-3.5 w-3.5" />
-              {(isLandscapeActive || compactLandscape) && (
-                <span>{isLandscapeActive ? '竖屏' : '全屏'}</span>
-              )}
+              {isLandscapeActive && <span>竖屏</span>}
             </button>
           )}
 

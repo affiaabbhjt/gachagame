@@ -134,14 +134,18 @@ export function BannerStage({
 
   return (
     <section
-      className={`relative flex flex-1 flex-col justify-between ${compactLandscape ? 'gap-1.5' : 'gap-4'}`}
+      className={`relative flex flex-1 flex-col justify-between ${compactLandscape ? 'gap-1' : 'gap-4'}`}
     >
       {/* 无框群像合绘主舞台 */}
-      <div className="relative flex flex-1 flex-col items-center justify-center overflow-visible">
+      <div
+        className={`relative flex flex-1 flex-col items-center justify-center overflow-visible ${
+          compactLandscape ? 'min-h-[195px]' : ''
+        }`}
+      >
         {!pool ? (
           <div
             className={`flex flex-col items-center justify-center text-center ${
-              compactLandscape ? 'min-h-[180px]' : 'min-h-[420px]'
+              compactLandscape ? 'min-h-[175px]' : 'min-h-[360px] sm:min-h-[420px]'
             }`}
           >
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/15 bg-white/5 text-slate-400">
@@ -150,7 +154,11 @@ export function BannerStage({
             <h2 className="mt-4 text-xl font-black text-slate-200">未选择卡池</h2>
           </div>
         ) : (
-          <div className="relative flex w-full flex-col items-center justify-center">
+          <div
+            className={`relative flex w-full flex-col items-center justify-center ${
+              compactLandscape ? 'flex-1' : ''
+            }`}
+          >
             {/* 统一星海底座氛围光 */}
             <div
               className="pointer-events-none absolute bottom-6 left-1/2 h-44 w-[82%] -translate-x-1/2 rounded-full blur-[95px] opacity-30"
@@ -161,10 +169,10 @@ export function BannerStage({
 
             {/* 无框合并群像排布（带平滑淡入淡出轮播过渡） */}
             <div
-              className={`relative z-10 flex w-full items-end justify-center transition-all duration-350 ease-out ${
+              className={`relative z-10 flex w-full justify-center transition-all duration-350 ease-out ${
                 compactLandscape
-                  ? 'flex-nowrap gap-y-0'
-                  : 'flex-wrap gap-y-2 sm:gap-y-5 md:flex-nowrap'
+                  ? 'flex-1 flex-nowrap items-stretch gap-y-0'
+                  : 'flex-wrap items-end gap-y-2 sm:gap-y-5 md:flex-nowrap'
               } ${isFading ? 'scale-[0.985] opacity-0' : 'scale-100 opacity-100'}`}
             >
               {visibleChars.map((ch) => {
@@ -188,7 +196,7 @@ export function BannerStage({
                     onClick={() => onInspectCharacter(ch)}
                     className={`group relative flex cursor-pointer flex-col items-center justify-end overflow-visible bg-transparent text-center transition-all duration-300 focus:outline-none ${
                       compactLandscape
-                        ? 'h-[215px] w-[25%]'
+                        ? 'min-h-[195px] w-[25%]'
                         : 'h-[230px] w-[48%] sm:h-[360px] md:h-[480px] md:w-[25%] lg:h-[520px]'
                     } ${
                       isHovered ? 'z-30 scale-[1.06]' : 'z-10'
@@ -272,92 +280,154 @@ export function BannerStage({
         )}
       </div>
 
-      {/* 底部操作区：可选轮播指示器 + 小号「卡池」按钮 + 单抽/十连 */}
-      <div
-        className={`relative z-30 flex flex-col items-center ${
-          compactLandscape ? 'gap-1.5 pb-0.5' : 'gap-2.5 pb-2'
-        }`}
-      >
-        {hasCarousel && (
-          <div className="flex items-center gap-2 rounded-full border border-white/10 bg-slate-950/60 px-2.5 py-1 backdrop-blur-md">
-            <button
-              type="button"
-              aria-label="上一组角色"
-              onClick={() => switchToPage(safePageIndex - 1)}
-              className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
-            >
-              <ChevronLeft className="h-3.5 w-3.5" />
-            </button>
-            <div className="flex items-center gap-1.5">
-              {pages.map((_, idx) => (
-                <button
-                  key={idx}
-                  type="button"
-                  aria-label={`切换到第 ${idx + 1} 组`}
-                  onClick={() => switchToPage(idx)}
-                  className={`h-1.5 cursor-pointer rounded-full transition-all ${
-                    idx === safePageIndex
-                      ? 'w-5 bg-amber-300'
-                      : 'w-1.5 bg-slate-500/70 hover:bg-slate-300'
-                  }`}
-                />
-              ))}
+      {/* 底部操作区：横屏合并为单行（左卡池 / 中轮播 / 右单抽十连），竖屏/桌面保持居中叠放 */}
+      {compactLandscape ? (
+        <div className="safe-pb relative z-30 flex w-full shrink-0 items-center justify-between gap-2 pb-1">
+          <button
+            type="button"
+            onClick={onOpenPools}
+            className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-slate-900/85 px-3.5 py-1.5 text-xs font-semibold text-slate-200 shadow-md backdrop-blur-md transition hover:border-sky-400/60 hover:bg-slate-800/90 hover:text-white active:scale-95"
+          >
+            <Layers className="h-3.5 w-3.5 text-sky-300" />
+            <span>卡池</span>
+            <span className="rounded bg-white/10 px-1.5 py-0.5 text-xs font-bold text-amber-200 tabular-nums">
+              {selectedPoolCount}
+            </span>
+          </button>
+
+          {hasCarousel ? (
+            <div className="flex items-center gap-1.5 rounded-full border border-white/10 bg-slate-950/65 px-2 py-1 backdrop-blur-md">
+              <button
+                type="button"
+                aria-label="上一组角色"
+                onClick={() => switchToPage(safePageIndex - 1)}
+                className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" />
+              </button>
+              <div className="flex items-center gap-1">
+                {pages.map((_, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    aria-label={`切换到第 ${idx + 1} 组`}
+                    onClick={() => switchToPage(idx)}
+                    className={`h-1.5 cursor-pointer rounded-full transition-all ${
+                      idx === safePageIndex
+                        ? 'w-4 bg-amber-300'
+                        : 'w-1.5 bg-slate-500/70 hover:bg-slate-300'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                aria-label="下一组角色"
+                onClick={() => switchToPage(safePageIndex + 1)}
+                className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+              >
+                <ChevronRight className="h-3.5 w-3.5" />
+              </button>
             </div>
+          ) : (
+            <div className="flex-1" />
+          )}
+
+          <div className="flex shrink-0 items-center gap-2">
             <button
               type="button"
-              aria-label="下一组角色"
-              onClick={() => switchToPage(safePageIndex + 1)}
-              className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+              disabled={pullDisabled}
+              onClick={() => onPull(1)}
+              className="flex min-w-[104px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-sky-300/45 bg-slate-900/90 px-3.5 py-1.5 text-xs font-bold text-sky-100 shadow-lg backdrop-blur-md transition hover:border-sky-300/80 hover:bg-sky-950/70 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              <ChevronRight className="h-3.5 w-3.5" />
+              <Star className="h-3.5 w-3.5 text-sky-300" />
+              <span>单抽 ×1</span>
+            </button>
+
+            <button
+              type="button"
+              disabled={pullDisabled}
+              onClick={() => onPull(10)}
+              className="relative flex min-w-[116px] cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-amber-300/85 bg-amber-400 px-4 py-1.5 text-xs font-black text-slate-950 shadow-[0_0_20px_rgba(251,191,36,0.35)] transition hover:bg-amber-300 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none"
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              <span>十连 ×10</span>
             </button>
           </div>
-        )}
-
-        <button
-          type="button"
-          onClick={onOpenPools}
-          className={`flex cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-slate-900/80 text-xs font-semibold text-slate-200 shadow-md backdrop-blur-md transition hover:border-sky-400/60 hover:bg-slate-800/90 hover:text-white active:scale-95 ${
-            compactLandscape ? 'px-3.5 py-1' : 'px-4 py-1.5'
-          }`}
-        >
-          <Layers className="h-3.5 w-3.5 text-sky-300" />
-          <span>卡池</span>
-          <span className="rounded bg-white/10 px-1.5 py-0.5 text-xs font-bold text-amber-200 tabular-nums">
-            {selectedPoolCount}
-          </span>
-        </button>
-
-        <div className="flex items-center justify-center gap-3 sm:gap-4">
-          <button
-            type="button"
-            disabled={pullDisabled}
-            onClick={() => onPull(1)}
-            className={`flex cursor-pointer items-center justify-center gap-2 border border-sky-300/45 bg-slate-900/90 text-sm font-bold text-sky-100 shadow-lg backdrop-blur-md transition hover:-translate-y-0.5 hover:border-sky-300/80 hover:bg-sky-950/70 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0 ${
-              compactLandscape
-                ? 'min-w-[126px] rounded-xl px-5 py-2'
-                : 'min-w-[136px] rounded-2xl px-5 py-3 sm:min-w-[148px] sm:px-7 sm:py-3.5'
-            }`}
-          >
-            <Star className="h-4 w-4 text-sky-300" />
-            <span>单抽 ×1</span>
-          </button>
-
-          <button
-            type="button"
-            disabled={pullDisabled}
-            onClick={() => onPull(10)}
-            className={`relative flex cursor-pointer items-center justify-center gap-2 border border-amber-300/85 bg-amber-400 text-sm font-black text-slate-950 shadow-[0_0_24px_rgba(251,191,36,0.38)] transition hover:-translate-y-0.5 hover:bg-amber-300 hover:shadow-[0_0_36px_rgba(251,191,36,0.58)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none disabled:hover:translate-y-0 ${
-              compactLandscape
-                ? 'min-w-[146px] rounded-xl px-6 py-2'
-                : 'min-w-[156px] rounded-2xl px-6 py-3 sm:min-w-[176px] sm:px-9 sm:py-3.5'
-            }`}
-          >
-            <Sparkles className="h-4 w-4" />
-            <span>十连 ×10</span>
-          </button>
         </div>
-      </div>
+      ) : (
+        <div className="safe-pb relative z-30 flex shrink-0 flex-col items-center gap-2.5 pb-2">
+          {hasCarousel && (
+            <div className="flex items-center gap-2 rounded-full border border-white/10 bg-slate-950/60 px-2.5 py-1 backdrop-blur-md">
+              <button
+                type="button"
+                aria-label="上一组角色"
+                onClick={() => switchToPage(safePageIndex - 1)}
+                className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" />
+              </button>
+              <div className="flex items-center gap-1.5">
+                {pages.map((_, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    aria-label={`切换到第 ${idx + 1} 组`}
+                    onClick={() => switchToPage(idx)}
+                    className={`h-1.5 cursor-pointer rounded-full transition-all ${
+                      idx === safePageIndex
+                        ? 'w-5 bg-amber-300'
+                        : 'w-1.5 bg-slate-500/70 hover:bg-slate-300'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                aria-label="下一组角色"
+                onClick={() => switchToPage(safePageIndex + 1)}
+                className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+              >
+                <ChevronRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          )}
+
+          <button
+            type="button"
+            onClick={onOpenPools}
+            className="flex cursor-pointer items-center gap-1.5 rounded-full border border-white/20 bg-slate-900/80 px-4 py-1.5 text-xs font-semibold text-slate-200 shadow-md backdrop-blur-md transition hover:border-sky-400/60 hover:bg-slate-800/90 hover:text-white active:scale-95"
+          >
+            <Layers className="h-3.5 w-3.5 text-sky-300" />
+            <span>卡池</span>
+            <span className="rounded bg-white/10 px-1.5 py-0.5 text-xs font-bold text-amber-200 tabular-nums">
+              {selectedPoolCount}
+            </span>
+          </button>
+
+          <div className="flex items-center justify-center gap-3 sm:gap-4">
+            <button
+              type="button"
+              disabled={pullDisabled}
+              onClick={() => onPull(1)}
+              className="flex min-w-[136px] cursor-pointer items-center justify-center gap-2 rounded-2xl border border-sky-300/45 bg-slate-900/90 px-5 py-3 text-sm font-bold text-sky-100 shadow-lg backdrop-blur-md transition hover:-translate-y-0.5 hover:border-sky-300/80 hover:bg-sky-950/70 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0 sm:min-w-[148px] sm:px-7 sm:py-3.5"
+            >
+              <Star className="h-4 w-4 text-sky-300" />
+              <span>单抽 ×1</span>
+            </button>
+
+            <button
+              type="button"
+              disabled={pullDisabled}
+              onClick={() => onPull(10)}
+              className="relative flex min-w-[156px] cursor-pointer items-center justify-center gap-2 rounded-2xl border border-amber-300/85 bg-amber-400 px-6 py-3 text-sm font-black text-slate-950 shadow-[0_0_24px_rgba(251,191,36,0.38)] transition hover:-translate-y-0.5 hover:bg-amber-300 hover:shadow-[0_0_36px_rgba(251,191,36,0.58)] active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 disabled:shadow-none disabled:hover:translate-y-0 sm:min-w-[176px] sm:px-9 sm:py-3.5"
+            >
+              <Sparkles className="h-4 w-4" />
+              <span>十连 ×10</span>
+            </button>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

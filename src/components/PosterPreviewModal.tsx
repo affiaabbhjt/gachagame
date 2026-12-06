@@ -39,33 +39,34 @@ export function PosterPreviewModal({
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/85 p-4 backdrop-blur-md"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/85 p-3 backdrop-blur-md sm:p-4"
       onClick={onClose}
     >
       <div
-        className="glass-panel flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-amber-400/35"
+        className="glass-panel flex max-h-full w-full max-w-4xl flex-col overflow-hidden rounded-3xl border border-amber-400/35"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-white/10 px-5 py-3.5">
-          <h3 className="text-base font-black text-white">{title}</h3>
+        <div className="flex shrink-0 items-center justify-between border-b border-white/10 px-4 py-3 sm:px-5 sm:py-3.5">
+          <h3 className="truncate pr-2 text-sm font-black text-white sm:text-base">{title}</h3>
           <button
             type="button"
+            aria-label="关闭海报预览"
             onClick={onClose}
-            className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15"
+            className="flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-300 hover:bg-white/15"
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
-        <div className="flex-1 overflow-auto bg-slate-950/70 p-4">
+        <div className="flex min-h-0 flex-1 items-center justify-center overflow-auto bg-slate-950/70 p-3 sm:p-4">
           <img
             src={dataUrl}
             alt={title}
-            className="mx-auto max-h-[68vh] w-auto rounded-2xl border border-white/15 shadow-2xl"
+            className="max-h-full max-w-full rounded-2xl border border-white/15 object-contain shadow-2xl"
           />
         </div>
 
-        <div className="flex flex-wrap items-center justify-end gap-2.5 border-t border-white/10 px-5 py-3.5">
+        <div className="flex shrink-0 flex-wrap items-center justify-end gap-2.5 border-t border-white/10 px-4 py-3 sm:px-5 sm:py-3.5">
           <button
             type="button"
             onClick={handleCopy}

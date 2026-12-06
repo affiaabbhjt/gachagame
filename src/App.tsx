@@ -57,10 +57,9 @@ export function App() {
   const [inspectChar, setInspectChar] = useState<CharacterItem | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const {
-    isMobileViewport,
     isSimulatedLandscape,
-    isNativeLockedLandscape,
     isCompactLandscape,
+    showLandscapeToggle,
     showPortraitHint,
     toggleLandscape,
     dismissPortraitHint,
@@ -311,13 +310,11 @@ export function App() {
     showToast('已重置本地记录');
   };
 
-  const handleToggleLandscape = useCallback(async () => {
+  const handleToggleLandscape = useCallback(() => {
     soundEngine.playClick();
-    const mode = await toggleLandscape();
+    const mode = toggleLandscape();
     if (mode === 'simulated') {
       showToast('已切换为横屏视图');
-    } else if (mode === 'native') {
-      showToast('已切换为全屏横屏');
     }
   }, [toggleLandscape, showToast]);
 
@@ -327,8 +324,8 @@ export function App() {
         isSimulatedLandscape
           ? 'app-simulated-landscape'
           : isCompactLandscape
-            ? 'relative h-dvh overflow-hidden'
-            : 'relative min-h-screen'
+            ? 'relative min-h-dvh overflow-x-hidden overflow-y-auto'
+            : 'relative min-h-dvh'
       }`}
     >
       <StarfieldCanvas />
@@ -336,8 +333,8 @@ export function App() {
       <TopBar
         tickets={save.tickets}
         muted={save.muted}
-        showLandscapeToggle={isMobileViewport}
-        isLandscapeActive={isSimulatedLandscape || isNativeLockedLandscape}
+        showLandscapeToggle={showLandscapeToggle}
+        isLandscapeActive={isSimulatedLandscape}
         compactLandscape={isCompactLandscape}
         onToggleLandscape={handleToggleLandscape}
         onOpenShop={() => {
@@ -388,7 +385,7 @@ export function App() {
       {/* 极简主舞台：仅展示当前选中卡池角色立绘与卡池/单抽/十连按钮 */}
       <main
         className={`relative z-10 mx-auto flex w-full max-w-[1360px] flex-1 flex-col ${
-          isCompactLandscape ? 'px-4 py-1.5' : 'px-4 py-4 sm:py-6 md:px-8 md:py-8'
+          isCompactLandscape ? 'safe-px py-1' : 'px-4 py-4 sm:py-6 md:px-8 md:py-8'
         }`}
       >
         <BannerStage
@@ -423,12 +420,18 @@ export function App() {
       )}
 
       {phase === 'reveal' && currentBatch && (
-        <RevealStage batch={currentBatch} onFinish={() => setPhase('summary')} />
+        <RevealStage
+          batch={currentBatch}
+          compactLandscape={isCompactLandscape}
+          onFinish={() => setPhase('summary')}
+        />
       )}
 
       {phase === 'summary' && currentBatch && (
         <SummaryGrid
           batch={currentBatch}
+          compactLandscape={isCompactLandscape}
+          isSimulatedLandscape={isSimulatedLandscape}
           onClose={() => setPhase('idle')}
           onPullAgain={(count) => handlePull(count)}
           onGeneratePoster={handleGenerateBatchPoster}
@@ -441,6 +444,7 @@ export function App() {
         open={poolDrawerOpen}
         selectedPoolIds={selectedPoolIds}
         activePool={activePool}
+        compactLandscape={isCompactLandscape}
         onClose={() => setPoolDrawerOpen(false)}
         onTogglePool={handleTogglePool}
         onToggleGameAll={handleToggleGameAll}
@@ -450,7 +454,12 @@ export function App() {
       />
 
       {/* 完整大图预览灯箱 */}
-      <CharacterLightbox character={inspectChar} onClose={() => setInspectChar(null)} />
+      <CharacterLightbox
+        character={inspectChar}
+        compactLandscape={isCompactLandscape}
+        isSimulatedLandscape={isSimulatedLandscape}
+        onClose={() => setInspectChar(null)}
+      />
 
       {/* 弹窗层 */}
       <ShopModal
@@ -460,6 +469,7 @@ export function App() {
         totalSpentRmb={save.totalSpentRmb}
         claimedFirstBonusPackIds={save.claimedFirstBonusPackIds}
         freeRefillCooldownSec={freeRefillCooldownSec}
+        compactLandscape={isCompactLandscape}
         onClose={() => setShopOpen(false)}
         onBuyPack={handleBuyPack}
         onFreeRefill={handleFreeRefill}
@@ -469,6 +479,7 @@ export function App() {
         open={settingsOpen}
         rulePresetId={save.rulePresetId}
         muted={save.muted}
+        compactLandscape={isCompactLandscape}
         onClose={() => setSettingsOpen(false)}
         onChangeRule={handleChangeRule}
         onToggleMute={() => setSave((prev) => ({ ...prev, muted: !prev.muted }))}
@@ -478,6 +489,7 @@ export function App() {
         open={historyOpen}
         save={save}
         generatingPoster={generatingPoster}
+        compactLandscape={isCompactLandscape}
         onClose={() => setHistoryOpen(false)}
         onGenerateCareerPoster={handleGenerateCareerPoster}
         onResetSave={handleResetSave}

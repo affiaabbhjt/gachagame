@@ -39,21 +39,21 @@ export function SummonMeteorAnim({
     const initialRarity: UnifiedRarity = isFakePurpleToGold ? 4 : maxRarity;
     soundEngine.playMeteorLaunch(initialRarity);
 
-    let width = window.innerWidth;
-    let height = window.innerHeight;
+    let width = canvas.clientWidth || window.innerWidth;
+    let height = canvas.clientHeight || window.innerHeight;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const resize = () => {
-      width = window.innerWidth;
-      height = window.innerHeight;
+      width = canvas.clientWidth || window.innerWidth;
+      height = canvas.clientHeight || window.innerHeight;
       canvas.width = Math.floor(width * dpr);
       canvas.height = Math.floor(height * dpr);
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     resize();
     window.addEventListener('resize', resize);
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(resize) : null;
+    ro?.observe(canvas);
 
     const duration = isFakePurpleToGold ? 2350 : 1750;
     const startTime = performance.now();
@@ -254,6 +254,7 @@ export function SummonMeteorAnim({
     return () => {
       window.cancelAnimationFrame(animId);
       window.removeEventListener('resize', resize);
+      ro?.disconnect();
     };
   }, [isFakePurpleToGold, maxRarity, onComplete]);
 
@@ -262,7 +263,7 @@ export function SummonMeteorAnim({
       <canvas ref={canvasRef} className="h-full w-full" />
 
       {reversedHint && (
-        <div className="pointer-events-none fixed inset-0 flex items-center justify-center">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
           <div className="animate-reveal-hero rounded-full border border-amber-300/70 bg-amber-500/20 px-7 py-2.5 text-lg font-black tracking-[0.28em] text-amber-100 shadow-[0_0_50px_rgba(251,191,36,0.75)] backdrop-blur-md">
             ✦ 紫变金 ✦
           </div>
@@ -272,7 +273,7 @@ export function SummonMeteorAnim({
       <button
         type="button"
         onClick={onSkipToSummary}
-        className="fixed top-5 right-5 z-20 flex cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/60 px-4 py-2 text-xs font-bold text-white backdrop-blur-md transition hover:border-amber-300 hover:bg-slate-900/90"
+        className="absolute top-4 right-4 z-20 flex cursor-pointer items-center gap-1.5 rounded-full border border-white/25 bg-slate-950/60 px-4 py-2 text-xs font-bold text-white backdrop-blur-md transition hover:border-amber-300 hover:bg-slate-900/90"
       >
         <FastForward className="h-3.5 w-3.5" />
         跳过动画

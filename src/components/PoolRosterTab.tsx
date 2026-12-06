@@ -6,6 +6,7 @@ import type { ActivePoolContext, CharacterItem, GameId } from '../types/gacha';
 interface PoolRosterTabProps {
   activePool: ActivePoolContext | null;
   query: string;
+  compactLandscape?: boolean;
   onInspectCharacter: (ch: CharacterItem) => void;
 }
 
@@ -18,7 +19,12 @@ const GAME_ORDER: Record<GameId, number> = {
 
 const RARITY_LEVELS = [6, 5, 4, 3] as const;
 
-export function PoolRosterTab({ activePool, query, onInspectCharacter }: PoolRosterTabProps) {
+export function PoolRosterTab({
+  activePool,
+  query,
+  compactLandscape = false,
+  onInspectCharacter,
+}: PoolRosterTabProps) {
   // 按真实稀有度分组（6★ / 5★ / 4★ / 3★），组内按「角色优先 > 当期 UP 优先 > 游戏顺序」排序
   const rosterByNativeRarity = useMemo(() => {
     if (!activePool) return [];
@@ -59,14 +65,14 @@ export function PoolRosterTab({ activePool, query, onInspectCharacter }: PoolRos
 
   if (!activePool) {
     return (
-      <div className="flex-1 overflow-y-auto p-5">
-        <div className="py-16 text-center text-xs text-slate-500">未选择卡池</div>
+      <div className={`min-h-0 flex-1 overflow-y-auto ${compactLandscape ? 'p-3' : 'p-5'}`}>
+        <div className="py-12 text-center text-xs text-slate-500">未选择卡池</div>
       </div>
     );
   }
 
   return (
-    <div className="flex-1 overflow-y-auto p-5">
+    <div className={`min-h-0 flex-1 overflow-y-auto ${compactLandscape ? 'p-3' : 'p-5'}`}>
       <div className="space-y-4">
         <div className="text-sm font-black text-white">{activePool.poolTitle}</div>
         {rosterByNativeRarity.length === 0 ? (
