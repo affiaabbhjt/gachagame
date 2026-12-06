@@ -233,6 +233,11 @@ export function buildActivePoolFromSelection(selectedPoolIds: string[]): ActiveP
   };
 }
 
+/** 统一判断条目是否为角色（排除武器与光锥） */
+export function isCharacterItem(item: Pick<CharacterItem, 'itemType'>): boolean {
+  return item.itemType !== 'weapon' && item.itemType !== 'lightcone';
+}
+
 function shuffleArray<T>(items: T[]): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i--) {
@@ -250,7 +255,6 @@ function shuffleArray<T>(items: T[]): T[] {
  * 4. 同一游戏内优先展示当期 UP 角色，其余已选首发/限定角色随机排列
  */
 export function getShowcaseRoster(pool: ActivePoolContext, maxCount = 24): CharacterItem[] {
-  const isCharacter = (c: CharacterItem) => c.itemType !== 'weapon' && c.itemType !== 'lightcone';
   const featured5Set = new Set(pool.displayFeatured5Ids);
   const featured4Set = new Set(pool.displayFeatured4Ids);
 
@@ -265,7 +269,7 @@ export function getShowcaseRoster(pool: ActivePoolContext, maxCount = 24): Chara
     }
   }
 
-  const allChars = dedupeById([...pool.pool5, ...pool.pool4, ...pool.pool3]).filter(isCharacter);
+  const allChars = dedupeById([...pool.pool5, ...pool.pool4, ...pool.pool3]).filter(isCharacterItem);
 
   const queuesByGame: Record<GameId, CharacterItem[]> = {
     genshin: [],
@@ -322,10 +326,6 @@ export function getShowcaseRoster(pool: ActivePoolContext, maxCount = 24): Chara
   }
 
   return result;
-}
-
-export function pickShowcaseCharacters(pool: ActivePoolContext, maxCount = 4): CharacterItem[] {
-  return getShowcaseRoster(pool, maxCount);
 }
 
 export function getCurrent5StarProbability(pity5: number, rule: RulePreset): number {

@@ -1,8 +1,9 @@
 import { Check, ChevronDown, ChevronRight, Minus, Search, X } from 'lucide-react';
-import { useMemo, useState } from 'react';
-import { GAME_MAP, GAMES } from '../data/games';
+import { useState } from 'react';
+import { GAMES } from '../data/games';
 import { ALL_POOL_OPTION_IDS, getPoolOptionsByGame } from '../engine/gachaEngine';
 import type { ActivePoolContext, CharacterItem, GameId, PoolOption } from '../types/gacha';
+import { PoolRosterTab } from './PoolRosterTab';
 
 interface PoolDrawerProps {
   open: boolean;
@@ -47,55 +48,6 @@ export function PoolDrawer({
   const allSelected = selectedPoolIds.length === ALL_POOL_OPTION_IDS.length;
   const noneSelected = selectedPoolIds.length === 0;
   const query = searchQuery.trim().toLowerCase();
-
-  // 按角色/物品实际稀有度分组（6★ / 5★ / 4★ / 3★），组内按「角色优先 > 当期 UP 优先 > 游戏顺序」排序
-  const rosterByNativeRarity = useMemo(() => {
-    if (!activePool) return [];
-    const gameOrder: Record<GameId, number> = {
-      genshin: 0,
-      hsr: 1,
-      wuwa: 2,
-      arknights: 3,
-    };
-    const isChar = (item: CharacterItem) =>
-      item.itemType !== 'weapon' && item.itemType !== 'lightcone';
-    const upSet = new Set([
-      ...activePool.displayFeatured5Ids,
-      ...activePool.displayFeatured4Ids,
-    ]);
-
-    const seen = new Set<string>();
-    const all = [...activePool.pool5, ...activePool.pool4, ...activePool.pool3].filter((item) => {
-      if (seen.has(item.id)) return false;
-      seen.add(item.id);
-      return true;
-    });
-
-    const filtered = query
-      ? all.filter(
-          (item) =>
-            item.name.toLowerCase().includes(query) ||
-            GAME_MAP[item.gameId].name.toLowerCase().includes(query) ||
-            item.elementOrClass.toLowerCase().includes(query),
-        )
-      : all;
-
-    const levels = [6, 5, 4, 3];
-    return levels
-      .map((num) => ({
-        num,
-        items: filtered
-          .filter((item) => item.nativeRarityNum === num)
-          .sort((a, b) => {
-            const charDiff = Number(isChar(b)) - Number(isChar(a));
-            if (charDiff !== 0) return charDiff;
-            const upDiff = Number(upSet.has(b.id)) - Number(upSet.has(a.id));
-            if (upDiff !== 0) return upDiff;
-            return gameOrder[a.gameId] - gameOrder[b.gameId];
-          }),
-      }))
-      .filter((group) => group.items.length > 0);
-  }, [activePool, query]);
 
   if (!open) return null;
 
@@ -278,7 +230,7 @@ export function PoolDrawer({
                         </span>
                         <div className="min-w-0">
                           <div className="truncate text-xs font-bold">{opt.name}</div>
-                          <div className="truncate text-[10px] text-slate-400">
+                          <div className="truncate text-xs text-slate-400">
                             {opt.banner
                               ? `${opt.banner.version} · ${opt.banner.subtitle}`
                               : opt.subLabel}
@@ -288,7 +240,7 @@ export function PoolDrawer({
 
                       {opt.banner && (
                         <span
-                          className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold ${
+                          className={`shrink-0 rounded px-1.5 py-0.5 text-xs font-bold ${
                             opt.banner.isCurrent
                               ? 'bg-amber-400/20 text-amber-200'
                               : opt.banner.tag === '限定'
@@ -344,7 +296,7 @@ export function PoolDrawer({
                         <div className="flex shrink-0 items-center gap-1.5 text-slate-400">
                           {/* 始终显示已选卡池数量（含 0/N） */}
                           <span
-                            className={`rounded px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
+                            className={`rounded px-1.5 py-0.5 text-xs font-bold tabular-nums ${
                               selectedCount > 0
                                 ? 'bg-white/10 text-amber-200'
                                 : 'bg-white/5 text-slate-500'
@@ -377,7 +329,7 @@ export function PoolDrawer({
                             <button
                               type="button"
                               onClick={() => toggleHistoryExpand(game.id)}
-                              className="flex w-full cursor-pointer items-center justify-between rounded-lg px-2 py-1.5 text-[11px] font-semibold text-slate-400 transition hover:bg-white/5 hover:text-slate-200"
+                              className="flex w-full cursor-pointer items-center justify-between rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-400 transition hover:bg-white/5 hover:text-slate-200"
                             >
                               <span>往期首发卡池 ({pastBanners.length})</span>
                               {isHistoryOpen ? (
@@ -402,12 +354,12 @@ export function PoolDrawer({
                                       <button
                                         type="button"
                                         onClick={() => toggleEraExpand(eraKey)}
-                                        className="flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-[11px] font-bold text-slate-300 transition hover:bg-white/5"
+                                        className="flex w-full cursor-pointer items-center justify-between px-2.5 py-1.5 text-xs font-bold text-slate-300 transition hover:bg-white/5"
                                       >
                                         <span>{era}</span>
                                         <div className="flex items-center gap-1.5">
                                           <span
-                                            className={`text-[10px] tabular-nums ${
+                                            className={`text-xs tabular-nums ${
                                               eraSelected > 0 ? 'text-amber-200' : 'text-slate-500'
                                             }`}
                                           >
@@ -441,68 +393,11 @@ export function PoolDrawer({
             </div>
           </div>
         ) : (
-          /* 池内名单标签页（按真实稀有度展示，角色优先） */
-          <div className="flex-1 overflow-y-auto p-5">
-            {!activePool ? (
-              <div className="py-16 text-center text-xs text-slate-500">未选择卡池</div>
-            ) : (
-              <div className="space-y-4">
-                <div className="text-sm font-black text-white">{activePool.poolTitle}</div>
-                {rosterByNativeRarity.length === 0 ? (
-                  <div className="py-10 text-center text-xs text-slate-500">无匹配结果</div>
-                ) : (
-                  rosterByNativeRarity.map(({ num, items }) => {
-                    const titleColor =
-                      num === 6
-                        ? 'text-orange-300'
-                        : num === 5
-                          ? 'text-amber-300'
-                          : num === 4
-                            ? 'text-purple-300'
-                            : 'text-sky-300';
-
-                    return (
-                      <div key={num}>
-                        <div className={`mb-2 text-xs font-bold ${titleColor}`}>
-                          {num}★ ({items.length})
-                        </div>
-                        <div className="flex flex-wrap gap-1.5">
-                          {items.map((ch) => {
-                            const isUp =
-                              activePool.displayFeatured5Ids.includes(ch.id) ||
-                              activePool.displayFeatured4Ids.includes(ch.id);
-                            const game = GAME_MAP[ch.gameId];
-
-                            return (
-                              <button
-                                key={ch.id}
-                                type="button"
-                                onClick={() => onInspectCharacter(ch)}
-                                className={`cursor-pointer rounded-lg border px-2.5 py-1 text-xs font-semibold transition ${
-                                  isUp
-                                    ? 'border-amber-400/60 bg-amber-400/20 text-amber-100'
-                                    : 'border-white/10 bg-white/5 text-slate-300 hover:border-white/30'
-                                }`}
-                              >
-                                {isUp && <span className="mr-1 text-[10px] text-amber-300">UP</span>}
-                                {ch.name}
-                                <span
-                                  className="ml-1 text-[10px] opacity-80"
-                                  style={{ color: game.accentColor }}
-                                >
-                                  {game.name}
-                                </span>
-                              </button>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    );
-                  })
-                )}
-              </div>
-            )}
-          </div>
+          <PoolRosterTab
+            activePool={activePool}
+            query={query}
+            onInspectCharacter={onInspectCharacter}
+          />
         )}
       </aside>
     </div>

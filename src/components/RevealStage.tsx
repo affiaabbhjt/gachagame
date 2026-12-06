@@ -178,7 +178,7 @@ export function RevealStage({ batch, onFinish }: RevealStageProps) {
       {/* 底部提示 */}
       <div className="fixed bottom-6 z-20 flex items-center gap-1.5 text-xs font-medium text-slate-300/85">
         <span>点击继续</span>
-        <ChevronRight className="h-4 w-4 animate-pulse" />
+        <ChevronRight className="h-4 w-4" />
       </div>
     </div>
   );

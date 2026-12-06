@@ -1,3 +1,4 @@
+import { RotateCw, Smartphone, X } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { BannerStage } from './components/BannerStage';
 import { CharacterLightbox } from './components/CharacterLightbox';
@@ -25,6 +26,7 @@ import {
 import { generateCareerPoster, generateTenPullPoster } from './engine/posterGenerator';
 import { soundEngine } from './engine/soundEngine';
 import { clearSaveData, loadSaveData, persistSaveData } from './engine/storage';
+import { useMobileLandscape } from './hooks/useMobileLandscape';
 import type {
   CharacterItem,
   GachaSaveData,
@@ -54,6 +56,15 @@ export function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [inspectChar, setInspectChar] = useState<CharacterItem | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const {
+    isMobileViewport,
+    isSimulatedLandscape,
+    isNativeLockedLandscape,
+    isCompactLandscape,
+    showPortraitHint,
+    toggleLandscape,
+    dismissPortraitHint,
+  } = useMobileLandscape();
 
   // 免费领 50 抽 3 秒冷却状态
   const [freeRefillCooldownUntil, setFreeRefillCooldownUntil] = useState(0);
@@ -300,13 +311,35 @@ export function App() {
     showToast('已重置本地记录');
   };
 
+  const handleToggleLandscape = useCallback(async () => {
+    soundEngine.playClick();
+    const mode = await toggleLandscape();
+    if (mode === 'simulated') {
+      showToast('已切换为横屏视图');
+    } else if (mode === 'native') {
+      showToast('已切换为全屏横屏');
+    }
+  }, [toggleLandscape, showToast]);
+
   return (
-    <div className="relative flex min-h-screen flex-col text-slate-100">
+    <div
+      className={`flex flex-col text-slate-100 ${
+        isSimulatedLandscape
+          ? 'app-simulated-landscape'
+          : isCompactLandscape
+            ? 'relative h-dvh overflow-hidden'
+            : 'relative min-h-screen'
+      }`}
+    >
       <StarfieldCanvas />
 
       <TopBar
         tickets={save.tickets}
         muted={save.muted}
+        showLandscapeToggle={isMobileViewport}
+        isLandscapeActive={isSimulatedLandscape || isNativeLockedLandscape}
+        compactLandscape={isCompactLandscape}
+        onToggleLandscape={handleToggleLandscape}
         onOpenShop={() => {
           soundEngine.playClick();
           setShopOpen(true);
@@ -324,11 +357,44 @@ export function App() {
         }}
       />
 
+      {/* 移动端竖屏轻提示：引导横屏并支持一键切换，可随时关闭 */}
+      {showPortraitHint && (
+        <div className="relative z-20 flex items-center justify-between gap-2 border-b border-white/10 bg-slate-900/90 px-3 py-1.5 text-xs text-slate-200 backdrop-blur-md">
+          <div className="flex min-w-0 items-center gap-1.5">
+            <Smartphone className="h-3.5 w-3.5 shrink-0 rotate-90 text-sky-300" />
+            <span className="truncate">横屏浏览立绘效果更佳</span>
+          </div>
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={handleToggleLandscape}
+              className="flex cursor-pointer items-center gap-1 rounded-full border border-sky-400/45 bg-sky-500/20 px-2.5 py-1 text-xs font-semibold text-sky-100 transition hover:bg-sky-500/30 active:scale-95"
+            >
+              <RotateCw className="h-3 w-3" />
+              <span>切换横屏</span>
+            </button>
+            <button
+              type="button"
+              aria-label="关闭横屏提示"
+              onClick={dismissPortraitHint}
+              className="flex h-6 w-6 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white"
+            >
+              <X className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* 极简主舞台：仅展示当前选中卡池角色立绘与卡池/单抽/十连按钮 */}
-      <main className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-1 flex-col px-4 py-6 md:px-8 md:py-8">
+      <main
+        className={`relative z-10 mx-auto flex w-full max-w-[1360px] flex-1 flex-col ${
+          isCompactLandscape ? 'px-4 py-1.5' : 'px-4 py-4 sm:py-6 md:px-8 md:py-8'
+        }`}
+      >
         <BannerStage
           pool={activePool}
           selectedPoolCount={selectedPoolIds.length}
+          compactLandscape={isCompactLandscape}
           paused={
             phase !== 'idle' ||
             Boolean(inspectChar) ||

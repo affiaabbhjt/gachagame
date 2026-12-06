@@ -133,3 +133,19 @@
   backdrop-filter: blur(18px);
   border: 1px solid rgba(251, 191, 36, 0.35);
 }
+
+/* 移动端不支持原生 orientation.lock 时（如 iOS Safari / 系统竖屏锁定），用 90° 旋转容器提供完整横屏体验 */
+.app-simulated-landscape {
+  position: fixed;
+  top: 0;
+  left: 100vw;
+  width: 100vh;
+  width: 100dvh;
+  height: 100vw;
+  height: 100dvw;
+  transform: rotate(90deg);
+  transform-origin: top left;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background-color: #050712;
+}

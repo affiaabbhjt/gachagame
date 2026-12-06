@@ -30,21 +30,21 @@ export function StarfieldCanvas() {
     if (!ctx) return;
 
     let animId = 0;
-    let width = window.innerWidth;
-    let height = window.innerHeight;
+    let width = canvas.clientWidth || window.innerWidth;
+    let height = canvas.clientHeight || window.innerHeight;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const resize = () => {
-      width = window.innerWidth;
-      height = window.innerHeight;
+      width = canvas.clientWidth || window.innerWidth;
+      height = canvas.clientHeight || window.innerHeight;
       canvas.width = Math.floor(width * dpr);
       canvas.height = Math.floor(height * dpr);
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     resize();
     window.addEventListener('resize', resize);
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(resize) : null;
+    ro?.observe(canvas);
 
     const starCount = Math.min(180, Math.floor((width * height) / 9500));
     const stars: Star[] = Array.from({ length: starCount }, () => ({
@@ -146,8 +146,15 @@ export function StarfieldCanvas() {
     return () => {
       window.cancelAnimationFrame(animId);
       window.removeEventListener('resize', resize);
+      ro?.disconnect();
     };
   }, []);
 
-  return <canvas ref={canvasRef} className="pointer-events-none fixed inset-0 z-0" aria-hidden="true" />;
+  return (
+    <canvas
+      ref={canvasRef}
+      className="pointer-events-none fixed inset-0 z-0 h-full w-full"
+      aria-hidden="true"
+    />
+  );
 }

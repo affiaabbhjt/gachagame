@@ -1,0 +1,9 @@
+{
+  "name": "抽卡",
+  "short_name": "抽卡",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050712",
+  "theme_color": "#050712"
+}
